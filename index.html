@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="et">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -52,7 +52,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
     <a href="#contact" data-t="navContact">Contact</a>
   </nav>
   <div class="lang" role="group" aria-label="Language">
-    <button id="lEN" aria-pressed="true">EN</button><button id="lET" aria-pressed="false">ET</button>
+    <button id="lET" aria-pressed="true">ET</button><button id="lEN" aria-pressed="false">EN</button>
   </div>
   <a class="btn" href="#quote" data-t="navCta">Get a quote</a>
 </div></header>
@@ -216,7 +216,7 @@ cars:["Väikeauto","Sedaan / universaal","Maastur / kaubik"],
 pk:[{n:"Kiirpesu",p:"39",d:"Umbes 1 tund",i:["Käsipesu ja kuivatus","Velgede ja rehvide puhastus","Salongi tolmuimemine","Aknad seest ja väljast"]},
 {n:"Täispuhastus",p:"149",d:"Umbes 4 tundi",i:["Kõik, mis kiirpesus","Savitöötlus","Vahakaitse","Istmete pesu ja põhjalik salongipuhastus","Armatuuri ja plastide hooldus"]},
 {n:"Keraamiline kaitse",p:"449",d:"1–2 päeva",from:1,i:["Kõik, mis täispuhastuses","Üheastmeline värvi poleerimine","Keraamiline kate kauakestvaks läikeks","Vesi pärlendub, pesemine lihtsam"]}]}};
-let L="en";try{if(localStorage.getItem("laigeLang")==="et")L="et"}catch(e){}
+let L="et";try{if(localStorage.getItem("laigeLang")==="en")L="en"}catch(e){}
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
 function render(){
