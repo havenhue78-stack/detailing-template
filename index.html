@@ -64,8 +64,13 @@ a{color:inherit}
 .proof b{display:block;color:var(--ink);font:700 28px "Barlow Condensed",sans-serif}
 #pRating{color:#f5c04a;letter-spacing:2px}
 @media(max-width:520px){.proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.proof b{font-size:22px}}
-.wash{position:relative;border-radius:22px;overflow:hidden;background:radial-gradient(120% 80% at 50% 0%,#243641,#0f1a20 70%);aspect-ratio:16/10;touch-action:pan-y;user-select:none;box-shadow:0 30px 80px -30px #000}
-.wash svg{position:absolute;inset:0;width:100%;height:100%}
+.wash{position:relative;border-radius:22px;overflow:hidden;background:#1a1c1e;aspect-ratio:16/10;touch-action:pan-y;user-select:none;box-shadow:0 30px 80px -30px #000}
+.wash .car{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 58%;transform:scale(1.28);filter:saturate(1.15) contrast(1.08) brightness(1.06)}
+.wash .car.dirty{filter:sepia(.6) saturate(.55) brightness(.7) contrast(.82) blur(.6px)}
+.shine{position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 40%,#ffffff40 50%,transparent 60%) no-repeat;background-size:250% 100%;mix-blend-mode:screen;-webkit-mask:radial-gradient(42% 26% at 50% 60%,#000 60%,transparent 100%);mask:radial-gradient(42% 26% at 50% 60%,#000 60%,transparent 100%);animation:shine 4.5s ease-in-out infinite}
+@keyframes shine{0%{background-position:120% 0}60%,100%{background-position:-20% 0}}
+@media(prefers-reduced-motion:reduce){.shine{animation:none;opacity:0}}
+.mud{position:absolute;inset:0;width:100%;height:100%;mix-blend-mode:multiply;opacity:.95;-webkit-mask:radial-gradient(46% 30% at 50% 60%,#000 55%,transparent 100%);mask:radial-gradient(46% 30% at 50% 60%,#000 55%,transparent 100%)}
 .grime{position:absolute;inset:0;clip-path:inset(0 0 0 var(--cut,50%))}
 .handle{position:absolute;top:0;bottom:0;left:var(--cut,50%);width:2px;background:var(--ink);transform:translateX(-1px);pointer-events:none}
 .handle::after{content:"";position:absolute;top:50%;left:50%;width:46px;height:46px;border-radius:50%;background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230d1519' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M9 6l-5 6 5 6M15 6l5 6-5 6'/%3E%3C/svg%3E") center/22px no-repeat;transform:translate(-50%,-50%);box-shadow:0 6px 20px #0008}
@@ -84,36 +89,11 @@ a{color:inherit}
   </div>
   <div>
     <div class="wash" id="wash" style="--cut:46%">
-      <svg viewBox="40 100 740 463" aria-hidden="true">
-        <defs>
-          <linearGradient id="pt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--paint2)"/><stop offset=".42" stop-color="var(--paint)"/><stop offset="1" stop-color="var(--paintd)"/></linearGradient>
-          <linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bfeaf3"/><stop offset="1" stop-color="#16313a"/></linearGradient>
-          <linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2a32"/><stop offset="1" stop-color="#0b1216"/></linearGradient>
-          <linearGradient id="ray" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-          <path id="car" d="M92 330c2-32 26-46 70-52l74-10c36-44 80-70 146-74h92c50 2 86 28 122 66l58 10c36 8 52 28 52 62v20H92z"/>
-          <clipPath id="cc"><use href="#car"/></clipPath>
-          <g id="wh"><circle r="52" fill="#07090b"/><circle r="36" fill="#2c353c"/><circle r="36" fill="none" stroke="#c6cfd5" stroke-width="3"/><g stroke="#dfe5e9" stroke-width="6" stroke-linecap="round"><path d="M0-30V30M-30 0H30M-21-21L21 21M21-21L-21 21"/></g><circle r="9" fill="#dfe5e9"/></g>
-          <filter id="dirt"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 .32  0 0 0 0 .26  0 0 0 0 .18  0 0 0 1.4 -.55"/></filter>
-        </defs>
-        <rect y="352" width="800" height="260" fill="url(#fl)"/>
-        <g opacity=".1" transform="translate(0 722) scale(1 -1)"><use href="#car" fill="url(#pt)"/></g>
-        <ellipse cx="400" cy="356" rx="320" ry="14" fill="#000" opacity=".6"/>
-        <use href="#car" fill="url(#pt)"/>
-        <path d="M262 272c28-34 64-54 116-56l4 56z" fill="url(#gl)"/>
-        <path d="M398 216h70c38 2 66 22 92 56H398z" fill="url(#gl)"/>
-        <path d="M130 298c130-8 400-10 540 2" stroke="#fff" stroke-opacity=".55" stroke-width="3" fill="none"/>
-        <path d="M392 274v72" stroke="#000" stroke-opacity=".35" stroke-width="2"/>
-        <rect x="664" y="296" width="34" height="12" rx="5" fill="#ffe7a8"/>
-        <g clip-path="url(#cc)"><rect id="sweep" x="-160" y="180" width="110" height="200" fill="url(#ray)" transform="skewX(-22)"/></g>
-        <g fill="var(--bead)" opacity=".85"><circle cx="300" cy="300" r="4"/><circle cx="330" cy="292" r="3"/><circle cx="352" cy="306" r="5"/><circle cx="470" cy="298" r="3.5"/><circle cx="505" cy="288" r="2.5"/><circle cx="540" cy="304" r="4"/><circle cx="600" cy="300" r="3"/><circle cx="210" cy="306" r="3"/></g>
-        <use href="#wh" x="218" y="352"/><use href="#wh" x="590" y="352"/>
-      </svg>
+      <img class="car" src="https://images.unsplash.com/photo-1714008384412-97137b26ab42?fm=jpg&q=70&w=1600&auto=format&fit=crop" alt="" width="1600" height="923" fetchpriority="high">
+      <div class="shine" aria-hidden="true"></div>
       <div class="grime" aria-hidden="true">
-        <svg viewBox="40 100 740 463"><defs><clipPath id="cc2"><use href="#car"/></clipPath></defs>
-          <g clip-path="url(#cc2)"><rect width="800" height="500" fill="#5b4a33" opacity=".72"/><rect width="800" height="500" filter="url(#dirt)"/></g>
-          <path d="M262 272c28-34 64-54 116-56l4 56zM398 216h70c38 2 66 22 92 56H398z" fill="#6e5d45" opacity=".75"/>
-          <g fill="#3d3222" opacity=".8"><circle cx="218" cy="352" r="52"/><circle cx="590" cy="352" r="52"/></g>
-        </svg>
+        <img class="car dirty" src="https://images.unsplash.com/photo-1714008384412-97137b26ab42?fm=jpg&q=70&w=1600&auto=format&fit=crop" alt="" width="1600" height="923">
+        <svg class="mud" preserveAspectRatio="none" viewBox="0 0 800 500"><filter id="dirt" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".012 .03" numOctaves="4" seed="7"/><feColorMatrix values="0 0 0 0 .36  0 0 0 0 .29  0 0 0 0 .19  0 0 0 2.2 -.75"/></filter><filter id="spec" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 .3  0 0 0 0 .24  0 0 0 0 .16  0 0 0 1.6 -.7"/></filter><rect width="800" height="500" filter="url(#dirt)"/><rect width="800" height="500" filter="url(#spec)"/></svg>
       </div>
       <div class="handle" aria-hidden="true"></div>
       <span class="tag l" data-t="after">Pärast</span><span class="tag r" data-t="before">Enne</span>
@@ -271,7 +251,6 @@ function render(){
 }
 document.querySelectorAll(".langs button").forEach(b=>b.addEventListener("click",()=>{L=b.dataset.l;try{localStorage.setItem("siteLang",L)}catch(e){}render()}));
 const wash=$("wash"),cut=$("cut");cut.addEventListener("input",()=>wash.style.setProperty("--cut",cut.value+"%"));
-const sw=$("sweep");if(sw&&!matchMedia("(prefers-reduced-motion:reduce)").matches){let x=-160,go=true;const tick=()=>{if(!go)return;x+=6;if(x>900)x=-400;sw.setAttribute("x",Math.max(-160,x));requestAnimationFrame(tick)};requestAnimationFrame(tick)}
 $("qf").addEventListener("submit",e=>{
   e.preventDefault();const t=T[L],f=$("qf"),n=$("fName").value.trim(),p=$("fPhone").value.trim();
   if(!n||!p){$("err").textContent=t.errReq;(n?$("fPhone"):$("fName")).focus();return}
