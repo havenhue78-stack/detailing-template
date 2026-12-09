@@ -233,7 +233,7 @@ function render(){
   document.querySelectorAll("[data-t]").forEach(e=>{const v=t[e.dataset.t];if(typeof v==="string")e.textContent=v});
   $("cut").setAttribute("aria-label",t.drag);
   document.querySelectorAll(".langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===L));
-  $("hTitle");document.querySelector("[data-t=hLead]").textContent=t.hLead(BIZ.city[L]);
+  document.querySelector("[data-t=hLead]").textContent=(BIZ.lead&&BIZ.lead[L])||t.hLead(BIZ.city[L]);if(BIZ.title&&BIZ.title[L])$("hTitle").textContent=BIZ.title[L];
   $("bName").textContent=BIZ.short;document.title=BIZ.name+(BIZ.demo==="for"?" – demo":"");
   $("pRating").textContent=BIZ.rating?"★ "+BIZ.rating:"★★★★★";
   $("svcList").innerHTML=t.svc.map(s=>`<div class="item"><h3>${s[0]}</h3><div class="pr"><small>${t.from}</small>€${s[2]}</div><p>${s[1]}</p><div class="du">${s[3]}</div></div>`).join("");
