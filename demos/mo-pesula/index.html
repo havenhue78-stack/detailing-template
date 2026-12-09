@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MO Pesula – demo</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Plan
+   Subject: a local car detailing studio. Job: show prices, earn trust, get a call or quote, on a phone.
+   Signature: drag-to-clean hero. The visitor wipes road grime off a glossy car. Everything else stays quiet.
+   Colour: carbon #0d1519, panel #16222a, line #24333c, foam #eef3f5, chrome #9fb0ba, bead #6fd3e0 (water beads on ceramic), paint per client.
+   Type: Barlow Condensed for headlines (workshop signage), Barlow for text. Sentence case.
+   Layout: left aligned, wide hero split, service list with prices, numbered steps only where it is a real sequence. */
+:root{--bg:#0d1519;--panel:#16222a;--line:#24333c;--ink:#eef3f5;--mute:#9fb0ba;--bead:#6fd3e0;--paint:#b3122e;--paint2:#ff5068;--paintd:#5a0614}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:700;line-height:1.02;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,4.6vw,52px)}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(5vw,18px)}
+.sec{padding:clamp(56px,8vw,110px) 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:12px;font:600 17px Barlow,sans-serif;text-decoration:none;border:0;cursor:pointer;background:var(--ink);color:var(--bg)}
+.btn.alt{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn:hover{filter:brightness(1.08)}
+:focus-visible{outline:3px solid var(--bead);outline-offset:3px}
+.muted{color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:22px;min-height:68px;flex-wrap:wrap}
+.brand{font:700 26px "Barlow Condensed",sans-serif;text-decoration:none;letter-spacing:.2px}
+.menu{display:flex;gap:22px;margin-left:auto}
+.menu a{text-decoration:none;color:var(--mute);font-weight:500}
+.menu a:hover{color:var(--ink)}
+.langs{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.langs button{background:none;border:0;color:var(--mute);font:600 14px Barlow,sans-serif;min-width:44px;min-height:40px;cursor:pointer}
+.langs button[aria-pressed=true]{background:var(--panel);color:var(--ink)}
+.top .btn{min-height:42px;padding:0 16px;font-size:15px}
+@media(max-width:860px){.menu,.top .btn{display:none}.langs{margin-left:auto}}
+</style>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top" id="bName">Läige</a>
+  <nav class="menu"><a href="#teenused" data-t="nServ">Teenused</a><a href="#arvustused" data-t="nRev">Arvustused</a><a href="#kkk" data-t="nFaq">KKK</a><a href="#kontakt" data-t="nCon">Kontakt</a></nav>
+  <div class="langs" role="group" aria-label="Keel"><button data-l="et">ET</button><button data-l="en">EN</button><button data-l="ru">RU</button></div>
+  <a class="btn" href="#kontakt" data-t="cta">Küsi pakkumist</a>
+</div></header>
+
+<style>
+.hero{padding:clamp(36px,6vw,80px) 0 clamp(48px,7vw,90px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,60px);align-items:center}
+.hero h1{font-size:clamp(46px,6.6vw,84px)}
+.hero p.lead{font-size:19px;color:var(--mute);max-width:32em;margin:20px 0 28px}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap}
+.proof{display:flex;gap:26px;flex-wrap:wrap;margin-top:32px;color:var(--mute);font-size:15px}
+.proof b{display:block;color:var(--ink);font:700 28px "Barlow Condensed",sans-serif}
+#pRating{color:#f5c04a;letter-spacing:2px}
+@media(max-width:520px){.proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.proof b{font-size:22px}}
+.wash{position:relative;border-radius:22px;overflow:hidden;background:#1a1c1e;aspect-ratio:16/10;touch-action:pan-y;user-select:none;box-shadow:0 30px 80px -30px #000}
+.wash .car{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 58%;transform:scale(1.1);filter:saturate(1.15) contrast(1.08) brightness(1.06)}
+.wash .car.dirty{filter:sepia(.6) saturate(.55) brightness(.7) contrast(.82) blur(.6px)}
+.shine{position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 40%,#ffffff40 50%,transparent 60%) no-repeat;background-size:250% 100%;mix-blend-mode:screen;-webkit-mask:radial-gradient(42% 26% at 50% 60%,#000 60%,transparent 100%);mask:radial-gradient(42% 26% at 50% 60%,#000 60%,transparent 100%);animation:shine 4.5s ease-in-out infinite}
+@keyframes shine{0%{background-position:120% 0}60%,100%{background-position:-20% 0}}
+@media(prefers-reduced-motion:reduce){.shine{animation:none;opacity:0}}
+.mud{position:absolute;inset:0;width:100%;height:100%;mix-blend-mode:multiply;opacity:.95;-webkit-mask:radial-gradient(46% 30% at 50% 60%,#000 55%,transparent 100%);mask:radial-gradient(46% 30% at 50% 60%,#000 55%,transparent 100%)}
+.grime{position:absolute;inset:0;clip-path:inset(0 0 0 var(--cut,50%))}
+.handle{position:absolute;top:0;bottom:0;left:var(--cut,50%);width:2px;background:var(--ink);transform:translateX(-1px);pointer-events:none}
+.handle::after{content:"";position:absolute;top:50%;left:50%;width:46px;height:46px;border-radius:50%;background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230d1519' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M9 6l-5 6 5 6M15 6l5 6-5 6'/%3E%3C/svg%3E") center/22px no-repeat;transform:translate(-50%,-50%);box-shadow:0 6px 20px #0008}
+.wash input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.tag{position:absolute;bottom:14px;font:600 14px Barlow,sans-serif;padding:6px 12px;border-radius:8px;background:#0d1519cc;pointer-events:none}
+.tag.l{left:14px}.tag.r{right:14px}
+.hint{margin-top:12px;font-size:15px;color:var(--mute)}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<section class="hero" id="top"><div class="wrap">
+  <div>
+    <h1 id="hTitle" data-t="hTitle">Auto nagu salongist, iga kord</h1>
+    <p class="lead" data-t="hLead">Käsipesu, salongipuhastus, poleerimine ja keraamiline kaitse. Selged hinnad ja aja saab broneerida kahe minutiga.</p>
+    <div class="row"><a class="btn" href="#kontakt" data-t="cta">Küsi pakkumist</a><a class="btn alt" href="#teenused" data-t="seePrices">Vaata hindu</a></div>
+    <div class="proof"><span><b id="pRating">★ 5,0</b><span data-t="pRate">Google'i hinnang</span></span><span><b data-t="pHandV">Käsitsi</b><span data-t="pHand">iga pesu</span></span><span><b data-t="pFixV">Fikseeritud</b><span data-t="pFix">hinnad</span></span></div>
+  </div>
+  <div>
+    <div class="wash" id="wash" style="--cut:46%">
+      <img class="car" src="https://images.unsplash.com/photo-1714008384412-97137b26ab42?fm=jpg&q=70&w=1600&auto=format&fit=crop" alt="" width="1600" height="923" fetchpriority="high">
+      <div class="shine" aria-hidden="true"></div>
+      <div class="grime" aria-hidden="true">
+        <img class="car dirty" src="https://images.unsplash.com/photo-1714008384412-97137b26ab42?fm=jpg&q=70&w=1600&auto=format&fit=crop" alt="" width="1600" height="923">
+        <svg class="mud" preserveAspectRatio="none" viewBox="0 0 800 500"><filter id="dirt" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".012 .03" numOctaves="4" seed="7"/><feColorMatrix values="0 0 0 0 .36  0 0 0 0 .29  0 0 0 0 .19  0 0 0 2.2 -.75"/></filter><filter id="spec" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 .3  0 0 0 0 .24  0 0 0 0 .16  0 0 0 1.6 -.7"/></filter><rect width="800" height="500" filter="url(#dirt)"/><rect width="800" height="500" filter="url(#spec)"/></svg>
+      </div>
+      <div class="handle" aria-hidden="true"></div>
+      <span class="tag l" data-t="after">Pärast</span><span class="tag r" data-t="before">Enne</span>
+      <input type="range" min="0" max="100" value="46" id="cut" aria-label="Enne ja pärast võrdlus" data-ta="drag">
+    </div>
+    <p class="hint" data-t="drag">Lohista, et auto puhtaks teha</p>
+  </div>
+</div></section>
+
+<style>
+.svc{border-top:1px solid var(--line)}
+.svc .head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:34px}
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.item{display:grid;grid-template-columns:1fr auto;gap:4px 20px;padding:22px 0;border-bottom:1px solid var(--line)}
+.item h3{font-size:28px}
+.item .pr{font:700 28px "Barlow Condensed",sans-serif;white-space:nowrap;text-align:right}
+.item .pr small{font:500 15px Barlow,sans-serif;color:var(--mute);margin-right:4px}
+.item p{margin:0;color:var(--mute);grid-column:1}
+.item .du{color:var(--mute);font-size:15px;text-align:right;white-space:nowrap}
+@media(max-width:820px){.list{grid-template-columns:1fr}}
+</style>
+<section class="sec svc" id="teenused"><div class="wrap">
+  <div class="head"><h2 data-t="sTitle">Teenused ja hinnad</h2><p class="muted" data-t="sNote" style="margin:0;max-width:30em">Lõplik hind sõltub auto suurusest ja seisukorrast. Ütleme selle enne töö algust.</p></div>
+  <div class="list" id="svcList"></div>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:34px;counter-reset:st}
+.steps div{counter-increment:st}
+.steps div::before{content:counter(st);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--panel);border:1px solid var(--line);font:700 20px "Barlow Condensed",sans-serif;margin-bottom:14px}
+.steps b{display:block;font-size:19px;margin-bottom:4px}
+.steps p{margin:0;color:var(--mute)}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="sec" style="background:var(--panel)"><div class="wrap">
+  <h2 data-t="hTitle2">Kuidas see käib</h2>
+  <div class="steps" id="steps"></div>
+</div></section>
+
+<style>
+.rv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:34px}
+.rv article{border:1px solid var(--line);border-radius:16px;padding:24px;background:linear-gradient(180deg,var(--panel),transparent)}
+.stars{color:#f5c04a;letter-spacing:3px;font-size:18px}
+.rv p{margin:12px 0 14px}
+.rv cite{font-style:normal;color:var(--mute);font-size:15px}
+.rv.ph article{border-style:dashed}
+@media(max-width:860px){.rv{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="arvustused"><div class="wrap">
+  <h2 data-t="rTitle">Mida kliendid ütlevad</h2>
+  <p class="muted" id="rNote"></p>
+  <div class="rv" id="rvList"></div>
+</div></section>
+
+<style>
+.faq{max-width:820px}
+.faq details{border-bottom:1px solid var(--line);padding:4px 0}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:18px 0;font-weight:600;font-size:19px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:700 26px "Barlow Condensed",sans-serif;color:var(--mute);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{margin:0 0 18px;color:var(--mute)}
+</style>
+<section class="sec" id="kkk" style="border-top:1px solid var(--line)"><div class="wrap faq">
+  <h2 data-t="fTitle">Korduma kippuvad küsimused</h2>
+  <div id="faqList" style="margin-top:22px"></div>
+</div></section>
+
+<style>
+.ct .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,70px)}
+.info dl{display:grid;grid-template-columns:auto 1fr;gap:12px 22px;margin:26px 0 0}
+.info dt{color:var(--mute)}
+.info dd{margin:0}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;background:var(--panel);padding:clamp(20px,3vw,32px);border-radius:20px;border:1px solid var(--line)}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+label.full,.full{grid-column:1/-1}
+input,select,textarea{font:16px Barlow,sans-serif;min-height:50px;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+textarea{min-height:110px;resize:vertical}
+.err{color:#ff8a8a;font-size:15px;min-height:1em}
+.ok{grid-column:1/-1;padding:8px 0}
+.ok b{display:block;font:700 28px "Barlow Condensed",sans-serif;margin-bottom:6px}
+@media(max-width:860px){.ct .wrap{grid-template-columns:1fr}}
+@media(max-width:520px){form{grid-template-columns:1fr}}
+</style>
+<section class="sec ct" id="kontakt" style="background:var(--panel)"><div class="wrap">
+  <div class="info">
+    <h2 data-t="cTitle">Küsi pakkumist</h2>
+    <p class="muted" data-t="cLead">Kirjuta, mis autoga ja mis teenust soovid. Vastame ühe tööpäeva jooksul.</p>
+    <dl><dt data-t="lAddr">Aadress</dt><dd id="iAddr"></dd><dt data-t="lPhone">Telefon</dt><dd id="iPhone"></dd><dt data-t="lMail">E-post</dt><dd id="iMail"></dd><dt data-t="lHours">Lahtiolekuajad</dt><dd id="iHours"></dd></dl>
+  </div>
+  <form id="qf" novalidate>
+        <label><span data-t="fName">Nimi</span><input name="name" id="fName" autocomplete="name" required></label>
+    <label><span data-t="fPhone">Telefon</span><input name="phone" id="fPhone" type="tel" autocomplete="tel" required></label>
+    <label><span data-t="fCar">Auto mark ja mudel</span><input name="car" id="fCar"></label>
+    <label><span data-t="fSvc">Teenus</span><select name="service" id="fSvc"></select></label>
+    <label class="full"><span data-t="fMsg">Lisainfo</span><textarea name="message" id="fMsg"></textarea></label>
+    <div class="err full" id="err" role="alert"></div>
+    <div class="full"><button class="btn" type="submit" data-t="send">Saada päring</button></div>
+  </form>
+</div></section>
+
+<style>
+footer{padding:34px 0 110px;color:var(--mute);font-size:15px}
+.bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:none;gap:8px;padding:8px;border-radius:16px;background:#0d1519ee;backdrop-filter:blur(8px);border:1px solid var(--line)}
+.bar a{flex:1;min-height:48px;display:grid;place-items:center;border-radius:10px;text-decoration:none;font-weight:600;background:var(--panel)}
+.bar a.main{background:var(--ink);color:var(--bg)}
+@media(max-width:860px){.bar{display:flex}}
+</style>
+<footer><div class="wrap" id="foot"></div><p class="wrap" id="demoBar" hidden style="color:var(--mute);font-size:13px;opacity:.7;margin-top:10px"></p></footer>
+<nav class="bar" aria-label="Kiirkontakt"><a id="bCall" href="#kontakt" data-t="bCall">Helista</a><a id="bWa" href="#kontakt">WhatsApp</a><a class="main" href="#kontakt" data-t="bQuote">Pakkumine</a></nav>
+
+<script>
+{
+const BIZ={"name": "MO Pesula", "short": "MO Pesula", "city": {"et": "Pärnus", "en": "in Pärnu", "ru": "в Пярну"}, "phone": "+372 5555 0000", "email": "info@laige-demo.ee", "address": "Näidise tn 1, Tallinn", "hours": {"et": "E–R 9–19, L 10–16", "en": "Mon–Fri 9–19, Sat 10–16", "ru": "Пн–Пт 9–19, Сб 10–16"}, "rating": null, "lang": "et", "demo": "for", "paint": ["#1d4ed8", "#60a5fa", "#172554"]};
+const T={
+et:{nServ:"Teenused",nRev:"Arvustused",nFaq:"KKK",nCon:"Kontakt",cta:"Küsi pakkumist",hTitle:"Auto nagu salongist, iga kord",hLead:c=>`Käsipesu, salongipuhastus, poleerimine ja keraamiline kaitse ${c}. Selged hinnad ja aja saab broneerida kahe minutiga.`,seePrices:"Vaata hindu",pRate:"Google'i hinnang",pHandV:"Käsitsi",pHand:"iga pesu",pFixV:"Fikseeritud",pFix:"hinnad",after:"Pärast",before:"Enne",drag:"Lohista, et auto puhtaks teha",sTitle:"Teenused ja hinnad",sNote:"Lõplik hind sõltub auto suurusest ja seisukorrast. Ütleme selle enne töö algust.",from:"alates",hTitle2:"Kuidas see käib",rTitle:"Mida kliendid ütlevad",rPh:"Siia tulevad teie päris Google'i arvustused.",rPhCard:"Kliendi arvustus Google'ist",fTitle:"Korduma kippuvad küsimused",cTitle:"Küsi pakkumist",cLead:"Kirjuta, mis autoga ja mis teenust soovid. Vastame ühe tööpäeva jooksul.",lAddr:"Aadress",lPhone:"Telefon",lMail:"E-post",lHours:"Lahtiolekuajad",fName:"Nimi",fPhone:"Telefon",fCar:"Auto mark ja mudel",fSvc:"Teenus",fMsg:"Lisainfo",send:"Saada päring",bCall:"Helista",bQuote:"Pakkumine",errReq:"Lisa palun nimi ja telefoninumber.",okT:"Päring saadetud",okLive:"Aitäh! Võtame ühendust ühe tööpäeva jooksul.",okDemo:"See on näidisleht, seega päringut ei saadetud. Päris lehel jõuaks see kohe ettevõtteni.",demoSample:"Näidisleht: nimi, hinnad ja kontaktid on näidisandmed.",demoFor:n=>`Kujunduse näidis ettevõttele ${n}. See ei ole ${n} ametlik veebileht.`,ph:"Siia tuleb teie info",rights:"Kõik õigused kaitstud",
+svc:[["Välipesu","Käsipesu, velgede puhastus, kuivatus ja kiire vaha.","39","1 h"],["Salongipuhastus","Tolmuimemine, plastide ja klaaside puhastus, matid.","59","2 h"],["Täispesu","Välipesu ja salongipuhastus koos, auto puhas seest ja väljast.","89","3 h"],["Keemiline puhastus","Istmete ja põrandate märgpesu, plekkide eemaldus.","149","4–6 h"],["Poleerimine","Kriimude ja swirl-märkide eemaldus, sügav läige tagasi.","249","1 päev"],["Keraamiline kaitse","Kauakestev läige, vesi pärlendub ja auto püsib kauem puhas.","449","1–2 päeva"]],
+steps:[["Küsi pakkumist","Vormi kaudu või helista."],["Lepime aja kokku","Vastame ühe tööpäeva jooksul."],["Teeme töö","Hoolikalt ja käsitsi."],["Sõidad särades","Maksad, kui oled rahul."]],
+faq:[["Kui kaua töö aega võtab?","Välipesu umbes tund, poleerimine ja keraamiline kaitse 1–2 päeva. Täpse aja ütleme broneerimisel."],["Kas pean autoga kohal ootama?","Ei pea. Toome auto valmis ja anname teada, kui saad selle ära viia."],["Kuidas saab maksta?","Kaardiga või pangaülekandega pärast töö lõppu."],["Kas teete ka suuri autosid ja kaubikuid?","Jah. Suuremate autode hind on veidi kõrgem, ütleme selle enne töö algust."]]},
+en:{nServ:"Services",nRev:"Reviews",nFaq:"FAQ",nCon:"Contact",cta:"Get a quote",hTitle:"Showroom clean, every time",hLead:c=>`Hand wash, interior cleaning, polishing and ceramic coating ${c}. Clear prices, booked in two minutes.`,seePrices:"See prices",pRate:"Google rating",pHandV:"By hand",pHand:"every wash",pFixV:"Fixed",pFix:"prices",after:"After",before:"Before",drag:"Drag to clean the car",sTitle:"Services and prices",sNote:"The final price depends on the size and condition of the car. We tell you before we start.",from:"from",hTitle2:"How it works",rTitle:"What customers say",rPh:"Your real Google reviews go here.",rPhCard:"A customer review from Google",fTitle:"Frequently asked questions",cTitle:"Get a quote",cLead:"Tell us your car and the service you want. We reply within one working day.",lAddr:"Address",lPhone:"Phone",lMail:"Email",lHours:"Opening hours",fName:"Name",fPhone:"Phone",fCar:"Car make and model",fSvc:"Service",fMsg:"Anything else",send:"Send request",bCall:"Call",bQuote:"Quote",errReq:"Please add your name and phone number.",okT:"Request sent",okLive:"Thanks! We'll get back to you within one working day.",okDemo:"This is a demo page, so nothing was sent. On the real site it would reach the business straight away.",demoSample:"Demo page: name, prices and contact details are sample content.",demoFor:n=>`Design demo made for ${n}. This is not the official ${n} website.`,ph:"Your details go here",rights:"All rights reserved",
+svc:[["Exterior wash","Hand wash, wheel cleaning, drying and a quick wax.","39","1 h"],["Interior clean","Vacuuming, plastics and glass, mats.","59","2 h"],["Full wash","Exterior and interior together, clean inside and out.","89","3 h"],["Deep interior clean","Wet cleaning of seats and floors, stain removal.","149","4–6 h"],["Polishing","Removes scratches and swirls, brings back deep gloss.","249","1 day"],["Ceramic coating","Long-lasting gloss, water beads off and the car stays clean longer.","449","1–2 days"]],
+steps:[["Get a quote","Use the form or call."],["Pick a time","We reply within one working day."],["We do the work","Carefully, by hand."],["Drive off shining","Pay when you're happy."]],
+faq:[["How long does it take?","An exterior wash takes about an hour, polishing and ceramic coating 1–2 days. We confirm the time when you book."],["Do I have to wait on site?","No. We let you know when the car is ready to collect."],["How can I pay?","By card or bank transfer when the work is done."],["Do you do large cars and vans?","Yes. Larger vehicles cost a little more, and we tell you before we start."]]},
+ru:{nServ:"Услуги",nRev:"Отзывы",nFaq:"Вопросы",nCon:"Контакты",cta:"Узнать цену",hTitle:"Машина как из салона, каждый раз",hLead:c=>`Ручная мойка, химчистка салона, полировка и керамика ${c}. Понятные цены, запись за две минуты.`,seePrices:"Смотреть цены",pRate:"Оценка в Google",pHandV:"Вручную",pHand:"каждая мойка",pFixV:"Фиксированные",pFix:"цены",after:"После",before:"До",drag:"Потяните, чтобы помыть машину",sTitle:"Услуги и цены",sNote:"Итоговая цена зависит от размера и состояния машины. Мы скажем её до начала работы.",from:"от",hTitle2:"Как это работает",rTitle:"Что говорят клиенты",rPh:"Здесь будут ваши настоящие отзывы из Google.",rPhCard:"Отзыв клиента из Google",fTitle:"Частые вопросы",cTitle:"Узнать цену",cLead:"Напишите марку машины и нужную услугу. Ответим в течение рабочего дня.",lAddr:"Адрес",lPhone:"Телефон",lMail:"Эл. почта",lHours:"Часы работы",fName:"Имя",fPhone:"Телефон",fCar:"Марка и модель",fSvc:"Услуга",fMsg:"Комментарий",send:"Отправить",bCall:"Позвонить",bQuote:"Цена",errReq:"Пожалуйста, укажите имя и телефон.",okT:"Заявка отправлена",okLive:"Спасибо! Мы свяжемся с вами в течение рабочего дня.",okDemo:"Это демо-страница, поэтому заявка не отправлена. На настоящем сайте она сразу придёт компании.",demoSample:"Демо-страница: название, цены и контакты примерные.",demoFor:n=>`Демо-дизайн для компании ${n}. Это не официальный сайт ${n}.`,ph:"Здесь будут ваши данные",rights:"Все права защищены",
+svc:[["Наружная мойка","Ручная мойка, чистка дисков, сушка и быстрый воск.","39","1 ч"],["Уборка салона","Пылесос, пластик и стёкла, коврики.","59","2 ч"],["Комплексная мойка","Снаружи и внутри, машина чистая полностью.","89","3 ч"],["Химчистка","Влажная чистка сидений и пола, удаление пятен.","149","4–6 ч"],["Полировка","Убираем царапины и паутинку, возвращаем глубокий блеск.","249","1 день"],["Керамическое покрытие","Долгий блеск, вода скатывается, машина дольше чистая.","449","1–2 дня"]],
+steps:[["Узнайте цену","Через форму или по телефону."],["Выберите время","Ответим в течение рабочего дня."],["Мы делаем работу","Аккуратно и вручную."],["Уезжаете с блеском","Оплата, когда вы довольны."]],
+faq:[["Сколько это занимает?","Наружная мойка около часа, полировка и керамика 1–2 дня. Точное время скажем при записи."],["Нужно ли ждать на месте?","Нет. Мы сообщим, когда машина будет готова."],["Как можно оплатить?","Картой или банковским переводом после работы."],["Работаете с большими машинами и бусами?","Да. Для больших машин цена немного выше, мы скажем её заранее."]]}};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+const R=document.documentElement.style;
+if(BIZ.paint){R.setProperty("--paint",BIZ.paint[0]);R.setProperty("--paint2",BIZ.paint[1]);R.setProperty("--paintd",BIZ.paint[2])}
+let L=BIZ.lang;try{const s=localStorage.getItem("siteLang");if(s&&T[s])L=s}catch(e){}
+const demo=!!BIZ.demo, tel=BIZ.phone?BIZ.phone.replace(/\s/g,""):"";
+function render(){
+  const t=T[L];document.documentElement.lang=L;
+  document.querySelectorAll("[data-t]").forEach(e=>{const v=t[e.dataset.t];if(typeof v==="string")e.textContent=v});
+  $("cut").setAttribute("aria-label",t.drag);
+  document.querySelectorAll(".langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===L));
+  $("hTitle");document.querySelector("[data-t=hLead]").textContent=t.hLead(BIZ.city[L]);
+  $("bName").textContent=BIZ.short;document.title=BIZ.name+(BIZ.demo==="for"?" – demo":"");
+  $("pRating").textContent=BIZ.rating?"★ "+BIZ.rating:"★★★★★";
+  $("svcList").innerHTML=t.svc.map(s=>`<div class="item"><h3>${s[0]}</h3><div class="pr"><small>${t.from}</small>€${s[2]}</div><p>${s[1]}</p><div class="du">${s[3]}</div></div>`).join("");
+  $("steps").innerHTML=t.steps.map(s=>`<div><b>${s[0]}</b><p>${s[1]}</p></div>`).join("");
+  $("faqList").innerHTML=t.faq.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join("");
+  $("rNote").textContent=t.rPh;$("rvList").className="rv ph";
+  $("rvList").innerHTML=[0,1,2].map(()=>`<article><span class="stars" aria-label="5/5">★★★★★</span><p class="muted">${t.rPhCard}</p></article>`).join("");
+  const ph=BIZ.demo==="for";
+  $("iAddr").textContent=ph?t.ph:BIZ.address;$("iPhone").textContent=ph?t.ph:BIZ.phone;$("iMail").textContent=ph?t.ph:BIZ.email;$("iHours").textContent=ph?t.ph:BIZ.hours[L];
+  const sv=$("fSvc").value;$("fSvc").innerHTML=t.svc.map((s,i)=>`<option value="${i}">${s[0]} · ${t.from} €${s[2]}</option>`).join("");if(sv)$("fSvc").value=sv;
+  $("foot").textContent=`© 2026 ${BIZ.name}. ${t.rights}.`;
+  const bar=$("demoBar");if(demo){bar.hidden=false;bar.textContent=BIZ.demo==="for"?t.demoFor(BIZ.name):t.demoSample}
+  if(tel&&!ph){$("bCall").href="tel:"+tel;$("bWa").href="https://wa.me/"+tel.replace("+","")}
+}
+document.querySelectorAll(".langs button").forEach(b=>b.addEventListener("click",()=>{L=b.dataset.l;try{localStorage.setItem("siteLang",L)}catch(e){}render()}));
+const wash=$("wash"),cut=$("cut");cut.addEventListener("input",()=>wash.style.setProperty("--cut",cut.value+"%"));
+$("qf").addEventListener("submit",e=>{
+  e.preventDefault();const t=T[L],f=$("qf"),n=$("fName").value.trim(),p=$("fPhone").value.trim();
+  if(!n||!p){$("err").textContent=t.errReq;(n?$("fPhone"):$("fName")).focus();return}
+  const done=sent=>{const ok=document.createElement("div");ok.className="ok";ok.setAttribute("role","status");const b=document.createElement("b");b.textContent=t.okT;ok.append(b,document.createTextNode(sent?t.okLive:t.okDemo));f.replaceChildren(ok)};
+  if(BIZ.demo==="for"){done(false);return}
+  const fd=new FormData(f);fd.set("service",t.svc[$("fSvc").value][0]);
+  fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(fd).toString()}).then(r=>done(r.ok)).catch(()=>done(false));
+});
+render();
+}
+</script>
+</body>
+</html>
