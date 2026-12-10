@@ -21,3 +21,6 @@ Copy an entry in `src/clients.json`, change the path (`demos/their-name/index.ht
 Use a copy of this repository. Fill in the real phone, email, address and hours, set `"demo": null`, put their real prices in `src/text.js`, and add real reviews as `"reviews": [{"name": "...", "stars": 5, "text": "..."}]`.
 
 The quote form uses Netlify Forms. After the first deploy, open Forms in Netlify and add an email notification to the owner.
+
+## Booking
+Customers pick a day and time in the form. It arrives as a request and the owner confirms it, so the page does not know which times are already taken. Opening hours per weekday (0 = Sunday) can be set per client in `src/clients.json`, for example `"open": {"1": [8, 18], "6": [10, 15]}`. How many hours each service takes is the `TAKES` list in `src/template.html`.

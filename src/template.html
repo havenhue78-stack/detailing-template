@@ -142,6 +142,15 @@ form input,form textarea{min-height:52px;padding:12px 14px;border-radius:8px;bor
 form textarea{min-height:110px;resize:vertical}
 .picked{padding-bottom:16px;border-bottom:1.5px solid var(--rule)}
 .picked b{font-weight:600}
+.when{border:0;margin:0;padding:0}
+.when legend{font-weight:600;padding:0;margin-bottom:8px}
+.days{display:flex;gap:8px;overflow-x:auto;padding:4px 4px 10px;margin:-4px -4px 10px;scroll-snap-type:x proximity}
+.days button{flex:0 0 74px;scroll-snap-align:start;display:grid;gap:2px;padding:10px 4px;text-align:center}
+.days b{font-size:22px;font-weight:800;line-height:1.1}
+.days small{font-size:14px}
+.times{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:8px}
+.days button,.times button{border:0;border-radius:8px;background:#fff;box-shadow:inset 0 0 0 1.5px #8b9390;min-height:48px;font-weight:600;cursor:pointer;font-variant-numeric:tabular-nums}
+.days button[aria-pressed=true],.times button[aria-pressed=true]{background:var(--paint);color:var(--on);box-shadow:none}
 .err{color:#b3122e;font-weight:600}
 .err:empty{display:none}
 .ok b{display:block;font-weight:800;font-size:28px;margin-bottom:6px}
@@ -207,7 +216,8 @@ footer{padding:36px 0 44px;color:var(--mute);font-size:15px}
   <div class="info"><h2 data-t="cTitle"></h2><p class="mute" data-t="cLead"></p>
     <dl><dt data-t="lAddr"></dt><dd id="iAddr"></dd><dt data-t="lPhone"></dt><dd id="iPhone"></dd><dt data-t="lMail"></dt><dd id="iMail"></dd><dt data-t="lHours"></dt><dd id="iHours"></dd></dl></div>
   {{FORM}}
-    <div class="full picked" id="picked"></div><input type="hidden" name="service" id="fSvc">
+    <div class="full picked" id="picked"></div><input type="hidden" name="service" id="fSvc"><input type="hidden" name="time" id="fTime">
+    <fieldset class="full when"><legend data-t="wDay"></legend><div class="days" id="days"></div><div class="times" id="times"></div></fieldset>
     <label><span data-t="fName"></span><input name="name" id="fName" autocomplete="name" required></label>
     <label><span data-t="fPhone"></span><input name="phone" id="fPhone" type="tel" autocomplete="tel" required></label>
     <label class="full"><span data-t="fCar"></span><input name="car" id="fCar"></label>
@@ -232,6 +242,19 @@ const demo=!!BIZ.demo,ph=demo&&BIZ.demo!=="sample",tel=BIZ.phone?BIZ.phone.repla
 if(location.hostname.endsWith(".netlify.app"))root.classList.add("badge");
 let size=0,pick=new Set([2]);
 const price=i=>Math.round(T[L].svc[i][2]*SIZE[size]);
+/* booking: opening hours per weekday (0 = Sunday), hours each service takes */
+const OPEN=BIZ.open||{1:[9,19],2:[9,19],3:[9,19],4:[9,19],5:[9,19],6:[10,16]},TAKES=[1,2,3,6,9,9];
+let day=0,hour=null;
+const DAYS=[];for(let i=1;DAYS.length<12&&i<40;i++){const d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()+i);if(OPEN[d.getDay()])DAYS.push(d)}
+function book(){
+  const [a,b]=OPEN[DAYS[day].getDay()],need=[...pick].reduce((n,i)=>n+TAKES[i],0)||1,last=Math.max(a,b-need),f=o=>DAYS[day].toLocaleDateString(L,o);
+  if(hour!==null&&(hour<a||hour>last))hour=null;
+  $("days").innerHTML=DAYS.map((d,i)=>`<button type="button" data-d="${i}" aria-pressed="${i===day}"><small>${d.toLocaleDateString(L,{weekday:"short"})}</small><b>${d.getDate()}</b><small>${d.toLocaleDateString(L,{month:"short"})}</small></button>`).join("");
+  let h="";for(let t=a;t<=last;t++)h+=`<button type="button" data-h="${t}" aria-pressed="${t===hour}">${t}:00</button>`;$("times").innerHTML=h;
+  $("fTime").value=hour===null?"":`${f({weekday:"long",day:"numeric",month:"long"})} ${hour}:00`;
+}
+$("days").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const x=$("days").scrollLeft;day=+b.dataset.d;book();$("days").scrollLeft=x;$("days").children[day].focus({preventScroll:true})});
+$("times").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;hour=+b.dataset.h;book();$("err").textContent="";const q=$("times").querySelector("[aria-pressed=true]");q&&q.focus({preventScroll:true})});
 function sum(){
   const t=T[L],ids=[...pick].sort((a,b)=>a-b),tot=ids.reduce((a,i)=>a+price(i),0);
   $("sumList").innerHTML=ids.length?ids.map(i=>`<li><span>${t.svc[i][0]}</span><span>€${price(i)}</span></li>`).join(""):`<li class="mute">${t.none}</li>`;
@@ -240,6 +263,7 @@ function sum(){
   $("picked").innerHTML=ids.length?`<b>${line}</b><br><span class="mute">${t.sizes[size]}, ${t.from} €${tot}</span>`:`<span class="mute">${t.noneForm}</span>`;
   $("fSvc").value=ids.length?`${line} (${t.sizes[size]}, ${t.from} €${tot})`:"";
   document.querySelectorAll("#svcList .svc").forEach((e,i)=>{e.querySelector("input").checked=pick.has(i);e.querySelector(".pr").textContent="€"+price(i)});
+  book();
 }
 function render(){
   const t=T[L];root.lang=L;
@@ -329,8 +353,9 @@ addEventListener("resize",()=>{if(c.clientWidth!==W)size2()});size2();
 
 $("qf").addEventListener("submit",e=>{
   e.preventDefault();const t=T[L],f=$("qf"),n=$("fName").value.trim(),p=$("fPhone").value.trim();
+  if(!$("fTime").value){$("err").textContent=t.errTime;$("times").querySelector("button").focus();return}
   if(!n||!p){$("err").textContent=t.errReq;(n?$("fPhone"):$("fName")).focus();return}
-  const done=()=>{const ok=document.createElement("div");ok.className="ok full";ok.setAttribute("role","status");const b=document.createElement("b");b.textContent=ph?t.okDemoT:t.okT;ok.append(b,document.createTextNode(ph?t.okDemo:t.okLive));f.replaceChildren(ok)};
+  const done=()=>{const ok=document.createElement("div");ok.className="ok full";ok.setAttribute("role","status");const b=document.createElement("b");b.textContent=ph?t.okDemoT:t.okT;ok.append(b,document.createTextNode($("fTime").value+". "+(ph?t.okDemo:t.okLive)));f.replaceChildren(ok)};
   if(ph){done();return}
   const btn=f.querySelector("button");btn.disabled=true;
   fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(f)).toString()}).then(r=>{if(!r.ok)throw 0;done()}).catch(()=>{btn.disabled=false;$("err").textContent=t.errSend});
