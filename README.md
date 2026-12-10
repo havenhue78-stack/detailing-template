@@ -1,12 +1,17 @@
-# Detailing website template (EN/ET)
+# Car detailing website template (ET/EN/RU)
 
-A one-page website for car detailing businesses, with an English / Estonian language switch, three price packages, a "how it works" section, a quote form and contact details.
+One design, many clients. `index.html` and everything in `demos/` is generated, so edit the files in `src/` instead.
 
-## Make a site for a new client
-1. Copy this repository (Use this template, or fork it).
-2. In `index.html`, change the business name ("Läige"), address, phone, email and opening hours.
-3. In the script at the bottom, change the package names, prices and lists in both `en` and `et`.
-4. Deploy on Netlify: Add new site → Import from GitHub → pick the repo → Deploy.
+- `src/clients.json`: one entry per page: name, city, colours (`paint`), phone, hours, headline, reviews
+- `src/text.js`: services, sample prices and all wording in three languages
+- `src/template.html`: the design
 
-## Quote form
-The form uses Netlify Forms. After the first deploy, open the site in Netlify → Forms, and add an email notification so every request is sent to the business owner.
+After a change run `python3 build.py`. It rebuilds every page.
+
+## New demo
+Copy an entry in `src/clients.json`, change the path (`demos/their-name/index.html`), name, city and colours, then build.
+
+## Real client site
+Use a copy of this repository. Fill in the real phone, email, address and hours, set `"demo": null`, put their real prices in `src/text.js`, and add real reviews as `"reviews": [{"name": "...", "stars": 5, "text": "..."}]`.
+
+The quote form uses Netlify Forms. After the first deploy, open Forms in Netlify and add an email notification to the owner.

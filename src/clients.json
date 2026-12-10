@@ -1,0 +1,562 @@
+{
+ "index.html": {
+  "name": "Läige Detailing",
+  "short": "Läige",
+  "city": {
+   "et": "Tallinnas",
+   "en": "in Tallinn",
+   "ru": "в Таллинне"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "sample",
+  "paint": [
+   "#b3122e",
+   "#ff5068",
+   "#5a0614"
+  ]
+ },
+ "demos/aleks-garage/index.html": {
+  "name": "Aleks Garage Detailing",
+  "short": "Aleks Garage",
+  "city": {
+   "et": "Pärnus",
+   "en": "in Pärnu",
+   "ru": "в Пярну"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "for",
+  "paint": [
+   "#1e40af",
+   "#60a5fa",
+   "#172554"
+  ]
+ },
+ "demos/andrese/index.html": {
+  "name": "Andrese Autopesula",
+  "short": "Andrese Autopesula",
+  "city": {
+   "et": "Pärnus",
+   "en": "in Pärnu",
+   "ru": "в Пярну"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "for",
+  "paint": [
+   "#0369a1",
+   "#38bdf8",
+   "#082f49"
+  ],
+  "lead": {
+   "et": "Käsipesu, salongipuhastus ja vahatamine Tallinna mnt 84, Pärnus. Broneeri käsipesu aeg ette – ilma helistamata.",
+   "en": "Hand wash, interior cleaning and waxing at Tallinna mnt 84, Pärnu. Book your hand wash online – no phone call needed.",
+   "ru": "Ручная мойка, химчистка салона и воск на Таллинна мнт 84, Пярну. Запишитесь онлайн – без звонков."
+  }
+ },
+ "demos/aqualis/index.html": {
+  "name": "Aqualis Detailing",
+  "short": "Aqualis",
+  "city": {
+   "et": "Tallinnas",
+   "en": "in Tallinn",
+   "ru": "в Таллинне"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "for",
+  "paint": [
+   "#0e7f8a",
+   "#3cc7d1",
+   "#05383d"
+  ]
+ },
+ "demos/bafa/index.html": {
+  "name": "Bafa Garage Detailing",
+  "short": "Bafa Garage",
+  "city": {
+   "et": "Pärnus",
+   "en": "in Pärnu",
+   "ru": "в Пярну"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "for",
+  "paint": [
+   "#9a3412",
+   "#fb923c",
+   "#431407"
+  ],
+  "lead": {
+   "et": "Poleerimine, tulede kiletamine ja salongipuhastus. Vajadusel toome auto ise ära ja viime tagasi.",
+   "en": "Polishing, headlight film and interior cleaning. We can pick up your car and bring it back.",
+   "ru": "Полировка, плёнка на фары и химчистка салона. Можем забрать и вернуть машину."
+  }
+ },
+ "demos/black-label/index.html": {
+  "name": "Black Label Workshop & Detailing",
+  "short": "Black Label",
+  "city": {
+   "et": "Jõhvis",
+   "en": "in Jõhvi",
+   "ru": "в Йыхви"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "for",
+  "paint": [
+   "#a16207",
+   "#facc15",
+   "#422006"
+  ]
+ },
+ "demos/buffhouse/index.html": {
+  "name": "Buffhouse Detailing",
+  "short": "Buffhouse",
+  "city": {
+   "et": "Raplas",
+   "en": "in Rapla",
+   "ru": "в Рапла"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "for",
+  "paint": [
+   "#15803d",
+   "#4ade80",
+   "#052e16"
+  ]
+ },
+ "demos/danik1detailing/index.html": {
+  "name": "Danik1 Detailing",
+  "short": "Danik1",
+  "city": {
+   "et": "Jõhvis",
+   "en": "in Jõhvi",
+   "ru": "в Йыхви"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "for",
+  "paint": [
+   "#0e7490",
+   "#22d3ee",
+   "#083344"
+  ]
+ },
+ "demos/delux/index.html": {
+  "name": "Delux Autopesula",
+  "short": "Delux",
+  "city": {
+   "et": "Rakveres",
+   "en": "in Rakvere",
+   "ru": "в Раквере"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "for",
+  "paint": [
+   "#6d28d9",
+   "#c084fc",
+   "#2e1065"
+  ],
+  "title": {
+   "et": "GYEON sertifitseeritud detailing Rakveres",
+   "en": "GYEON-certified detailing in Rakvere",
+   "ru": "Сертифицированный GYEON детейлинг в Раквере"
+  }
+ },
+ "demos/detailing32/index.html": {
+  "name": "Detailing32",
+  "short": "Detailing32",
+  "city": {
+   "et": "Jõhvis",
+   "en": "in Jõhvi",
+   "ru": "в Йыхви"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "for",
+  "paint": [
+   "#7c3aed",
+   "#a78bfa",
+   "#2e1065"
+  ]
+ },
+ "demos/fantom/index.html": {
+  "name": "Fantom Car Detailing",
+  "short": "Fantom",
+  "city": {
+   "et": "Peetris",
+   "en": "in Peetri",
+   "ru": "в Пеэтри"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "for",
+  "paint": [
+   "#334155",
+   "#94a3b8",
+   "#0f172a"
+  ],
+  "title": {
+   "et": "Detailing, mis ületab ootusi",
+   "en": "Detailing beyond expectations",
+   "ru": "Детейлинг сверх ожиданий"
+  }
+ },
+ "demos/glanzpro/index.html": {
+  "name": "Glanzpro Detailing",
+  "short": "Glanzpro",
+  "city": {
+   "et": "Pärnus",
+   "en": "in Pärnu",
+   "ru": "в Пярну"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "for",
+  "paint": [
+   "#0f766e",
+   "#2dd4bf",
+   "#042f2e"
+  ],
+  "title": {
+   "et": "Pärnu parim detailing",
+   "en": "Pärnu's best detailing",
+   "ru": "Лучший детейлинг в Пярну"
+  }
+ },
+ "demos/idawax/index.html": {
+  "name": "IdaWax",
+  "short": "IdaWax",
+  "city": {
+   "et": "Kohtla-Järvel",
+   "en": "in Kohtla-Järve",
+   "ru": "в Кохтла-Ярве"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "ru",
+  "demo": "for",
+  "paint": [
+   "#b45309",
+   "#fcd34d",
+   "#451a03"
+  ],
+  "title": {
+   "et": "Ida-Virumaa usaldab meid juba 10 aastat",
+   "en": "Trusted in Ida-Viru for 10 years",
+   "ru": "Нам доверяют в Ида-Вирумаа уже 10 лет"
+  },
+  "lead": {
+   "et": "Detailing, poleerimine, keraamiline kaitse ja PPF-kile Kohtla-Järvel. Pereettevõte aastast 2016.",
+   "en": "Detailing, polishing, ceramic coating and PPF film in Kohtla-Järve. A family business since 2016.",
+   "ru": "Детейлинг, полировка, керамика и защитная плёнка PPF в Кохтла-Ярве. Семейная фирма с 2016 года."
+  }
+ },
+ "demos/k7/index.html": {
+  "name": "K7 Detailing",
+  "short": "K7 Detailing",
+  "city": {
+   "et": "Tallinnas",
+   "en": "in Tallinn",
+   "ru": "в Таллинне"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "for",
+  "paint": [
+   "#be123c",
+   "#fb7185",
+   "#4c0519"
+  ],
+  "title": {
+   "et": "Keraamiline kaitse ja detailing Tallinnas",
+   "en": "Ceramic coating and detailing in Tallinn",
+   "ru": "Керамика и детейлинг в Таллинне"
+  }
+ },
+ "demos/lovi-autospa/index.html": {
+  "name": "Lõvi Autospa",
+  "short": "Lõvi Autospa",
+  "city": {
+   "et": "Kuressaares",
+   "en": "in Kuressaare",
+   "ru": "в Курессааре"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "for",
+  "paint": [
+   "#c2410c",
+   "#fb923c",
+   "#431407"
+  ]
+ },
+ "demos/mo-pesula/index.html": {
+  "name": "MO Pesula",
+  "short": "MO Pesula",
+  "city": {
+   "et": "Pärnus",
+   "en": "in Pärnu",
+   "ru": "в Пярну"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "for",
+  "paint": [
+   "#1d4ed8",
+   "#60a5fa",
+   "#172554"
+  ]
+ },
+ "demos/peegelpuhas/index.html": {
+  "name": "Autopesula PeegelPuhas",
+  "short": "PeegelPuhas",
+  "city": {
+   "et": "Rakveres",
+   "en": "in Rakvere",
+   "ru": "в Раквере"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "for",
+  "paint": [
+   "#1d4ed8",
+   "#5b8cff",
+   "#0a2160"
+  ]
+ },
+ "demos/raba/index.html": {
+  "name": "Raba Autopesula",
+  "short": "Raba Autopesula",
+  "city": {
+   "et": "Pärnus",
+   "en": "in Pärnu",
+   "ru": "в Пярну"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "for",
+  "paint": [
+   "#b91c1c",
+   "#f87171",
+   "#450a0a"
+  ],
+  "title": {
+   "et": "Käsipesu ilma järjekorrata",
+   "en": "Hand wash, no queue",
+   "ru": "Ручная мойка без очереди"
+  },
+  "lead": {
+   "et": "Broneeri aeg ja keegi ei kraabi harjadega su auto värvi. Professionaalne autokeemia, nõu otse autopesijalt. Raba ja Oja tänava nurgal, Pärnus.",
+   "en": "Book a time and nobody scratches your paint with brushes. Professional products and advice straight from the washer. Corner of Raba and Oja street, Pärnu.",
+   "ru": "Запишитесь заранее, и никто не поцарапает краску щётками. Профессиональная химия и совет прямо от мойщика. Угол улиц Раба и Оя, Пярну."
+  }
+ },
+ "demos/rldetailing/index.html": {
+  "name": "RLdetailing",
+  "short": "RLdetailing",
+  "city": {
+   "et": "Paides",
+   "en": "in Paide",
+   "ru": "в Пайде"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "for",
+  "paint": [
+   "#a16207",
+   "#fbbf24",
+   "#422006"
+  ],
+  "title": {
+   "et": "Autopesula ja detailing Paides",
+   "en": "Car wash and detailing in Paide",
+   "ru": "Автомойка и детейлинг в Пайде"
+  }
+ },
+ "demos/vitamiini/index.html": {
+  "name": "Vitamiini Autopesula",
+  "short": "Vitamiini Autopesula",
+  "city": {
+   "et": "Tartus",
+   "en": "in Tartu",
+   "ru": "в Тарту"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "for",
+  "paint": [
+   "#65a30d",
+   "#a3e635",
+   "#1a2e05"
+  ],
+  "title": {
+   "et": "Käsipesu Tartus, Vitamiini 7",
+   "en": "Hand wash in Tartu, Vitamiini 7",
+   "ru": "Ручная мойка в Тарту, Витамийни 7"
+  }
+ }
+}
