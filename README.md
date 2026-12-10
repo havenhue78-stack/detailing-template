@@ -8,7 +8,13 @@ One design, many clients. `index.html` and everything in `demos/` is generated, 
 
 After a change run `python3 build.py`. It rebuilds every page.
 
-## New demo
+## Which page to send
+- `index.html`: a finished example (the made-up business "Läige")
+- `naidis/index.html`: the same site with a blank name ("Teie firma")
+
+Only add a named page once someone buys.
+
+## New named page
 Copy an entry in `src/clients.json`, change the path (`demos/their-name/index.html`), name, city and colours, then build.
 
 ## Real client site

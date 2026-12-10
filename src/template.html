@@ -153,6 +153,9 @@ footer{padding:36px 0 44px;color:var(--mute);font-size:15px}
 .bar a{flex:1;min-height:50px;display:grid;place-items:center;border-radius:8px;text-decoration:none;font-weight:600;background:#3a3c3b}
 .bar a.main{background:var(--paint);color:var(--on)}
 @media(max-width:800px){.bar{display:flex}footer{padding-bottom:110px}}
+/* keeps the buttons clear of the "Powered by Netlify" badge; remove once the badge is off */
+.badge .bar{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+@media(max-width:800px){.badge footer{padding-bottom:170px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -225,7 +228,8 @@ const SIZE=[1,1.2,1.4]; // price factor: car, SUV, van
 const $=id=>document.getElementById(id);
 const root=document.documentElement,still=matchMedia("(prefers-reduced-motion:reduce)").matches;
 let L=BIZ.lang;try{const s=localStorage.getItem("siteLang:"+BIZ.name);if(s&&T[s])L=s}catch(e){}
-const demo=!!BIZ.demo,ph=BIZ.demo==="for",tel=BIZ.phone?BIZ.phone.replace(/\s/g,""):"";
+const demo=!!BIZ.demo,ph=demo&&BIZ.demo!=="sample",tel=BIZ.phone?BIZ.phone.replace(/\s/g,""):"";
+if(location.hostname.endsWith(".netlify.app"))root.classList.add("badge");
 let size=0,pick=new Set([2]);
 const price=i=>Math.round(T[L].svc[i][2]*SIZE[size]);
 function sum(){
@@ -252,10 +256,10 @@ function render(){
   $("faqList").innerHTML=t.faq.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join("");
   const rv=BIZ.reviews||[];$("rvList").replaceChildren(...(rv.length?rv.map(r=>{const a=document.createElement("article"),s=document.createElement("span"),p=document.createElement("p"),c=document.createElement("span");s.className="stars";s.textContent="★".repeat(r.stars||5);p.textContent=r.text;c.className="mute";c.textContent=r.name;a.append(s,p,c);return a}):[Object.assign(document.createElement("p"),{className:"mute",textContent:t.rPh})]));
   $("iAddr").textContent=ph?t.ph:BIZ.address;$("iPhone").textContent=ph?t.ph:BIZ.phone;$("iMail").textContent=ph?t.ph:BIZ.email;$("iHours").textContent=ph?t.ph:BIZ.hours[L];
-  $("foot").textContent=`© 2026 ${BIZ.name}. ${t.rights}.`;
-  if(demo){$("demoBar").hidden=false;$("demoBar").textContent=ph?t.demoFor(BIZ.name):t.demoSample}
+  $("foot").textContent=`© 2026 ${(BIZ.shortL&&BIZ.shortL[L])||BIZ.name}. ${t.rights}.`;
+  if(demo){$("demoBar").hidden=false;$("demoBar").textContent=BIZ.demo==="for"?t.demoFor(BIZ.name):BIZ.demo==="blank"?t.demoBlank:t.demoSample}
   if(tel&&!ph){$("bCall").href=$("hCall").href="tel:"+tel;$("bWa").href="https://wa.me/"+tel.replace("+","")}
-  sum();
+  setName();sum();
 }
 document.querySelectorAll(".langs button").forEach(b=>b.addEventListener("click",()=>{L=b.dataset.l;try{localStorage.setItem("siteLang:"+BIZ.name,L)}catch(e){}render()}));
 $("sizes").addEventListener("change",e=>{size=+e.target.value;sum()});
@@ -264,14 +268,14 @@ $("svcList").addEventListener("change",e=>{const i=+e.target.value;
 
 /* name behind the car: fit to the visible width */
 const nm=$("name"),stage=$("top"),scene=$("scene");
-{const w=BIZ.short.split(" "),lines=BIZ.short.length>11&&w.length>1?[w.slice(0,-1).join(" "),w.at(-1)]:[BIZ.short];
- nm.replaceChildren(...lines.map(x=>Object.assign(document.createElement("span"),{textContent:x})));stage.style.setProperty("--lines",lines.length)}
+function setName(){const n=(BIZ.shortL&&BIZ.shortL[L])||BIZ.short,w=n.split(" "),lines=n.length>11&&w.length>1?[w.slice(0,-1).join(" "),w.at(-1)]:[n];
+  nm.replaceChildren(...lines.map(x=>Object.assign(document.createElement("span"),{textContent:x})));stage.style.setProperty("--lines",lines.length);$("bName").textContent=n;fit()}
 function fit(){
   const W=scene.offsetWidth,n=nm.children.length,view=Math.min(stage.clientWidth*.93,W*.96);
   nm.style.fontSize="100px";const w=Math.max(...[...nm.children].map(s=>{const r=document.createRange();r.selectNodeContents(s);return r.getBoundingClientRect().width}))/(1+(+stage.style.getPropertyValue("--s")||0)*.14);
   nm.style.fontSize=Math.min(view/w*100,W*(n>1?.13:.235))+"px";
 }
-fit();addEventListener("resize",fit);document.fonts&&document.fonts.ready.then(fit);
+addEventListener("resize",fit);document.fonts&&document.fonts.ready.then(fit);
 
 /* wipe the dirt */
 const cut=$("cut"),mud=$("mudwrap");

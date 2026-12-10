@@ -24,6 +24,36 @@
    "#5a0614"
   ]
  },
+ "naidis/index.html": {
+  "name": "Teie firma",
+  "short": "Teie firma",
+  "city": {
+   "et": "teie linnas",
+   "en": "in your town",
+   "ru": "в вашем городе"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "blank",
+  "paint": [
+   "#1d4ed8",
+   "#60a5fa",
+   "#172554"
+  ],
+  "shortL": {
+   "et": "Teie firma",
+   "en": "Your brand",
+   "ru": "Ваш бренд"
+  }
+ },
  "demos/aleks-garage/index.html": {
   "name": "Aleks Garage Detailing",
   "short": "Aleks Garage",

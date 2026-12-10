@@ -23,17 +23,18 @@ def on_colour(hexa):
 
 def page(biz):
     for_client = biz.get("demo") == "for"
+    no_form = biz.get("demo") in ("for", "blank")
     lang = biz["lang"]
-    form = '<form id="qf" novalidate>' if for_client else (
+    form = '<form id="qf" novalidate>' if no_form else (
         '<form id="qf" name="quote" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>\n'
         '    <input type="hidden" name="form-name" value="quote"><p hidden><label>Leave empty <input name="bot-field"></label></p>')
     desc = (biz.get("lead") or {}).get(lang) or LEAD[lang].format(biz["city"][lang])
     out = read("template.html")
     for key, val in {
         "LANG": lang, "P0": biz["paint"][0], "P1": biz["paint"][1], "P2": biz["paint"][2],
-        "ON": on_colour(biz["paint"][0]), "TITLE": html.escape(biz["name"] + (" – demo" if for_client else "")),
+        "ON": on_colour(biz["paint"][0]), "TITLE": html.escape("Autopesula veebilehe näidis" if biz.get("demo") == "blank" else biz["name"] + (" – demo" if for_client else "")),
         "DESC": html.escape(desc), "SHORT": html.escape(biz["short"]),
-        "ROBOTS": '\n<meta name="robots" content="noindex, nofollow">' if for_client else "",
+        "ROBOTS": '\n<meta name="robots" content="noindex, nofollow">' if no_form else "",
         "PHOTO": html.escape(PHOTO), "CAR": read("car.path"), "BODY": read("body.path"), "FORM": form,
         "TEXT": read("text.js"), "BIZ": json.dumps(biz, ensure_ascii=False).replace("</", "<\\/"),
     }.items():
