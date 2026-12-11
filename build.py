@@ -21,6 +21,11 @@ def on_colour(hexa):
     return "#ffffff" if 1.05 / (lum + .05) >= 4.5 else "#171818"
 
 
+def hero(biz):
+    first = (biz.get("photos") or [{"id": "photo-1746079074371-e28f14c76e37"}])[0]["id"]
+    return f"https://images.unsplash.com/{first}?w=1800&q=72&auto=format&fit=crop"
+
+
 def page(biz):
     for_client = biz.get("demo") == "for"
     no_form = biz.get("demo") in ("for", "blank")
@@ -35,7 +40,7 @@ def page(biz):
         "ON": on_colour(biz["paint"][0]), "TITLE": html.escape("Autopesula veebilehe näidis" if biz.get("demo") == "blank" else biz["name"] + (" – demo" if for_client else "")),
         "DESC": html.escape(desc), "SHORT": html.escape(biz["short"]),
         "ROBOTS": '\n<meta name="robots" content="noindex, nofollow">' if no_form else "",
-        "PHOTO": html.escape(PHOTO), "CAR": read("car.path"), "BODY": read("body.path"), "FORM": form,
+        "PHOTO": html.escape(PHOTO), "HERO": html.escape(hero(biz)), "CAR": read("car.path"), "BODY": read("body.path"), "FORM": form,
         "TEXT": read("text.js"), "BIZ": json.dumps(biz, ensure_ascii=False).replace("</", "<\\/"),
     }.items():
         out = out.replace("{{" + key + "}}", val)
