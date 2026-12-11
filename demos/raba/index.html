@@ -8,208 +8,181 @@
 <meta property="og:title" content="Raba Autopesula – demo">
 <meta property="og:description" content="Broneeri aeg ja keegi ei kraabi harjadega su auto värvi. Professionaalne autokeemia, nõu otse autopesijalt. Raba ja Oja tänava nurgal, Pärnus.">
 <meta property="og:image" content="https://images.unsplash.com/photo-1714008384412-97137b26ab42?fm=jpg&q=70&w=1200&h=630&fit=crop">
-<meta name="theme-color" content="#232424">
+<meta name="theme-color" content="#1e2427">
 <meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;800;900&display=swap&subset=latin-ext,cyrillic" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-/* Subject: a car detailing studio. Job: show prices, earn trust, get a call or a quote, mostly on a phone.
-   Signature: the studio's name stands behind a car painted in the studio's own colour, and you wipe the dirt off it.
-   Colour: hall #232424 and floor #2f3030 come from the photo, soap #eef1f0 is the clean side, paint/paint2/paintd per client.
-   Type: Fira Sans, because it has Estonian and Russian letters. 900 for the name, 800 headings, 400-600 text. */
-:root{--hall:#232424;--floor:#2f3030;--rule:#474a49;--soap:#eef1f0;--ink:#171818;--white:#f6f8f7;--mute:#b9bfbc;--mutel:#565c5a}
+/* Detailing studio. The one image is the studio ceiling: rows of hexagon light tubes, as seen in real detailing bays.
+   Everything else is quiet: grey concrete, white work surfaces, the client's colour only on actions.
+   Type: Onest (Estonian + Russian letters). */
+:root{--bay:#20272a;--bay2:#2b3337;--ground:#e9ecea;--paper:#fff;--ink:#151a1c;--ink2:#4b5458;--line:#cdd3d2;--tube:#f3f7f6}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--hall);color:var(--white);font:400 17px/1.55 "Fira Sans",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,p,dl,dd,ul,ol{margin:0;padding:0}
-h1,h2{font-weight:800;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
-h2{font-size:clamp(30px,4.2vw,48px)}
-a{color:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ground);color:var(--ink);font:400 17px/1.55 Onest,system-ui,sans-serif;overflow-x:clip}
+::selection{background:var(--paint);color:var(--on)}
+h1,h2,h3,p,dl,dd,ul,ol,figure,blockquote{margin:0;padding:0}
+h1,h2{overflow-wrap:break-word;hyphens:auto;font-weight:700;letter-spacing:-.025em;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,40px)}
+a{color:inherit;text-underline-offset:3px}
 button,input,textarea{font:inherit;color:inherit}
-.wrap{max-width:1180px;margin:0 auto;padding-inline:max(5vw,18px)}
-.sec{padding-block:clamp(60px,8vw,112px)}
-.light{background:var(--soap);color:var(--ink);--mute:var(--mutel);--rule:#cbd1ce}
-.mute{color:var(--mute)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border:0;border-radius:8px;background:var(--paint);color:var(--on);font-weight:600;text-decoration:none;cursor:pointer}
-.btn.alt{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
-.btn:active{transform:translateY(1px)}
+.wrap{max-width:1160px;margin:0 auto;padding-inline:max(5vw,18px)}
+.sec{padding-block:clamp(56px,7vw,96px)}
+.mute{color:var(--ink2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 22px;border:0;border-radius:10px;background:var(--paint);color:var(--on);font-weight:600;text-decoration:none;cursor:pointer;transition:filter .15s}
+.btn:hover{filter:brightness(1.08)}
+.btn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
 :focus-visible{outline:3px solid var(--paint2);outline-offset:3px}
-.light :focus-visible{outline-color:var(--paint)}
 
-.top{position:sticky;top:0;z-index:20;background:var(--hall)}
-.top .wrap{display:flex;align-items:center;gap:24px;min-height:64px}
-.brand{font-weight:800;font-size:20px;text-decoration:none;letter-spacing:-.01em}
-.menu{display:flex;gap:24px;margin-left:auto}
-.menu a{text-decoration:none;color:var(--mute);font-weight:500}
-.menu a:hover{color:var(--white)}
+.top{position:sticky;top:0;z-index:20;background:var(--bay);color:var(--tube)}
+.top .wrap{display:flex;align-items:center;gap:22px;min-height:64px}
+.brand{font-weight:700;font-size:19px;text-decoration:none}
+.menu{display:flex;gap:22px;margin-left:auto}
+.menu a{text-decoration:none;color:#b8c2c1;font-weight:500}
+.menu a:hover{color:#fff}
 .langs{display:flex}
-.langs button{background:none;border:0;min-width:44px;min-height:44px;color:var(--mute);font-weight:600;font-size:15px;cursor:pointer}
-.langs button[aria-pressed=true]{color:var(--white);box-shadow:inset 0 -3px var(--paint2)}
+.langs button{background:none;border:0;min-width:42px;min-height:44px;color:#9aa5a4;font-weight:600;font-size:15px;cursor:pointer}
+.langs button[aria-pressed=true]{color:#fff;box-shadow:inset 0 -2px var(--tube)}
 
-/* hero: photo, then name, then the cut-out car on top */
-.stage{--w:min(106vw,158svh);position:relative;overflow:hidden;isolation:isolate}
-.scene{position:relative;width:var(--w);aspect-ratio:1100/634;left:50%;margin-left:calc(var(--w)*-.5055);transform:scale(calc(1 + var(--s,0)*.14));transform-origin:50.5% 62%}
-.scene img,.scene .body{position:absolute;inset:0;width:100%;height:100%;display:block}
-.scene .bg{-webkit-mask:linear-gradient(transparent,#000 26%,#000 62%,transparent 99%),linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(transparent,#000 26%,#000 62%,transparent 99%),linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent);mask-composite:intersect}
-.name{position:absolute;left:50.55%;bottom:57.5%;transform:translate(-50%,calc(var(--s,0)*-60px));font-weight:900;line-height:.82;letter-spacing:-.02em;text-align:center;white-space:nowrap;color:var(--white);font-size:calc(var(--w)*.1)}
-.name span{display:block}
-.car{position:absolute;inset:0;isolation:isolate}
-.car img{clip-path:url(#carClip)}
-.car .body{background:var(--paint);mix-blend-mode:color;clip-path:url(#bodyClip)}
-.dirt{position:absolute;inset:0 0 auto;height:calc(var(--w)*.5 + var(--drop,0px));-webkit-mask:linear-gradient(#000 78%,transparent);mask:linear-gradient(#000 78%,transparent);clip-path:inset(0 0 0 var(--cut));-webkit-backdrop-filter:sepia(.55) saturate(.5) brightness(.62) contrast(.86);backdrop-filter:sepia(.55) saturate(.5) brightness(.62) contrast(.86);pointer-events:none}
-.mud{position:absolute;inset:0;width:100%;height:100%;clip-path:url(#carClip)}
-.mudwrap{position:absolute;inset:0;pointer-events:none}
-.edge{position:absolute;top:calc(var(--w)*.05);height:calc(var(--w)*.315 + var(--drop,0px));left:var(--cut);width:3px;margin-left:-1.5px;background:var(--white);pointer-events:none}
-.edge::after{content:"";position:absolute;top:auto;bottom:0;left:50%;width:52px;height:52px;margin:0 -26px -26px;border-radius:50%;background:var(--white) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23171818' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l-6 6 6 6M15 6l6 6-6 6'/%3E%3C/svg%3E") center/24px no-repeat}
-.stage input[type=range]{pointer-events:none}
-.stage input[type=range],.grab{position:absolute;left:0;top:0;width:100%;height:calc(var(--w)*.415 + var(--drop,0px));margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
-.stage:has(input:focus-visible) .edge::after{outline:3px solid var(--paint2);outline-offset:3px}
-.pitch{position:relative;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px 56px;align-items:end;margin-top:calc(var(--w)*-.165);padding-bottom:56px}
-.pitch h1{font-size:clamp(34px,4.7vw,60px)}
-.pitch p{font-size:18px;color:#d5dad7}
-.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
-.rate{margin-bottom:10px;font-weight:600}
-@media(max-width:800px){
-  .menu{display:none}.langs{margin-left:auto}
-  .stage{--w:158vw}
-  .stage{--drop:calc(var(--lines,1)*26px - 26px)}.scene{margin-top:var(--drop)}#hCall{display:none}
-  .pitch{grid-template-columns:1fr;margin-top:calc(var(--w)*-.155);padding-bottom:40px}
-  .row .btn{flex:1 1 100%}
-}
+.bay{position:relative;background:var(--bay);color:var(--tube);overflow:hidden;isolation:isolate}
+.ceiling{position:absolute;inset:-10% -20% auto;height:78%;z-index:-1;transform:perspective(700px) rotateX(58deg);transform-origin:50% 0;-webkit-mask:linear-gradient(#000 20%,transparent 92%);mask:linear-gradient(#000 20%,transparent 92%)}
+.ceiling svg{width:100%;height:100%}
+.ceiling polygon{fill:none;stroke:var(--tube);stroke-width:2.6;filter:drop-shadow(0 0 4px #fff8);opacity:.9}
+@media(prefers-reduced-motion:no-preference){.ceiling polygon{animation:on .5s calc(var(--i)*90ms + 200ms) steps(2,jump-none) both}@keyframes on{0%{opacity:0}35%{opacity:.5}55%{opacity:.08}100%{opacity:.9}}}
+.bay .wrap{display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:28px 56px;align-items:end;padding-top:clamp(150px,20vw,250px);padding-bottom:56px}
+.bay::after{content:"";position:absolute;inset:auto 0 0;height:62%;z-index:-1;background:linear-gradient(transparent,var(--bay) 38%)}
+.bay h1{font-size:clamp(36px,5.2vw,64px);max-width:12ch}
+.lead{margin-top:16px;max-width:34em;color:#c9d2d1;font-size:18px}
+.rate{display:inline-flex;align-items:center;gap:8px;margin-bottom:18px;font-weight:600}
+.rate .stars svg{width:18px;height:18px;fill:#f2b33d}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
 
-/* package builder */
-.build{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:24px clamp(32px,5vw,72px);align-items:start}
-.build header{grid-column:1/-1;max-width:40em}
-.build header p{margin-top:12px}
-.sizes{display:flex;border:0;margin:0 0 8px;padding:0;gap:8px;flex-wrap:wrap}
+.card{background:var(--paper);color:var(--ink);border-radius:16px;padding:22px;box-shadow:0 18px 40px -18px #000a}
+.card h2{font-size:21px;letter-spacing:-.01em;margin-bottom:14px}
+.sizes{display:grid;grid-template-columns:repeat(3,1fr);border:0;margin:0 0 6px;padding:0;gap:6px}
 .sizes legend,.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .sizes label{cursor:pointer;position:relative}
 .sizes input,.svc input{position:absolute;opacity:0;width:1px;height:1px}
-.sizes span{display:grid;place-items:center;min-height:46px;padding:0 18px;border-radius:8px;box-shadow:inset 0 0 0 1.5px var(--rule);font-weight:600}
-.sizes input:checked+span{background:var(--ink);color:var(--soap);box-shadow:none}
-.sizes input:focus-visible+span,.svc input:focus-visible+i{outline:3px solid var(--paint);outline-offset:3px}
-.svc{display:grid;grid-template-columns:32px 1fr auto;gap:2px 16px;padding:20px 0;border-bottom:1.5px solid var(--rule);cursor:pointer;position:relative}
-.svc i{width:28px;height:28px;margin-top:2px;border-radius:6px;box-shadow:inset 0 0 0 2px #8b9390;grid-row:1/3}
+.sizes span{display:grid;place-items:center;min-height:44px;padding:0 6px;border-radius:8px;box-shadow:inset 0 0 0 1.5px var(--line);font-weight:600;font-size:15px;text-align:center}
+.sizes input:checked+span{background:var(--ink);color:#fff;box-shadow:none}
+.sizes input:focus-visible+span,.svc input:focus-visible+i{outline:3px solid var(--paint);outline-offset:2px}
+.svc{display:grid;grid-template-columns:26px 1fr auto;gap:0 12px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.svc i{width:22px;height:22px;border-radius:6px;box-shadow:inset 0 0 0 2px #8f999b}
 .svc input:checked+i{box-shadow:none;background:var(--paint)}
-.svc input:checked+i::after{content:"";display:block;width:8px;height:15px;margin:4px auto 0;border:solid var(--on);border-width:0 3px 3px 0;transform:rotate(42deg)}
-.svc b{font-weight:600;font-size:21px;line-height:1.3}
-.svc .pr{font-weight:800;font-size:23px;line-height:1.25;text-align:right;font-variant-numeric:tabular-nums}
-.svc small{font-size:16px;color:var(--mute);grid-column:2}
-.svc small+small{grid-column:3;text-align:right;white-space:nowrap}
-.sum{position:sticky;top:88px;background:var(--ink);color:var(--white);--mute:#b9bfbc;border-radius:14px;padding:26px}
-.sum ul{list-style:none;display:grid;gap:6px;margin-bottom:18px}
-.sum li{display:flex;justify-content:space-between;gap:12px}
-.total{font-weight:900;font-size:54px;line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
-.total small{font-size:17px;font-weight:500;letter-spacing:0;margin-right:8px}
-.sum .btn{width:100%;margin-top:20px}
-.sum p{margin-top:14px;font-size:15px}
-@media(max-width:900px){.build{grid-template-columns:1fr}.sum{position:static}}
+.svc input:checked+i::after{content:"";display:block;width:6px;height:12px;margin:3px auto 0;border:solid var(--on);border-width:0 2.5px 2.5px 0;transform:rotate(42deg)}
+.svc b{font-weight:600;font-size:16px;line-height:1.3}
+.svc .pr{font-weight:700;font-variant-numeric:tabular-nums}
+.svc small{display:none}
+.sum{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-top:16px}
+.sum ul{display:none}
+.total{font-weight:800;font-size:34px;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.total small{font-size:15px;font-weight:500;letter-spacing:0;margin-right:6px;color:var(--ink2)}
+.card .btn{width:100%;margin-top:14px}
+.card p{margin-top:10px;font-size:14px;color:var(--ink2)}
 
-/* water on the paint */
-.water{background:var(--paintd)}
-.water .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px clamp(32px,5vw,72px);align-items:center}
-.water p{margin-top:14px;color:#e2e6e4;max-width:32em}
-.water canvas{width:100%;aspect-ratio:4/3;border-radius:14px;display:block;touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;cursor:crosshair}
-.tog{display:inline-flex;margin-top:24px;border-radius:8px;box-shadow:inset 0 0 0 2px #fff6}
-.tog button{min-height:48px;padding:0 18px;border:0;background:none;border-radius:8px;font-weight:600;cursor:pointer}
-.tog button[aria-pressed=true]{background:var(--white);color:var(--ink)}
-@media(max-width:800px){.water .wrap{grid-template-columns:1fr}}
+.services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 40px;margin-top:28px}
+.services div{padding:18px 0;border-top:1.5px solid var(--ink)}
+.services b{display:flex;justify-content:space-between;gap:12px;font-weight:600;font-size:19px}
+.services b span{font-variant-numeric:tabular-nums}
+.services p{margin-top:6px;color:var(--ink2)}
+.services small{display:block;margin-top:6px;font-size:14px;color:var(--ink2)}
+@media(max-width:860px){.services{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.services{grid-template-columns:1fr}}
 
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:36px;list-style:none;counter-reset:s}
-.steps li{counter-increment:s}
-.steps li::before{content:counter(s);display:block;font-weight:900;font-size:52px;line-height:1;color:var(--paint);margin-bottom:10px}
-.steps b{display:block;font-weight:600;font-size:19px}
-@media(max-width:800px){.steps{grid-template-columns:1fr;gap:22px}.steps li{display:grid;grid-template-columns:52px 1fr}.steps li::before{grid-row:1/3;font-size:44px}}
+.gal{display:grid;grid-template-columns:2fr 1fr 1fr;grid-auto-rows:220px;gap:10px;margin-top:26px}
+.gal figure:first-child{grid-row:span 2}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:10px;display:block}
+@media(max-width:700px){.gal{grid-template-columns:1fr 1fr;grid-auto-rows:150px}}
 
-.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px clamp(32px,5vw,72px)}
-.rv{margin-top:24px;display:grid;gap:26px}
-.rv .stars{color:#f5c04a;font-size:22px;letter-spacing:3px}
-.rv p{font-size:19px}
-.faq{margin-top:12px}
-.faq details{border-bottom:1.5px solid var(--rule)}
-.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:20px 0;font-weight:600;font-size:19px}
+.light{background:var(--paper)}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px clamp(32px,5vw,72px)}
+.rv{margin-top:22px;display:grid;gap:26px}
+.stars{display:inline-flex;gap:2px}
+.rv .stars svg{width:18px;height:18px;fill:#e5a42c}
+.rv blockquote{margin-top:6px;font-size:18px}
+.rv figcaption{margin-top:6px;color:var(--ink2)}
+.faq{margin-top:10px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:18px 0;font-weight:600;font-size:18px}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";font-size:28px;line-height:1;font-weight:400}
-.faq details[open] summary::after{content:"−"}
-.faq p{padding:0 40px 20px 0;color:var(--mute)}
-.info dl{display:grid;grid-template-columns:auto 1fr;gap:10px 22px;margin-top:28px}
-.info dt{color:var(--mute)}
+.faq summary::after{content:"+";font-size:26px;line-height:1;font-weight:400}
+.faq details[open] summary::after{content:"\2212"}
+.faq p{padding:0 32px 18px 0;color:var(--ink2)}
+.info dl{display:grid;grid-template-columns:auto 1fr;gap:10px 20px;margin-top:24px}
+.info dt{color:var(--ink2)}
 .info p{margin-top:12px}
 form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 form label{display:grid;gap:6px;font-weight:600;font-size:16px}
 .full{grid-column:1/-1}
-form input,form textarea{min-height:52px;padding:12px 14px;border-radius:8px;border:1.5px solid #8b9390;background:#fff;color:var(--ink);width:100%;font-size:17px;font-weight:400}
-form textarea{min-height:110px;resize:vertical}
-.picked{padding-bottom:16px;border-bottom:1.5px solid var(--rule)}
+form input,form textarea{min-height:52px;padding:12px 14px;border-radius:10px;border:1.5px solid #9aa3a5;background:#fff;color:var(--ink);width:100%;font-size:17px;font-weight:400}
+form textarea{min-height:100px;resize:vertical}
+.picked{padding:14px 16px;border-radius:10px;background:var(--ground)}
 .picked b{font-weight:600}
 .when{border:0;margin:0;padding:0}
 .when legend{font-weight:600;padding:0;margin-bottom:8px}
 .days{display:flex;gap:8px;overflow-x:auto;padding:4px 4px 10px;margin:-4px -4px 10px;scroll-snap-type:x proximity}
-.days button{flex:0 0 74px;scroll-snap-align:start;display:grid;gap:2px;padding:10px 4px;text-align:center}
-.days b{font-size:22px;font-weight:800;line-height:1.1}
+.days button{flex:0 0 70px;scroll-snap-align:start;display:grid;gap:2px;padding:10px 4px;text-align:center}
+.days b{font-size:21px;font-weight:700;line-height:1.1}
 .days small{font-size:14px}
 .times{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:8px}
-.days button,.times button{border:0;border-radius:8px;background:#fff;box-shadow:inset 0 0 0 1.5px #8b9390;min-height:48px;font-weight:600;cursor:pointer;font-variant-numeric:tabular-nums}
+.days button,.times button{border:0;border-radius:10px;background:#fff;box-shadow:inset 0 0 0 1.5px #9aa3a5;min-height:48px;font-weight:600;cursor:pointer;font-variant-numeric:tabular-nums}
 .days button[aria-pressed=true],.times button[aria-pressed=true]{background:var(--paint);color:var(--on);box-shadow:none}
 .err{color:#b3122e;font-weight:600}
 .err:empty{display:none}
-.ok b{display:block;font-weight:800;font-size:28px;margin-bottom:6px}
-@media(max-width:800px){.two{grid-template-columns:1fr}}
-@media(max-width:520px){form{grid-template-columns:1fr}}
-
-footer{padding:36px 0 44px;color:var(--mute);font-size:15px}
-.bar{position:fixed;inset:auto 0 0;z-index:30;display:none;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:var(--ink)}
-.bar a{flex:1;min-height:50px;display:grid;place-items:center;border-radius:8px;text-decoration:none;font-weight:600;background:#3a3c3b}
+.ok b{display:block;font-weight:700;font-size:26px;margin-bottom:6px}
+footer{padding:32px 0 40px;color:var(--ink2);font-size:15px}
+footer p+p{margin-top:6px}
+.bar{position:fixed;inset:auto 0 0;z-index:30;display:none;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:var(--bay)}
+.bar a{flex:1;min-height:50px;display:grid;place-items:center;border-radius:10px;text-decoration:none;font-weight:600;background:var(--bay2);color:#fff}
 .bar a.main{background:var(--paint);color:var(--on)}
-@media(max-width:800px){.bar{display:flex}footer{padding-bottom:110px}}
-/* keeps the buttons clear of the "Powered by Netlify" badge; remove once the badge is off */
 .badge .bar{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
-@media(max-width:800px){.badge footer{padding-bottom:170px}}
+@media(max-width:900px){
+  .menu{display:none}.langs{margin-left:auto}
+  .bay .wrap{grid-template-columns:1fr;padding-top:150px;padding-bottom:28px}
+  .ceiling{height:46%}
+  .two{grid-template-columns:1fr}
+  .bar{display:flex}footer{padding-bottom:110px}.badge footer{padding-bottom:170px}
+  #hCall{display:none}
+}
+@media(max-width:520px){form{grid-template-columns:1fr}.row .btn{flex:1 1 100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><clipPath id="carClip" clipPathUnits="objectBoundingBox"><path d="M.8108 .5689 .8074 .5281 .8010 .4872 .8010 .4762 .8005 .4753 .8010 .4422 .8005 .4413 .7853 .4337 .7676 .4303 .7588 .4303 .7343 .4107 .7319 .4099 .7265 .4048 .7250 .4048 .7172 .3980 .7142 .3971 .7064 .3912 .6971 .3869 .6946 .3844 .6892 .3818 .6858 .3818 .6819 .3793 .6735 .3776 .6667 .3656 .6647 .3546 .6544 .3512 .6407 .3537 .6275 .3512 .6118 .3503 .6113 .3495 .6039 .3495 .5956 .3478 .5672 .3469 .5667 .3461 .5441 .3461 .5436 .3452 .5176 .3461 .5172 .3469 .5064 .3469 .5010 .3486 .4892 .3495 .4760 .3520 .4691 .3554 .4647 .3554 .4593 .3588 .4495 .3622 .4436 .3665 .4402 .3673 .4368 .3707 .4333 .3716 .4255 .3784 .4206 .3810 .3863 .4124 .3828 .4175 .3740 .4260 .3721 .4294 .3652 .4354 .3549 .4481 .3480 .4456 .3319 .4456 .3147 .4490 .2902 .4515 .2868 .4532 .2814 .4532 .2618 .4592 .2480 .4651 .2441 .4685 .2377 .4711 .2221 .4855 .2152 .4940 .2093 .5034 .2044 .5170 .2010 .5502 .2000 .6071 .2029 .6139 .2652 .6207 .2662 .6224 .2721 .6505 .2892 .6718 .3358 .6718 .3525 .6556 .3676 .6344 .6103 .6301 .6108 .6293 .6324 .6293 .6451 .6556 .6618 .6718 .6912 .6718 .7083 .6548 .7137 .6293 .7157 .6250 .7417 .6131 .8088 .5918Z"/></clipPath><clipPath id="bodyClip" clipPathUnits="objectBoundingBox"><path clip-rule="evenodd" d="M.8074 .5247 .8034 .5043 .8015 .4881 .7868 .4923 .7863 .5451 .7853 .5459 .7730 .5383 .7711 .4660 .7750 .4643 .8005 .4609 .8010 .4422 .8005 .4413 .7853 .4337 .7740 .4311 .7578 .4294 .7554 .4311 .7495 .4320 .7152 .4141 .6824 .3920 .6799 .3895 .6824 .3852 .7235 .4031 .7172 .3980 .7142 .3971 .7005 .3878 .6971 .3869 .6931 .3835 .6892 .3818 .6858 .3818 .6819 .3793 .6735 .3776 .6667 .3656 .6647 .3546 .6515 .3512 .6407 .3546 .6402 .3537 .6206 .3520 .6201 .3512 .5848 .3486 .5843 .3495 .5574 .3503 .5569 .3512 .5412 .3520 .5407 .3529 .5044 .3546 .4775 .3597 .4735 .3622 .4520 .3707 .4426 .3767 .4392 .3801 .4363 .3810 .4319 .3852 .4279 .3869 .3956 .4158 .3897 .4235 .3799 .4328 .3770 .4379 .3681 .4456 .3559 .4481 .3480 .4456 .3319 .4456 .3147 .4490 .2902 .4515 .2868 .4532 .2814 .4532 .2755 .4558 .2711 .4558 .2480 .4651 .2441 .4685 .2377 .4711 .2289 .4787 .2196 .4881 .2093 .5034 .2074 .5077 .2039 .5196 .2020 .5340 .2020 .5527 .2083 .5527 .2093 .5544 .2196 .6088 .2534 .6105 .2534 .5995 .2529 .5986 .2534 .5978 .2534 .5859 .2554 .5706 .2574 .5612 .2627 .5442 .2657 .5374 .2735 .5238 .2814 .5145 .2926 .5060 .3015 .5026 .3083 .5026 .3088 .5017 .3093 .5026 .3162 .5026 .3279 .5077 .3363 .5145 .3441 .5238 .3520 .5374 .3574 .5510 .3623 .5706 .3642 .5859 .3642 .5978 .3647 .5986 .3642 .5995 .3642 .6105 .5980 .6071 .6029 .5918 .6211 .5918 .6216 .5808 .6240 .5655 .6279 .5510 .6333 .5374 .6412 .5238 .6490 .5145 .6574 .5077 .6662 .5034 .6760 .5026 .6765 .5017 .6770 .5026 .6838 .5026 .6926 .5060 .7039 .5145 .7118 .5238 .7196 .5374 .7250 .5510 .7299 .5706 .7319 .5859 .7319 .5918 .7363 .5918 .7466 .5876 .8049 .5391ZM.2760 .4906 .2652 .4974 .2407 .5094 .2382 .5629 .2373 .5689 .2260 .5578 .2221 .5162 .2113 .5077 .2127 .5060 .2446 .4915 .2676 .4906 .2681 .4898 .2755 .4898ZM.6814 .4014 .6799 .4150 .6632 .4371 .5868 .4396 .5863 .4405 .5172 .4439 .5167 .4447 .4245 .4490 .4211 .4498 .4206 .4566 .4083 .4600 .3902 .4575 .3868 .4558 .4069 .4243 .4206 .4226 .4211 .4235 .4211 .4405 .4289 .4252 .4358 .4167 .4377 .4124 .4402 .4107 .4510 .3980 .4588 .3912 .4760 .3801 .5034 .3699 .5108 .3690 .5137 .3673 .5319 .3656 .5324 .3648 .5525 .3648 .5529 .3656 .5799 .3665 .5975 .3699 .6029 .3699 .6123 .3733 .6172 .3733 .6314 .3784 .6353 .3784 .6451 .3827 .6490 .3827 .6559 .3861 .6588 .3861 .6672 .3895 .6779 .3912Z"/></clipPath></svg>
-
 <header class="top"><div class="wrap">
   <a class="brand" href="#top" id="bName">Raba Autopesula</a>
-  <nav class="menu"><a href="#teenused" data-t="nServ">Teenused</a><a href="#arvustused" data-t="nRev">Arvustused</a><a href="#kkk" data-t="nFaq">KKK</a><a href="#kontakt" data-t="nCon">Kontakt</a></nav>
+  <nav class="menu"><a href="#teenused" data-t="nServ">Teenused</a><a href="#kkk" data-t="nFaq">KKK</a><a href="#kontakt" data-t="nCon">Kontakt</a></nav>
   <div class="langs" role="group" aria-label="Keel"><button data-l="et">ET</button><button data-l="en">EN</button><button data-l="ru">RU</button></div>
 </div></header>
 
-<section class="stage" id="top" style="--cut:100%">
-  <div class="scene" id="scene">
-    <img class="bg" src="https://images.unsplash.com/photo-1714008384412-97137b26ab42?fm=jpg&amp;q=72&amp;w=1800&amp;auto=format&amp;fit=crop" alt="" width="1600" height="923" fetchpriority="high">
-    <div class="name" id="name" aria-hidden="true"></div>
-    <div class="car"><img src="https://images.unsplash.com/photo-1714008384412-97137b26ab42?fm=jpg&amp;q=72&amp;w=1800&amp;auto=format&amp;fit=crop" alt="" width="1600" height="923"><div class="body"></div></div>
-    <div class="mudwrap" id="mudwrap"><svg class="mud" preserveAspectRatio="none" viewBox="0 0 800 461" aria-hidden="true"><filter id="dirt" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".014 .034" numOctaves="4" seed="7"/><feColorMatrix values="0 0 0 0 .40  0 0 0 0 .33  0 0 0 0 .23  0 0 0 1.9 -.66"/></filter><filter id="spec" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 .36  0 0 0 0 .29  0 0 0 0 .2  0 0 0 1.3 -.66"/></filter><rect y="150" width="800" height="180" filter="url(#dirt)"/><rect y="150" width="800" height="180" filter="url(#spec)"/></svg></div>
-  </div>
-  <div class="dirt"></div>
-  <div class="edge"></div>
-  <input type="range" min="0" max="100" value="66" id="cut" aria-label="">
-  <div class="grab" id="grab"></div>
-  <div class="wrap pitch">
-    <div><p class="rate" id="rate" hidden></p><h1 id="hTitle"></h1></div>
-    <div><p id="hLead"></p><div class="row"><a class="btn" href="#teenused" data-t="seePrices">Vaata hinda</a><a class="btn alt" id="hCall" href="#kontakt" data-t="bCall">Helista</a></div></div>
+<section class="bay" id="top">
+  <div class="ceiling" aria-hidden="true"><svg viewBox="0 0 1300 480" preserveAspectRatio="xMidYMin slice" id="hex"></svg></div>
+  <div class="wrap">
+    <div>
+      <p class="rate" id="rate" hidden><span class="stars" id="rStars"></span><span><b id="rateN"></b> <span id="rateT"></span></span></p>
+      <h1 id="hTitle"></h1>
+      <p class="lead" id="hLead"></p>
+      <div class="row"><a class="btn ghost" id="hCall" href="#kontakt" hidden><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span data-t="bCall">Helista</span></a></div>
+    </div>
+    <div class="card" aria-live="polite">
+      <h2 data-t="sTitle"></h2>
+      <fieldset class="sizes" id="sizes"></fieldset>
+      <div id="svcList"></div>
+      <div class="sum"><ul id="sumList"></ul><span class="mute" data-t="totalL"></span><span class="total" id="total"></span></div>
+      <a class="btn" href="#kontakt" data-t="sumCta"></a>
+      <p id="sumNote"></p>
+    </div>
   </div>
 </section>
 
-<section class="sec light" id="teenused"><div class="wrap build">
-  <header><h2 data-t="sTitle"></h2><p class="mute" data-t="sNote"></p></header>
-  <div><fieldset class="sizes" id="sizes"></fieldset><div id="svcList"></div></div>
-  <aside class="sum" aria-live="polite"><ul id="sumList"></ul><div class="total" id="total"></div><a class="btn" href="#kontakt" data-t="sumCta"></a><p class="mute" id="sumNote"></p></aside>
-</div></section>
+<section class="sec" id="teenused"><div class="wrap"><h2 data-t="svTitle"></h2><div class="services" id="svcInfo"></div></div></section>
 
-<section class="sec water"><div class="wrap">
-  <div><h2 data-t="wTitle"></h2><p data-t="wText"></p><div class="tog" role="group" id="tog"><button data-c="0" aria-pressed="false" data-t="wOff"></button><button data-c="1" aria-pressed="true" data-t="wOn"></button></div></div>
-  <canvas id="beads" role="img"></canvas>
-</div></section>
-
-<section class="sec light"><div class="wrap"><h2 data-t="hTitle2"></h2><ol class="steps" id="steps"></ol></div></section>
+<section class="sec light" id="work" hidden><div class="wrap"><h2 data-t="gTitle"></h2><div class="gal" id="gal"></div></div></section>
 
 <section class="sec"><div class="wrap two">
-  <div id="arvustused"><h2 data-t="rTitle"></h2><div class="rv" id="rvList"></div></div>
+  <div id="reviews" hidden><h2 data-t="rTitle"></h2><div class="rv" id="rvList"></div></div>
   <div id="kkk"><h2 data-t="fTitle"></h2><div class="faq" id="faqList"></div></div>
 </div></section>
 
@@ -229,25 +202,26 @@ footer{padding:36px 0 44px;color:var(--mute);font-size:15px}
 </div></section>
 
 <footer><div class="wrap"><p id="foot"></p><p id="demoBar" hidden></p></div></footer>
-<nav class="bar" aria-label="Kiirkontakt"><a id="bCall" href="#kontakt" data-t="bCall">Helista</a><a id="bWa" href="#kontakt">WhatsApp</a><a class="main" href="#kontakt" data-t="bQuote">Pakkumine</a></nav>
+<nav class="bar" aria-label="Kiirkontakt"><a id="bCall" href="#kontakt" data-t="bCall">Helista</a><a id="bWa" href="#kontakt">WhatsApp</a><a class="main" href="#kontakt" data-t="bQuote">Broneeri</a></nav>
 
 <script>
 {
 const BIZ={"name": "Raba Autopesula", "short": "Raba Autopesula", "city": {"et": "Pärnus", "en": "in Pärnu", "ru": "в Пярну"}, "phone": "+372 5555 0000", "email": "info@laige-demo.ee", "address": "Näidise tn 1, Tallinn", "hours": {"et": "E–R 9–19, L 10–16", "en": "Mon–Fri 9–19, Sat 10–16", "ru": "Пн–Пт 9–19, Сб 10–16"}, "rating": null, "lang": "et", "demo": "for", "paint": ["#b91c1c", "#f87171", "#450a0a"], "title": {"et": "Käsipesu ilma järjekorrata", "en": "Hand wash, no queue", "ru": "Ручная мойка без очереди"}, "lead": {"et": "Broneeri aeg ja keegi ei kraabi harjadega su auto värvi. Professionaalne autokeemia, nõu otse autopesijalt. Raba ja Oja tänava nurgal, Pärnus.", "en": "Book a time and nobody scratches your paint with brushes. Professional products and advice straight from the washer. Corner of Raba and Oja street, Pärnu.", "ru": "Запишитесь заранее, и никто не поцарапает краску щётками. Профессиональная химия и совет прямо от мойщика. Угол улиц Раба и Оя, Пярну."}};
 const SIZE=[1,1.2,1.4]; // price factor: car, SUV, van
 const T={
-et:{wDay:"Millal sobib?",errTime:"Vali kellaaeg.",sTitle:"Vali teenused, näed hinda",sizeL:"Auto suurus",sizes:["Sõiduauto", "Maastur", "Kaubik"],sumCta:"Vali aeg",none:"Vali vähemalt üks teenus",noneForm:"Teenust pole valitud. Kirjelda soovi lisainfos.",sumNote:"Lõpliku hinna ütleme enne töö algust.",demoPrice:"Hinnad on näidised. Päris lehele tulevad teie hinnad.",wTitle:"Vesi ei jää keraamikale pidama",wText:"Libista üle värvi, et vett pritsida. Keraamilise kaitsega tõmbub vesi tilkadeks ja veereb maha. Ilma kaitseta jääb see laiali ja jätab kuivades plekid.",wOff:"Kaitseta",wOn:"Keraamikaga",wAlt:"Veepiisad auto värvil",okDemoT:"Näidis töötab",errSend:"Päringut ei õnnestunud saata. Proovi uuesti või helista.",nServ:"Teenused",nRev:"Arvustused",nFaq:"KKK",nCon:"Kontakt",cta:"Küsi pakkumist",hTitle:"Auto nagu salongist, iga kord",hLead:c=>`Käsipesu, salongipuhastus, poleerimine ja keraamiline kaitse ${c}. Pane pakett kokku ja näed hinda kohe.`,seePrices:"Arvuta hind",pRate:"Google'i hinnang",pHandV:"Käsitsi",pHand:"iga pesu",pFixV:"Fikseeritud",pFix:"hinnad",after:"Pärast",before:"Enne",drag:"Lohista, et auto puhtaks teha",sNote:"Lõplik hind sõltub auto suurusest ja seisukorrast. Ütleme selle enne töö algust.",from:"alates",hTitle2:"Kuidas see käib",rTitle:"Mida kliendid ütlevad",rPh:"Siia tulevad teie päris Google'i arvustused.",rPhCard:"Kliendi arvustus Google'ist",fTitle:"Korduma kippuvad küsimused",cTitle:"Broneeri aeg",cLead:"Vali päev ja kellaaeg. Kinnitame selle ühe tööpäeva jooksul.",lAddr:"Aadress",lPhone:"Telefon",lMail:"E-post",lHours:"Lahtiolekuajad",fName:"Nimi",fPhone:"Telefon",fCar:"Auto mark ja mudel",fSvc:"Teenus",fMsg:"Lisainfo",send:"Broneeri aeg",bCall:"Helista",bQuote:"Broneeri",errReq:"Lisa palun nimi ja telefoninumber.",okT:"Soov saadetud",okLive:"Aitäh! Kinnitame aja ühe tööpäeva jooksul.",okDemo:"See on näidisleht, seega broneeringut ei saadetud. Päris lehel jõuaks see kohe teieni.",demoSample:"Näidisleht: nimi, hinnad ja kontaktid on näidisandmed.",demoBlank:"Näidisleht. Siia tulevad teie nimi, värvid, hinnad ja kontaktid.",demoFor:n=>`Kujunduse näidis ettevõttele ${n}. See ei ole ${n} ametlik veebileht.`,ph:"Siia tuleb teie info",rights:"Kõik õigused kaitstud",
+et:{totalL:"Kokku",gTitle:"Meie tööd",svTitle:"Teenused ja hinnad",wDay:"Millal sobib?",errTime:"Vali kellaaeg.",sTitle:"Vali teenus",sizeL:"Auto suurus",sizes:["Sõiduauto", "Maastur", "Kaubik"],sumCta:"Vali aeg",none:"Vali vähemalt üks teenus",noneForm:"Teenust pole valitud. Kirjelda soovi lisainfos.",sumNote:"Lõpliku hinna ütleme enne töö algust.",demoPrice:"Hinnad on näidised. Päris lehele tulevad teie hinnad.",wTitle:"Vesi ei jää keraamikale pidama",wText:"Libista üle värvi, et vett pritsida. Keraamilise kaitsega tõmbub vesi tilkadeks ja veereb maha. Ilma kaitseta jääb see laiali ja jätab kuivades plekid.",wOff:"Kaitseta",wOn:"Keraamikaga",wAlt:"Veepiisad auto värvil",okDemoT:"Näidis töötab",errSend:"Päringut ei õnnestunud saata. Proovi uuesti või helista.",nServ:"Teenused",nRev:"Arvustused",nFaq:"KKK",nCon:"Kontakt",cta:"Küsi pakkumist",hTitle:"Käsipesu, poleerimine ja keraamiline kaitse",hLead:c=>`Teeme ${c}. Vali teenus, vaata hinda ja broneeri aeg. Kinnitame selle ühe tööpäeva jooksul.`,seePrices:"Arvuta hind",pRate:"Google'i hinnang",pHandV:"Käsitsi",pHand:"iga pesu",pFixV:"Fikseeritud",pFix:"hinnad",after:"Pärast",before:"Enne",drag:"Lohista, et auto puhtaks teha",sNote:"Lõplik hind sõltub auto suurusest ja seisukorrast. Ütleme selle enne töö algust.",from:"alates",hTitle2:"Kuidas see käib",rTitle:"Mida kliendid ütlevad",rPh:"Siia tulevad teie päris Google'i arvustused.",rPhCard:"Kliendi arvustus Google'ist",fTitle:"Korduma kippuvad küsimused",cTitle:"Broneeri aeg",cLead:"Vali päev ja kellaaeg. Kinnitame selle ühe tööpäeva jooksul.",lAddr:"Aadress",lPhone:"Telefon",lMail:"E-post",lHours:"Lahtiolekuajad",fName:"Nimi",fPhone:"Telefon",fCar:"Auto mark ja mudel",fSvc:"Teenus",fMsg:"Lisainfo",send:"Broneeri aeg",bCall:"Helista",bQuote:"Broneeri",errReq:"Lisa palun nimi ja telefoninumber.",okT:"Soov saadetud",okLive:"Aitäh! Kinnitame aja ühe tööpäeva jooksul.",okDemo:"See on näidisleht, seega broneeringut ei saadetud. Päris lehel jõuaks see kohe teieni.",demoSample:"Näidisleht: nimi, hinnad ja kontaktid on näidisandmed.",demoBlank:"Näidisleht. Siia tulevad teie nimi, värvid, hinnad ja kontaktid.",demoFor:n=>`Kujunduse näidis ettevõttele ${n}. See ei ole ${n} ametlik veebileht.`,ph:"Siia tuleb teie info",rights:"Kõik õigused kaitstud",
 svc:[["Välipesu","Käsipesu, velgede puhastus, kuivatus ja kiire vaha.","39","1 h"],["Salongipuhastus","Tolmuimemine, plastide ja klaaside puhastus, matid.","59","2 h"],["Täispesu","Välipesu ja salongipuhastus koos, auto puhas seest ja väljast.","89","3 h"],["Keemiline puhastus","Istmete ja põrandate märgpesu, plekkide eemaldus.","149","4–6 h"],["Poleerimine","Kriimude ja swirl-märkide eemaldus, sügav läige tagasi.","249","1 päev"],["Keraamiline kaitse","Kauakestev läige, vesi pärlendub ja auto püsib kauem puhas.","449","1–2 päeva"]],
 steps:[["Vali teenus ja aeg","Siin lehel või helista."],["Kinnitame aja","Ühe tööpäeva jooksul."],["Teeme töö","Hoolikalt ja käsitsi."],["Sõidad särades","Maksad, kui oled rahul."]],
 faq:[["Kui kaua töö aega võtab?","Välipesu umbes tund, poleerimine ja keraamiline kaitse 1–2 päeva. Täpse aja ütleme broneerimisel."],["Kas pean autoga kohal ootama?","Ei pea. Toome auto valmis ja anname teada, kui saad selle ära viia."],["Kuidas saab maksta?","Kaardiga või pangaülekandega pärast töö lõppu."],["Kas teete ka suuri autosid ja kaubikuid?","Jah. Suuremate autode hind on veidi kõrgem, ütleme selle enne töö algust."]]},
-en:{wDay:"When suits you?",errTime:"Pick a time.",sTitle:"Pick services, see the price",sizeL:"Car size",sizes:["Car", "SUV", "Van"],sumCta:"Pick a time",none:"Pick at least one service",noneForm:"No service picked. Describe what you need below.",sumNote:"We confirm the final price before we start.",demoPrice:"Prices are samples. Your own prices go on the real site.",wTitle:"Water won't stay on ceramic",wText:"Swipe over the paint to spray water. With a ceramic coating it pulls into beads and rolls off. Without one it spreads out and leaves spots when it dries.",wOff:"No coating",wOn:"Ceramic",wAlt:"Water drops on car paint",okDemoT:"The demo works",errSend:"The request could not be sent. Try again or call us.",nServ:"Services",nRev:"Reviews",nFaq:"FAQ",nCon:"Contact",cta:"Get a quote",hTitle:"Showroom clean, every time",hLead:c=>`Hand wash, interior cleaning, polishing and ceramic coating ${c}. Build your package and see the price right away.`,seePrices:"Work out my price",pRate:"Google rating",pHandV:"By hand",pHand:"every wash",pFixV:"Fixed",pFix:"prices",after:"After",before:"Before",drag:"Drag to clean the car",sNote:"The final price depends on the size and condition of the car. We tell you before we start.",from:"from",hTitle2:"How it works",rTitle:"What customers say",rPh:"Your real Google reviews go here.",rPhCard:"A customer review from Google",fTitle:"Frequently asked questions",cTitle:"Book a time",cLead:"Pick a day and time. We confirm it within one working day.",lAddr:"Address",lPhone:"Phone",lMail:"Email",lHours:"Opening hours",fName:"Name",fPhone:"Phone",fCar:"Car make and model",fSvc:"Service",fMsg:"Anything else",send:"Book this time",bCall:"Call",bQuote:"Book",errReq:"Please add your name and phone number.",okT:"Request sent",okLive:"Thanks! We'll confirm the time within one working day.",okDemo:"This is a demo page, so nothing was booked. On the real site it would reach you straight away.",demoSample:"Demo page: name, prices and contact details are sample content.",demoBlank:"Demo page. Your name, colours, prices and contact details go here.",demoFor:n=>`Design demo made for ${n}. This is not the official ${n} website.`,ph:"Your details go here",rights:"All rights reserved",
+en:{totalL:"Total",gTitle:"Our work",svTitle:"Services and prices",wDay:"When suits you?",errTime:"Pick a time.",sTitle:"Pick a service",sizeL:"Car size",sizes:["Car", "SUV", "Van"],sumCta:"Pick a time",none:"Pick at least one service",noneForm:"No service picked. Describe what you need below.",sumNote:"We confirm the final price before we start.",demoPrice:"Prices are samples. Your own prices go on the real site.",wTitle:"Water won't stay on ceramic",wText:"Swipe over the paint to spray water. With a ceramic coating it pulls into beads and rolls off. Without one it spreads out and leaves spots when it dries.",wOff:"No coating",wOn:"Ceramic",wAlt:"Water drops on car paint",okDemoT:"The demo works",errSend:"The request could not be sent. Try again or call us.",nServ:"Services",nRev:"Reviews",nFaq:"FAQ",nCon:"Contact",cta:"Get a quote",hTitle:"Hand wash, polishing and ceramic coating",hLead:c=>`Based ${c}. Pick a service, see the price and book a time. We confirm it within one working day.`,seePrices:"Work out my price",pRate:"Google rating",pHandV:"By hand",pHand:"every wash",pFixV:"Fixed",pFix:"prices",after:"After",before:"Before",drag:"Drag to clean the car",sNote:"The final price depends on the size and condition of the car. We tell you before we start.",from:"from",hTitle2:"How it works",rTitle:"What customers say",rPh:"Your real Google reviews go here.",rPhCard:"A customer review from Google",fTitle:"Frequently asked questions",cTitle:"Book a time",cLead:"Pick a day and time. We confirm it within one working day.",lAddr:"Address",lPhone:"Phone",lMail:"Email",lHours:"Opening hours",fName:"Name",fPhone:"Phone",fCar:"Car make and model",fSvc:"Service",fMsg:"Anything else",send:"Book this time",bCall:"Call",bQuote:"Book",errReq:"Please add your name and phone number.",okT:"Request sent",okLive:"Thanks! We'll confirm the time within one working day.",okDemo:"This is a demo page, so nothing was booked. On the real site it would reach you straight away.",demoSample:"Demo page: name, prices and contact details are sample content.",demoBlank:"Demo page. Your name, colours, prices and contact details go here.",demoFor:n=>`Design demo made for ${n}. This is not the official ${n} website.`,ph:"Your details go here",rights:"All rights reserved",
 svc:[["Exterior wash","Hand wash, wheel cleaning, drying and a quick wax.","39","1 h"],["Interior clean","Vacuuming, plastics and glass, mats.","59","2 h"],["Full wash","Exterior and interior together, clean inside and out.","89","3 h"],["Deep interior clean","Wet cleaning of seats and floors, stain removal.","149","4–6 h"],["Polishing","Removes scratches and swirls, brings back deep gloss.","249","1 day"],["Ceramic coating","Long-lasting gloss, water beads off and the car stays clean longer.","449","1–2 days"]],
 steps:[["Pick a service and time","On this page, or call."],["We confirm the time","Within one working day."],["We do the work","Carefully, by hand."],["Drive off shining","Pay when you're happy."]],
 faq:[["How long does it take?","An exterior wash takes about an hour, polishing and ceramic coating 1–2 days. We confirm the time when you book."],["Do I have to wait on site?","No. We let you know when the car is ready to collect."],["How can I pay?","By card or bank transfer when the work is done."],["Do you do large cars and vans?","Yes. Larger vehicles cost a little more, and we tell you before we start."]]},
-ru:{wDay:"Когда вам удобно?",errTime:"Выберите время.",sTitle:"Выберите услуги и узнайте цену",sizeL:"Размер машины",sizes:["Легковая", "Внедорожник", "Фургон"],sumCta:"Выбрать время",none:"Выберите хотя бы одну услугу",noneForm:"Услуга не выбрана. Опишите, что нужно, в комментарии.",sumNote:"Итоговую цену назовём до начала работы.",demoPrice:"Цены примерные. На настоящем сайте будут ваши цены.",wTitle:"Вода не держится на керамике",wText:"Проведите по краске, чтобы брызнуть водой. С керамикой вода собирается в капли и скатывается. Без защиты она растекается и оставляет пятна, когда высохнет.",wOff:"Без защиты",wOn:"С керамикой",wAlt:"Капли воды на краске автомобиля",okDemoT:"Демо работает",errSend:"Не удалось отправить запрос. Попробуйте ещё раз или позвоните.",nServ:"Услуги",nRev:"Отзывы",nFaq:"Вопросы",nCon:"Контакты",cta:"Узнать цену",hTitle:"Машина как из салона, каждый раз",hLead:c=>`Ручная мойка, химчистка салона, полировка и керамика ${c}. Соберите пакет и сразу увидите цену.`,seePrices:"Рассчитать цену",pRate:"Оценка в Google",pHandV:"Вручную",pHand:"каждая мойка",pFixV:"Фиксированные",pFix:"цены",after:"После",before:"До",drag:"Потяните, чтобы помыть машину",sNote:"Итоговая цена зависит от размера и состояния машины. Мы скажем её до начала работы.",from:"от",hTitle2:"Как это работает",rTitle:"Что говорят клиенты",rPh:"Здесь будут ваши настоящие отзывы из Google.",rPhCard:"Отзыв клиента из Google",fTitle:"Частые вопросы",cTitle:"Записаться",cLead:"Выберите день и время. Подтвердим запись в течение рабочего дня.",lAddr:"Адрес",lPhone:"Телефон",lMail:"Эл. почта",lHours:"Часы работы",fName:"Имя",fPhone:"Телефон",fCar:"Марка и модель",fSvc:"Услуга",fMsg:"Комментарий",send:"Записаться",bCall:"Позвонить",bQuote:"Запись",errReq:"Пожалуйста, укажите имя и телефон.",okT:"Запрос отправлен",okLive:"Спасибо! Подтвердим время в течение рабочего дня.",okDemo:"Это демо-страница, поэтому запись не отправлена. На настоящем сайте она сразу придёт вам.",demoSample:"Демо-страница: название, цены и контакты примерные.",demoBlank:"Демо-страница. Здесь будут ваше название, цвета, цены и контакты.",demoFor:n=>`Демо-дизайн для компании ${n}. Это не официальный сайт ${n}.`,ph:"Здесь будут ваши данные",rights:"Все права защищены",
+ru:{totalL:"Итого",gTitle:"Наши работы",svTitle:"Услуги и цены",wDay:"Когда вам удобно?",errTime:"Выберите время.",sTitle:"Выберите услугу",sizeL:"Размер машины",sizes:["Легковая", "Внедорожник", "Фургон"],sumCta:"Выбрать время",none:"Выберите хотя бы одну услугу",noneForm:"Услуга не выбрана. Опишите, что нужно, в комментарии.",sumNote:"Итоговую цену назовём до начала работы.",demoPrice:"Цены примерные. На настоящем сайте будут ваши цены.",wTitle:"Вода не держится на керамике",wText:"Проведите по краске, чтобы брызнуть водой. С керамикой вода собирается в капли и скатывается. Без защиты она растекается и оставляет пятна, когда высохнет.",wOff:"Без защиты",wOn:"С керамикой",wAlt:"Капли воды на краске автомобиля",okDemoT:"Демо работает",errSend:"Не удалось отправить запрос. Попробуйте ещё раз или позвоните.",nServ:"Услуги",nRev:"Отзывы",nFaq:"Вопросы",nCon:"Контакты",cta:"Узнать цену",hTitle:"Ручная мойка, полировка и керамика",hLead:c=>`Работаем ${c}. Выберите услугу, узнайте цену и запишитесь. Подтвердим время в течение рабочего дня.`,seePrices:"Рассчитать цену",pRate:"Оценка в Google",pHandV:"Вручную",pHand:"каждая мойка",pFixV:"Фиксированные",pFix:"цены",after:"После",before:"До",drag:"Потяните, чтобы помыть машину",sNote:"Итоговая цена зависит от размера и состояния машины. Мы скажем её до начала работы.",from:"от",hTitle2:"Как это работает",rTitle:"Что говорят клиенты",rPh:"Здесь будут ваши настоящие отзывы из Google.",rPhCard:"Отзыв клиента из Google",fTitle:"Частые вопросы",cTitle:"Записаться",cLead:"Выберите день и время. Подтвердим запись в течение рабочего дня.",lAddr:"Адрес",lPhone:"Телефон",lMail:"Эл. почта",lHours:"Часы работы",fName:"Имя",fPhone:"Телефон",fCar:"Марка и модель",fSvc:"Услуга",fMsg:"Комментарий",send:"Записаться",bCall:"Позвонить",bQuote:"Запись",errReq:"Пожалуйста, укажите имя и телефон.",okT:"Запрос отправлен",okLive:"Спасибо! Подтвердим время в течение рабочего дня.",okDemo:"Это демо-страница, поэтому запись не отправлена. На настоящем сайте она сразу придёт вам.",demoSample:"Демо-страница: название, цены и контакты примерные.",demoBlank:"Демо-страница. Здесь будут ваше название, цвета, цены и контакты.",demoFor:n=>`Демо-дизайн для компании ${n}. Это не официальный сайт ${n}.`,ph:"Здесь будут ваши данные",rights:"Все права защищены",
 svc:[["Наружная мойка","Ручная мойка, чистка дисков, сушка и быстрый воск.","39","1 ч"],["Уборка салона","Пылесос, пластик и стёкла, коврики.","59","2 ч"],["Комплексная мойка","Снаружи и внутри, машина чистая полностью.","89","3 ч"],["Химчистка","Влажная чистка сидений и пола, удаление пятен.","149","4–6 ч"],["Полировка","Убираем царапины и паутинку, возвращаем глубокий блеск.","249","1 день"],["Керамическое покрытие","Долгий блеск, вода скатывается, машина дольше чистая.","449","1–2 дня"]],
 steps:[["Выберите услугу и время","На сайте или по телефону."],["Мы подтвердим время","В течение рабочего дня."],["Мы делаем работу","Аккуратно и вручную."],["Уезжаете с блеском","Оплата, когда вы довольны."]],
 faq:[["Сколько это занимает?","Наружная мойка около часа, полировка и керамика 1–2 дня. Точное время скажем при записи."],["Нужно ли ждать на месте?","Нет. Мы сообщим, когда машина будет готова."],["Как можно оплатить?","Картой или банковским переводом после работы."],["Работаете с большими машинами и бусами?","Да. Для больших машин цена немного выше, мы скажем её заранее."]]}};
+const STAR='<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg>';
 const $=id=>document.getElementById(id);
 const root=document.documentElement,still=matchMedia("(prefers-reduced-motion:reduce)").matches;
 let L=BIZ.lang;try{const s=localStorage.getItem("siteLang:"+BIZ.name);if(s&&T[s])L=s}catch(e){}
@@ -282,87 +256,28 @@ function render(){
   const t=T[L];root.lang=L;
   document.querySelectorAll("[data-t]").forEach(e=>{const v=t[e.dataset.t];if(typeof v==="string")e.textContent=v});
   document.querySelectorAll(".langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===L));
-  $("cut").setAttribute("aria-label",t.drag);$("beads").setAttribute("aria-label",t.wAlt);
-  $("hTitle").textContent=(BIZ.title&&BIZ.title[L])||t.hTitle;
+    $("hTitle").textContent=(BIZ.title&&BIZ.title[L])||t.hTitle;
   $("hLead").textContent=(BIZ.lead&&BIZ.lead[L])||t.hLead(BIZ.city[L]);
-  if(BIZ.rating){$("rate").hidden=false;$("rate").textContent="★ "+BIZ.rating+" "+t.pRate}
+  if(BIZ.rating){$("rate").hidden=false;$("rateN").textContent=String(BIZ.rating).replace(".",L==="en"?".":",");$("rateT").textContent=t.pRate}
   $("sizes").innerHTML=`<legend>${t.sizeL}</legend>`+t.sizes.map((s,i)=>`<label><input type="radio" name="size" value="${i}"${i===size?" checked":""}><span>${s}</span></label>`).join("");
   $("svcList").innerHTML=t.svc.map((s,i)=>`<label class="svc"><input type="checkbox" value="${i}"><i></i><b>${s[0]}</b><span class="pr"></span><small>${s[1]}</small><small>${s[3]}</small></label>`).join("");
   $("sumNote").textContent=demo?t.demoPrice:t.sumNote;
-  $("steps").innerHTML=t.steps.map(s=>`<li><b>${s[0]}</b><span class="mute">${s[1]}</span></li>`).join("");
   $("faqList").innerHTML=t.faq.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join("");
-  const rv=BIZ.reviews||[];$("rvList").replaceChildren(...(rv.length?rv.map(r=>{const a=document.createElement("article"),s=document.createElement("span"),p=document.createElement("p"),c=document.createElement("span");s.className="stars";s.textContent="★".repeat(r.stars||5);p.textContent=r.text;c.className="mute";c.textContent=r.name;a.append(s,p,c);return a}):[Object.assign(document.createElement("p"),{className:"mute",textContent:t.rPh})]));
+  const rv=BIZ.reviews||[];$("reviews").hidden=!rv.length;$("rvList").replaceChildren(...rv.map(r=>{const a=document.createElement("figure"),s=document.createElement("span"),p=document.createElement("blockquote"),c=document.createElement("figcaption");s.className="stars";s.innerHTML=STAR.repeat(r.stars||5);s.setAttribute("aria-label",(r.stars||5)+"/5");p.textContent=r.text;c.textContent=r.name;a.append(s,p,c);return a}));
   $("iAddr").textContent=ph?t.ph:BIZ.address;$("iPhone").textContent=ph?t.ph:BIZ.phone;$("iMail").textContent=ph?t.ph:BIZ.email;$("iHours").textContent=ph?t.ph:BIZ.hours[L];
   $("foot").textContent=`© 2026 ${(BIZ.shortL&&BIZ.shortL[L])||BIZ.name}. ${t.rights}.`;
   if(demo){$("demoBar").hidden=false;$("demoBar").textContent=BIZ.demo==="for"?t.demoFor(BIZ.name):BIZ.demo==="blank"?t.demoBlank:t.demoSample}
-  if(tel&&!ph){$("bCall").href=$("hCall").href="tel:"+tel;$("bWa").href="https://wa.me/"+tel.replace("+","")}
-  setName();sum();
+  if(tel&&!ph){$("bCall").href=$("hCall").href="tel:"+tel;$("hCall").hidden=false;$("bWa").href="https://wa.me/"+tel.replace("+","")}
+  const nm=(BIZ.shortL&&BIZ.shortL[L])||BIZ.short;$("bName").textContent=nm;
+  const ph2=BIZ.photos||[];$("work").hidden=!ph2.length;$("gal").innerHTML=ph2.map(p=>`<figure><img src="${p.src}" alt="${(p.alt&&p.alt[L])||""}" loading="lazy" width="${p.w||1200}" height="${p.h||900}"></figure>`).join("");
+  $("svcInfo").innerHTML=t.svc.map((s,i)=>`<div><b>${s[0]}<span>${t.from} €${price(i)}</span></b><p>${s[1]}</p><small>${s[3]}</small></div>`).join("");
+  if(BIZ.rating)$("rStars").innerHTML=STAR.repeat(5);
+  sum();
 }
 document.querySelectorAll(".langs button").forEach(b=>b.addEventListener("click",()=>{L=b.dataset.l;try{localStorage.setItem("siteLang:"+BIZ.name,L)}catch(e){}render()}));
-$("sizes").addEventListener("change",e=>{size=+e.target.value;sum()});
+$("sizes").addEventListener("change",e=>{size=+e.target.value;render()});
 $("svcList").addEventListener("change",e=>{const i=+e.target.value;
   if(e.target.checked){pick.add(i);if(i===2){pick.delete(0);pick.delete(1)}if(i<2){pick.delete(2)}}else pick.delete(i);sum()});
-
-/* name behind the car: fit to the visible width */
-const nm=$("name"),stage=$("top"),scene=$("scene");
-function setName(){const n=(BIZ.shortL&&BIZ.shortL[L])||BIZ.short,w=n.split(" "),lines=n.length>11&&w.length>1?[w.slice(0,-1).join(" "),w.at(-1)]:[n];
-  nm.replaceChildren(...lines.map(x=>Object.assign(document.createElement("span"),{textContent:x})));stage.style.setProperty("--lines",lines.length);$("bName").textContent=n;fit()}
-function fit(){
-  const W=scene.offsetWidth,n=nm.children.length,view=Math.min(stage.clientWidth*.93,W*.96);
-  nm.style.fontSize="100px";const w=Math.max(...[...nm.children].map(s=>{const r=document.createRange();r.selectNodeContents(s);return r.getBoundingClientRect().width}))/(1+(+stage.style.getPropertyValue("--s")||0)*.14);
-  nm.style.fontSize=Math.min(view/w*100,W*(n>1?.13:.235))+"px";
-}
-addEventListener("resize",fit);document.fonts&&document.fonts.ready.then(fit);
-
-/* wipe the dirt */
-const cut=$("cut"),mud=$("mudwrap");
-function wipe(v){stage.style.setProperty("--cut",v+"%");
-  const a=stage.getBoundingClientRect(),b=scene.getBoundingClientRect();mud.style.clipPath=`inset(0 0 0 ${Math.max(0,((a.left+a.width*v/100)-b.left)/b.width*100)}%)`}
-let run=0;cut.addEventListener("input",()=>{run=0;wipe(+cut.value)});
-/* own touch handling: iOS only moves a native slider when its small thumb is hit */
-{const g=$("grab");let held=0,drag=0,x0=0,y0=0;const to=e=>{const b=stage.getBoundingClientRect();run=0;cut.value=Math.min(100,Math.max(0,(e.clientX-b.left)/b.width*100));wipe(+cut.value)};
- g.addEventListener("pointerdown",e=>{held=1;drag=e.pointerType==="mouse";x0=e.clientX;y0=e.clientY;if(drag){g.setPointerCapture(e.pointerId);to(e)}});
- g.addEventListener("pointermove",e=>{if(!held)return;const dx=Math.abs(e.clientX-x0),dy=Math.abs(e.clientY-y0);if(!drag&&dx>6&&dx>dy)drag=1;if(drag)to(e)});
- g.addEventListener("pointerup",e=>{if(held&&(drag||Math.hypot(e.clientX-x0,e.clientY-y0)<6))to(e);held=0});
- g.addEventListener("pointercancel",()=>held=0)}
-if(still)wipe(66);else{run=performance.now();const go=n=>{if(!run)return;const p=Math.min(1,Math.max(0,(n-run-350)/1500)),e=1-Math.pow(1-p,3);wipe(4+62*e);if(p<1)requestAnimationFrame(go);else run=0};wipe(4);requestAnimationFrame(go)}
-addEventListener("resize",()=>wipe(+cut.value));
-if(!still){let q=0;addEventListener("scroll",()=>{if(q)return;q=1;requestAnimationFrame(()=>{q=0;const s=Math.min(1,Math.max(0,scrollY/stage.offsetHeight));stage.style.setProperty("--s",s.toFixed(3));if(!run&&s<1)wipe(+cut.value)})},{passive:true})}
-
-/* water on paint: beads on coating, a flat film without it */
-{
-const c=$("beads"),x=c.getContext("2d"),css=getComputedStyle(root),P=["--paint2","--paint","--paintd"].map(k=>css.getPropertyValue(k).trim());
-let W,H,D,drops=[],coat=1,on=false,raf=0,busy=0,seed=11;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
-const drop=(X,Y,r)=>({x:X,y:Y,r,v:0,k:.8+rnd()*.5,a:rnd()*6.3});
-function size2(){D=Math.min(2,devicePixelRatio||1);W=c.clientWidth;H=c.clientHeight;c.width=W*D;c.height=H*D;fill();draw()}
-function fill(){drops=[];seed=11;const n=coat?Math.round(W*H/620):Math.round(W*H/5200);for(let i=0;i<n;i++)drops.push(drop(rnd()*W,rnd()*H,coat?1.5+Math.pow(rnd(),4)*13:12+rnd()*26))}
-function bg(){x.setTransform(D,0,0,D,0,0);const g=x.createLinearGradient(0,0,W*.35,H);g.addColorStop(0,P[0]);g.addColorStop(.32,P[1]);g.addColorStop(1,P[2]);x.fillStyle=g;x.fillRect(0,0,W,H);
-  const s=x.createLinearGradient(0,H*.12,0,H*.3);s.addColorStop(0,"#fff0");s.addColorStop(.5,"#ffffff38");s.addColorStop(1,"#fff0");x.fillStyle=s;x.fillRect(0,0,W,H)}
-function draw(){bg();
-  for(const d of drops){const r=d.r;
-    if(coat){x.fillStyle="#0000004d";x.beginPath();x.ellipse(d.x+r*.12,d.y+r*.32,r,r,0,0,7);x.fill();
-      const g=x.createRadialGradient(d.x,d.y-r*.2,r*.1,d.x,d.y,r);g.addColorStop(0,"#ffffff12");g.addColorStop(.7,"#ffffff1f");g.addColorStop(1,"#ffffff78");x.fillStyle=g;x.beginPath();x.ellipse(d.x,d.y,r,r*(1+Math.min(.35,d.v*.05)),0,0,7);x.fill();
-      if(r>3){x.fillStyle="#fffffff0";x.beginPath();x.ellipse(d.x-r*.34,d.y-r*.4,r*.2,r*.13,-.6,0,7);x.fill()}
-    }
-  }
-  if(!coat){x.beginPath();for(const d of drops){for(let i=0;i<=44;i++){const a=i/44*6.2832,q=d.r*(1+.2*Math.sin(a*2+d.a)+.12*Math.sin(a*3+d.a*2)),X=d.x+Math.cos(a)*q*1.5*d.k,Y=d.y+Math.sin(a)*q;i?x.lineTo(X,Y):x.moveTo(X,Y)}x.closePath()}
-    x.save();x.shadowColor="#0006";x.shadowBlur=6*D;x.shadowOffsetY=3*D;x.fillStyle="#ffffff2e";x.fill();x.restore()}}
-function step(){raf=0;let mv=0;
-  if(coat){
-    for(const d of drops)if(d.r>15){d.v=Math.min(9,d.v+.22);d.y+=d.v;d.x+=Math.sin(d.y*.03+d.a)*.5;mv=1}
-    for(const d of drops)if(d.v)for(const e of drops)if(e!==d&&e.r&&d.r&&Math.hypot(d.x-e.x,d.y-e.y)<d.r+e.r*.6){d.r=Math.min(26,Math.cbrt(d.r**3+e.r**3));e.r=0}
-    for(let i=0;i<drops.length;i++)for(let j=i+1;j<drops.length&&busy>0;j++){const d=drops[i],e=drops[j];if(d.r&&e.r&&Math.abs(d.x-e.x)<26&&Math.hypot(d.x-e.x,d.y-e.y)<(d.r+e.r)*.72){const b=d.r>e.r?d:e,s=b===d?e:d;b.r=Math.cbrt(b.r**3+s.r**3);s.r=0}}
-    drops=drops.filter(d=>d.r>0&&d.y-d.r<H+6);
-  }
-  if(busy>0){busy--;mv=1}
-  draw();if(mv&&on)raf=requestAnimationFrame(step)}
-function wake(n){busy=Math.max(busy,n);if(!raf&&on)raf=requestAnimationFrame(step)}
-function spray(e){const b=c.getBoundingClientRect(),X=e.clientX-b.left,Y=e.clientY-b.top;for(let i=0;i<(coat?7:2);i++){const a=rnd()*6.3,q=rnd()*38;drops.push(drop(X+Math.cos(a)*q,Y+Math.sin(a)*q,coat?3+rnd()*7:10+rnd()*18))}if(drops.length>520)drops.splice(0,drops.length-520);still?(busy=1,step()):wake(30)}
-c.addEventListener("pointerdown",spray);c.addEventListener("pointermove",e=>{spray(e)});
-$("tog").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;coat=+b.dataset.c;document.querySelectorAll("#tog button").forEach(q=>q.setAttribute("aria-pressed",q===b));fill();draw();if(!still)wake(20)});
-new IntersectionObserver(q=>{on=q[0].isIntersecting;if(on&&!still)wake(20)}).observe(c);
-addEventListener("resize",()=>{if(c.clientWidth!==W)size2()});size2();
-}
 
 $("qf").addEventListener("submit",e=>{
   e.preventDefault();const t=T[L],f=$("qf"),n=$("fName").value.trim(),p=$("fPhone").value.trim();
@@ -373,6 +288,11 @@ $("qf").addEventListener("submit",e=>{
   const btn=f.querySelector("button");btn.disabled=true;
   fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(f)).toString()}).then(r=>{if(!r.ok)throw 0;done()}).catch(()=>{btn.disabled=false;$("err").textContent=t.errSend});
 });
+
+/* studio ceiling: hexagon light tubes that switch on once */
+{const g=$("hex"),r=34,w=Math.sqrt(3)*r,pts=a=>[0,1,2,3,4,5].map(k=>{const t=Math.PI/3*k+Math.PI/6;return (a[0]+r*.9*Math.cos(t)).toFixed(1)+","+(a[1]+r*.9*Math.sin(t)).toFixed(1)}).join(" ");let h="",n=0;
+ for(let row=0;row<10;row++)for(let col=-1;col<23;col++){const x=col*w+(row%2?w/2:0),y=row*r*1.5;h+=`<polygon points="${pts([x,y])}" style="--i:${(n++%7)+row}"/>`}
+ g.innerHTML=h}
 render();
 }
 </script>
