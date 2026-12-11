@@ -28,7 +28,7 @@ def hero(biz):
 
 def page(biz):
     for_client = biz.get("demo") == "for"
-    no_form = biz.get("demo") in ("for", "blank")
+    no_form = bool(biz.get("demo"))
     lang = biz["lang"]
     form = '<form id="qf" novalidate>' if no_form else (
         '<form id="qf" name="quote" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>\n'

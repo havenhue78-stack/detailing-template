@@ -9,6 +9,7 @@
 <meta property="og:description" content="Käsipesu, salongipuhastus, poleerimine ja keraamiline kaitse Tallinnas.">
 <meta property="og:image" content="https://images.unsplash.com/photo-1714008384412-97137b26ab42?fm=jpg&q=70&w=1200&h=630&fit=crop">
 <meta name="theme-color" content="#000000">
+<meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@500;600&display=swap" rel="stylesheet">
@@ -213,8 +214,7 @@ footer p+p{margin-top:6px}
 <section class="sec grey" id="broneeri"><div class="wrap two">
   <div class="info"><h2 data-t="cTitle"></h2><p class="mute" data-t="cLead"></p>
     <dl><dt data-t="lAddr"></dt><dd id="iAddr"></dd><dt data-t="lPhone"></dt><dd id="iPhone"></dd><dt data-t="lMail"></dt><dd id="iMail"></dd><dt data-t="lHours"></dt><dd id="iHours"></dd></dl></div>
-  <form id="qf" name="quote" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
-    <input type="hidden" name="form-name" value="quote"><p hidden><label>Leave empty <input name="bot-field"></label></p>
+  <form id="qf" novalidate>
     <p class="step full" data-t="sTitle"></p>
     <fieldset class="sizes full" id="sizes"></fieldset>
     <div class="full" id="svcList"></div>
@@ -324,8 +324,8 @@ $("qf").addEventListener("submit",e=>{
   e.preventDefault();const t=T[L],f=$("qf"),n=$("fName").value.trim(),p=$("fPhone").value.trim();
   if(!$("fTime").value){$("err").textContent=t.errTime;$("times").querySelector("button").focus();return}
   if(!n||!p){$("err").textContent=t.errReq;(n?$("fPhone"):$("fName")).focus();return}
-  const done=()=>{const ok=document.createElement("div");ok.className="ok full";ok.setAttribute("role","status");const b=document.createElement("b");b.textContent=ph?t.okDemoT:t.okT;ok.append(b,document.createTextNode($("fTime").value+". "+(ph?t.okDemo:t.okLive)));f.replaceChildren(ok)};
-  if(ph){done();return}
+  const done=()=>{const ok=document.createElement("div");ok.className="ok full";ok.setAttribute("role","status");const b=document.createElement("b");b.textContent=demo?t.okDemoT:t.okT;ok.append(b,document.createTextNode($("fTime").value+". "+(demo?t.okDemo:t.okLive)));f.replaceChildren(ok)};
+  if(demo){done();return}
   const btn=f.querySelector("button");btn.disabled=true;
   fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(f)).toString()}).then(r=>{if(!r.ok)throw 0;done()}).catch(()=>{btn.disabled=false;$("err").textContent=t.errSend});
 });

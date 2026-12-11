@@ -311,8 +311,8 @@ $("qf").addEventListener("submit",e=>{
   e.preventDefault();const t=T[L],f=$("qf"),n=$("fName").value.trim(),p=$("fPhone").value.trim();
   if(!$("fTime").value){$("err").textContent=t.errTime;$("times").querySelector("button").focus();return}
   if(!n||!p){$("err").textContent=t.errReq;(n?$("fPhone"):$("fName")).focus();return}
-  const done=()=>{const ok=document.createElement("div");ok.className="ok full";ok.setAttribute("role","status");const b=document.createElement("b");b.textContent=ph?t.okDemoT:t.okT;ok.append(b,document.createTextNode($("fTime").value+". "+(ph?t.okDemo:t.okLive)));f.replaceChildren(ok)};
-  if(ph){done();return}
+  const done=()=>{const ok=document.createElement("div");ok.className="ok full";ok.setAttribute("role","status");const b=document.createElement("b");b.textContent=demo?t.okDemoT:t.okT;ok.append(b,document.createTextNode($("fTime").value+". "+(demo?t.okDemo:t.okLive)));f.replaceChildren(ok)};
+  if(demo){done();return}
   const btn=f.querySelector("button");btn.disabled=true;
   fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(f)).toString()}).then(r=>{if(!r.ok)throw 0;done()}).catch(()=>{btn.disabled=false;$("err").textContent=t.errSend});
 });
