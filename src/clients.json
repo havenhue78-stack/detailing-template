@@ -588,5 +588,180 @@
    "en": "Hand wash in Tartu, Vitamiini 7",
    "ru": "Ручная мойка в Тарту, Витамийни 7"
   }
+ },
+ "demos/lemo/index.html": {
+  "name": "Lemo Detailing",
+  "short": "Lemo Detailing",
+  "city": {
+   "et": "Tartus",
+   "en": "in Tartu",
+   "ru": "в Тарту"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "for",
+  "paint": [
+   "#ca8a04",
+   "#facc15",
+   "#422006"
+  ]
+ },
+ "demos/mkcarclean/index.html": {
+  "name": "MKCarclean",
+  "short": "MKCarclean",
+  "city": {
+   "et": "Viljandis",
+   "en": "in Viljandi",
+   "ru": "в Вильянди"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "for",
+  "paint": [
+   "#2563eb",
+   "#60a5fa",
+   "#172554"
+  ]
+ },
+ "demos/autospa-narva/index.html": {
+  "name": "Detailing AutoSpa Narva",
+  "short": "AutoSpa Narva",
+  "city": {
+   "et": "Narvas",
+   "en": "in Narva",
+   "ru": "в Нарве"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "ru",
+  "demo": "for",
+  "paint": [
+   "#dc2626",
+   "#f87171",
+   "#450a0a"
+  ]
+ },
+ "demos/valissa/index.html": {
+  "name": "Valissa Autopesula",
+  "short": "Valissa",
+  "city": {
+   "et": "Narvas",
+   "en": "in Narva",
+   "ru": "в Нарве"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "ru",
+  "demo": "for",
+  "paint": [
+   "#0891b2",
+   "#67e8f9",
+   "#083344"
+  ]
+ },
+ "demos/superstiil/index.html": {
+  "name": "SuperStiil Autopesula",
+  "short": "SuperStiil",
+  "city": {
+   "et": "Narvas",
+   "en": "in Narva",
+   "ru": "в Нарве"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "ru",
+  "demo": "for",
+  "paint": [
+   "#9333ea",
+   "#c084fc",
+   "#3b0764"
+  ]
+ },
+ "demos/autom/index.html": {
+  "name": "Autom Detailing",
+  "short": "Autom Detailing",
+  "city": {
+   "et": "Kohtla-Järvel",
+   "en": "in Kohtla-Järve",
+   "ru": "в Кохтла-Ярве"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "ru",
+  "demo": "for",
+  "paint": [
+   "#ea580c",
+   "#fb923c",
+   "#431407"
+  ]
+ },
+ "demos/g6/index.html": {
+  "name": "G6 Detailing",
+  "short": "G6 Detailing",
+  "city": {
+   "et": "Põltsamaal",
+   "en": "in Põltsamaa",
+   "ru": "в Пылтсамаа"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "for",
+  "paint": [
+   "#16a34a",
+   "#4ade80",
+   "#052e16"
+  ]
  }
 }
