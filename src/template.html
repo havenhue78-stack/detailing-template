@@ -16,7 +16,7 @@
 /* Dark premium detailing studio. Black like a dark bay, graphite like its concrete walls, white like the inspection lamps.
    The photos are the colour. One moment: a single sweep of lamp light across the paint when the page opens.
    Display: Unbounded (wide, has Estonian + Russian). Body: Onest. Client colour only on small selected states. */
-:root{--black:#000;--graph:#1d1f20;--graph2:#2a2d2e;--line:#3a3e3f;--white:#f3f4f2;--mute:#a9b0ae;--disp:Unbounded,Onest,system-ui,sans-serif}
+:root{--black:#000;--graph:#1d1f20;--graph2:#2a2d2e;--line:rgb(255 255 255/.17);--edge:rgb(255 255 255/.3);--white:#f3f4f2;--mute:#a9b0ae;--disp:Unbounded,Onest,system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%;background:var(--black);color-scheme:dark}
 body{margin:0;background:var(--black);color:var(--white);font:400 17px/1.6 Onest,system-ui,sans-serif;overflow-x:clip}
@@ -49,8 +49,9 @@ button,input,textarea{font:inherit;color:inherit}
 .langs button{background:none;border:0;min-width:40px;min-height:44px;color:#8b9290;font-weight:600;font-size:14px;cursor:pointer}
 .langs button[aria-pressed=true]{color:var(--white);box-shadow:inset 0 -2px var(--white)}
 
-.hero{position:relative;min-height:min(92svh,880px);display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 38%;z-index:-2;filter:grayscale(.35) contrast(1.08) brightness(.82)}
+.hero{position:relative;min-height:min(92svh,880px);min-height:min(92dvh,880px);display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 38%;z-index:-2;filter:grayscale(.35) contrast(1.08) brightness(.82);transform:scale(1.05) translate3d(var(--px,0),var(--py,0),0);transition:transform .9s cubic-bezier(.22,1,.36,1)}
+.grain{position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.14;mix-blend-mode:overlay;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#000a 0%,#0000 26%,#0000 48%,#000 98%),linear-gradient(90deg,#000c 0%,#0000 62%)}
 .hero::after{content:"";position:absolute;inset:-20% -60%;z-index:-1;pointer-events:none;background:linear-gradient(105deg,#0000 42%,#ffffff26 48%,#ffffff5c 50%,#ffffff26 52%,#0000 58%);mix-blend-mode:screen;transform:translateX(-70%);opacity:0}
 @media(prefers-reduced-motion:no-preference){.hero::after{animation:sweep 2.2s cubic-bezier(.22,1,.36,1) .5s both}@keyframes sweep{0%{transform:translateX(-70%);opacity:0}12%{opacity:1}100%{transform:translateX(70%);opacity:0}}}
@@ -60,6 +61,7 @@ button,input,textarea{font:inherit;color:inherit}
 .rate{display:inline-flex;align-items:center;gap:8px;margin-bottom:18px;font-weight:600}
 .rate .stars svg{width:17px;height:17px;fill:var(--white)}
 .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+@media(prefers-reduced-motion:no-preference){.hero .wrap>*{animation:rise .9s cubic-bezier(.22,1,.36,1) both}.hero .wrap>:nth-child(2){animation-delay:.12s}.hero .wrap>:nth-child(3){animation-delay:.3s}.hero .wrap>:nth-child(4){animation-delay:.42s}@keyframes rise{from{opacity:0;transform:translateY(18px)}}}
 
 .facts{border-block:1px solid var(--line)}
 .facts dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 32px;padding-block:24px}
@@ -124,14 +126,14 @@ form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 form label{display:grid;gap:6px;font-weight:500;font-size:15px;color:#d3d8d6}
 .full{grid-column:1/-1}
 .step{font-family:var(--disp);font-weight:500;font-size:20px;letter-spacing:-.02em;margin-top:10px;color:var(--white)}
-form input,form textarea{min-height:54px;padding:12px 14px;border-radius:2px;border:1px solid #5b6163;background:#0f1010;color:var(--white);width:100%;font-size:17px}
+form input,form textarea{min-height:54px;padding:12px 14px;border-radius:2px;border:1px solid var(--edge);background:#0f1010;color:var(--white);width:100%;font-size:17px}
 form input:focus,form textarea:focus{border-color:var(--white);outline:0}
 form textarea{min-height:96px;resize:vertical}
 .sizes{display:flex;flex-wrap:wrap;border:0;margin:0;padding:0;gap:8px}
 .sizes legend,.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .sizes label{cursor:pointer;position:relative;display:block}
 .sizes input,.svc input{position:absolute;opacity:0;width:1px;height:1px}
-.sizes span{display:grid;place-items:center;min-height:44px;padding:0 18px;border-radius:2px;box-shadow:inset 0 0 0 1px #5b6163;font-weight:600;font-size:15px}
+.sizes span{display:grid;place-items:center;min-height:44px;padding:0 18px;border-radius:2px;box-shadow:inset 0 0 0 1px var(--edge);font-weight:600;font-size:15px}
 .sizes input:checked+span{background:var(--white);color:#000;box-shadow:none}
 .sizes input:focus-visible+span,.svc input:focus-visible+i{outline:2px solid var(--white);outline-offset:2px}
 .svc{display:grid;grid-template-columns:26px 1fr auto;gap:0 12px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line);cursor:pointer;font-weight:400;color:var(--white)}
@@ -149,12 +151,12 @@ form textarea{min-height:96px;resize:vertical}
 .picked{display:none}
 .when{border:0;margin:0;padding:0}
 .when legend{padding:0;margin-bottom:12px}
-.days{display:flex;gap:6px;overflow-x:auto;padding:4px 4px 10px;margin:-4px -4px 10px;scroll-snap-type:x proximity;scrollbar-color:#5b6163 transparent}
+.days{display:flex;gap:6px;overflow-x:auto;padding:4px 4px 10px;margin:-4px -4px 10px;scroll-snap-type:x proximity;scrollbar-color:var(--edge) transparent;-webkit-mask:linear-gradient(90deg,#000 0 88%,transparent);mask:linear-gradient(90deg,#000 0 88%,transparent)}
 .days button{flex:0 0 66px;scroll-snap-align:start;display:grid;gap:2px;padding:9px 4px;text-align:center}
 .days b{font-size:20px;font-weight:700;line-height:1.1}
 .days small{font-size:13px;color:inherit;opacity:.75}
 .times{display:grid;grid-template-columns:repeat(auto-fill,minmax(74px,1fr));gap:6px}
-.days button,.times button{border:0;border-radius:2px;background:transparent;box-shadow:inset 0 0 0 1px #5b6163;min-height:46px;font-weight:600;cursor:pointer;font-variant-numeric:tabular-nums}
+.days button,.times button{border:0;border-radius:2px;background:transparent;box-shadow:inset 0 0 0 1px var(--edge);min-height:46px;font-weight:600;cursor:pointer;font-variant-numeric:tabular-nums}
 .days button:hover,.times button:hover{box-shadow:inset 0 0 0 1px var(--white)}
 .days button[aria-pressed=true],.times button[aria-pressed=true]{background:var(--white);color:#000;box-shadow:none}
 .err{color:#ff8a80;font-weight:600}
@@ -163,7 +165,7 @@ form textarea{min-height:96px;resize:vertical}
 footer{padding:34px 0 42px;color:var(--mute);font-size:15px;border-top:1px solid var(--line)}
 footer p+p{margin-top:6px}
 .bar{position:fixed;inset:auto 0 0;z-index:30;display:none;gap:6px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:#000e;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
-.bar a{flex:1;min-height:50px;display:grid;place-items:center;border-radius:2px;text-decoration:none;font-weight:600;box-shadow:inset 0 0 0 1px #5b6163}
+.bar a{flex:1;min-height:50px;display:grid;place-items:center;border-radius:2px;text-decoration:none;font-weight:600;box-shadow:inset 0 0 0 1px var(--edge)}
 .bar a.main{background:var(--paint);color:var(--on);box-shadow:none}
 .badge .bar{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 @media(max-width:900px){
@@ -175,6 +177,33 @@ footer p+p{margin-top:6px}
 }
 @media(max-width:560px){.hero{min-height:86svh}.hero img{object-position:70% 40%}.hero .wrap{padding-block:40px 44px}.facts dl{grid-template-columns:1fr}form{grid-template-columns:1fr}.row .btn{flex:1 1 100%}}
 @media(max-width:380px){.top .wrap{gap:10px}.langs button{min-width:36px}.brand{font-size:16px}}
+/* help agent: answers from the page's own data, no AI */
+.hq{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom));z-index:31;display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 18px;border:0;border-radius:2px;background:var(--graph2);color:var(--white);box-shadow:inset 0 0 0 1px var(--edge),0 10px 30px #0008;font-weight:600;cursor:pointer}
+.hq:hover{box-shadow:inset 0 0 0 1px var(--white),0 10px 30px #0008}
+.hp{position:fixed;right:20px;bottom:calc(82px + env(safe-area-inset-bottom));z-index:32;width:min(380px,calc(100vw - 24px));max-height:min(560px,calc(100dvh - 120px));display:flex;flex-direction:column;background:var(--graph);border-radius:2px;box-shadow:inset 0 0 0 1px var(--edge),0 24px 60px #000c}
+.hp[hidden]{display:none}
+.hp header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 10px 12px 18px;border-bottom:1px solid var(--line)}
+.hp header b{font-family:var(--disp);font-weight:500;font-size:16px;letter-spacing:-.02em}
+.hp header small{display:block;color:var(--mute);font-size:13px}
+.hx{background:none;border:0;min-width:44px;min-height:44px;font-size:26px;line-height:1;color:var(--mute);cursor:pointer}
+.hx:hover{color:var(--white)}
+.hlog{flex:1;overflow-y:auto;padding:16px 18px;display:grid;gap:10px;align-content:start;font-size:15px;line-height:1.5}
+.hlog p{max-width:88%;padding:10px 13px;border-radius:2px;background:var(--graph2)}
+.hlog p.me{justify-self:end;background:var(--white);color:#000}
+.hlog p a{font-weight:600}
+.hlog ul{margin:6px 0 0;padding:0;list-style:none}
+.hlog li{display:flex;justify-content:space-between;gap:12px;padding:3px 0;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}
+.hlog li:first-child{border:0}
+.hchips{display:flex;flex-wrap:wrap;gap:6px;padding:0 18px 12px}
+.hchips button,.hgo{background:none;border:0;border-radius:2px;box-shadow:inset 0 0 0 1px var(--edge);min-height:38px;padding:0 12px;font-size:14px;font-weight:600;cursor:pointer}
+.hchips button:hover,.hgo:hover{box-shadow:inset 0 0 0 1px var(--white)}
+.hgo{margin-top:8px;background:var(--paint);color:var(--on);box-shadow:none}
+.hf{display:flex;gap:6px;padding:12px;border-top:1px solid var(--line)}
+.hf input{flex:1;min-height:46px;padding:0 12px;border-radius:2px;border:1px solid var(--edge);background:#0f1010;color:var(--white);font-size:16px}
+.hf input:focus{border-color:var(--white);outline:0}
+.hf button{min-height:46px;padding:0 14px;border:0;border-radius:2px;background:var(--white);color:#000;font-weight:600;cursor:pointer}
+@media(max-width:900px){.hq{bottom:calc(78px + env(safe-area-inset-bottom));right:12px}.hp{right:12px;bottom:calc(140px + env(safe-area-inset-bottom));max-height:calc(100dvh - 160px)}.badge .hq{bottom:calc(142px + env(safe-area-inset-bottom))}.badge .hp{bottom:calc(204px + env(safe-area-inset-bottom))}}
+@media(prefers-reduced-motion:no-preference){.hp{animation:rise .35s cubic-bezier(.22,1,.36,1)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -187,6 +216,7 @@ footer p+p{margin-top:6px}
 </div></header>
 
 <section class="hero" id="top">
+  <div class="grain" aria-hidden="true"></div>
   <img id="heroImg" src="{{HERO}}" alt="" width="1800" height="1200" fetchpriority="high">
   <div class="wrap">
     <p class="rate" id="rate" hidden><span class="stars" id="rStars"></span><span><b id="rateN"></b> <span id="rateT"></span></span></p>
@@ -233,6 +263,11 @@ footer p+p{margin-top:6px}
 
 <footer><div class="wrap"><p id="foot"></p><p id="demoBar" hidden></p><p id="credit" hidden>Fotod: Fine Automotive Detailing, Unsplash</p></div></footer>
 <nav class="bar" aria-label="Kiirkontakt"><a id="bCall" href="#broneeri" data-t="bCall">Helista</a><a id="bWa" href="#broneeri">WhatsApp</a><a class="main" href="#broneeri" data-t="bQuote">Broneeri</a></nav>
+
+<button class="hq" id="hq" type="button" aria-expanded="false" aria-controls="hp"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12z"/></svg><span id="hqT"></span></button>
+<section class="hp" id="hp" hidden aria-labelledby="hpT"><header><div><b id="hpT"></b><small id="hpS"></small></div><button class="hx" id="hx" type="button" aria-label="Close">&times;</button></header>
+  <div class="hlog" id="hlog" aria-live="polite"></div><div class="hchips" id="hchips"></div>
+  <form class="hf" id="hf"><input id="hin" autocomplete="off" aria-label="Question"><button type="submit" id="hsend"></button></form></section>
 
 <script>
 {
@@ -300,7 +335,7 @@ function render(){
   $("stockNote").hidden=!!BIZ.photos;$("stockNote").textContent=t.stockNote;$("credit").hidden=!!BIZ.photos;
   $("prices").innerHTML=`<thead><tr><th scope="col">${t.svcCol}</th><th scope="col" class="dur">${t.durCol}</th>${t.sizes.map(z=>`<th scope="col" class="num">${z}</th>`).join("")}</tr></thead><tbody>`+t.svc.map((s,i)=>`<tr><th scope="row"><b>${s[0]}</b><span>${s[1]}</span></th><td class="dur">${s[3]}</td>${SIZE.map((f,k)=>`<td class="num" data-l="${t.sizes[k]}">€${Math.round(s[2]*f)}</td>`).join("")}</tr>`).join("")+"</tbody>";
   if(BIZ.rating)$("rStars").innerHTML=STAR.repeat(5);
-  sum();
+  sum();helpLang();
 }
 document.querySelectorAll(".langs button").forEach(b=>b.addEventListener("click",()=>{L=b.dataset.l;try{localStorage.setItem("siteLang:"+BIZ.name,L)}catch(e){}render()}));
 $("sizes").addEventListener("change",e=>{size=+e.target.value;render()});
@@ -317,6 +352,46 @@ $("qf").addEventListener("submit",e=>{
   fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(f)).toString()}).then(r=>{if(!r.ok)throw 0;done()}).catch(()=>{btn.disabled=false;$("err").textContent=t.errSend});
 });
 
+/* ---- help agent: fixed rules, no AI. Topics match keywords in ET/EN/RU and answer from T and BIZ. ---- */
+const HT={
+et:{q:"Küsi",title:"Kiirabi",sub:"Vastab kohe, ööpäev läbi",hi:"Tere! Mida soovid teada? Vali küsimus või kirjuta ise.",send:"Saada",ph:"Kirjuta küsimus…",chips:["Hinnad","Kestus","Lahtiolekuajad","Asukoht","Maksmine","Broneeri"],price:"Hinnad sõiduautole:",big:"Maasturi hind on umbes 20% ja kaubiku oma 40% kõrgem. Täpse hinna ütleme enne töö algust.",hours:"Oleme avatud:",where:"Meid leiad siit:",phone:"Helista või kirjuta:",svc:(n,d,p,t)=>`${n}: ${d} Alates €${p}, võtab ${t}.`,bookS:"Broneeri see",book:"Vali broneerimisvormis päev ja kellaaeg. Kinnitame aja ühe tööpäeva jooksul.",bookB:"Ava broneerimine",miss:"Sellele ei oska ma kahjuks vastata. Helista meile või jäta broneeringusse küsimus, vastame kiiresti.",phT:"(näidislehel pole veel päris andmeid)"},
+en:{q:"Ask",title:"Quick help",sub:"Answers instantly, day and night",hi:"Hi! What would you like to know? Pick a question or type your own.",send:"Send",ph:"Type a question…",chips:["Prices","How long","Opening hours","Location","Payment","Book"],price:"Prices for a car:",big:"SUVs cost about 20% more and vans about 40% more. We confirm the exact price before we start.",hours:"We're open:",where:"You'll find us at:",phone:"Call or message:",svc:(n,d,p,t)=>`${n}: ${d} From €${p}, takes ${t}.`,bookS:"Book this",book:"Pick a day and time in the booking form. We confirm it within one working day.",bookB:"Open booking",miss:"Sorry, I can't answer that one. Call us or add your question to a booking and we'll reply quickly.",phT:"(this sample page has no real details yet)"},
+ru:{q:"Спросить",title:"Быстрая помощь",sub:"Отвечает сразу, круглосуточно",hi:"Здравствуйте! Что вы хотите узнать? Выберите вопрос или напишите свой.",send:"Отправить",ph:"Напишите вопрос…",chips:["Цены","Сколько времени","Часы работы","Адрес","Оплата","Записаться"],price:"Цены для легкового авто:",big:"Для внедорожника цена примерно на 20% выше, для буса на 40%. Точную цену скажем до начала работы.",hours:"Мы работаем:",where:"Наш адрес:",phone:"Позвоните или напишите:",svc:(n,d,p,t)=>`${n}: ${d} От €${p}, занимает ${t}.`,bookS:"Записаться на это",book:"Выберите день и время в форме записи. Мы подтвердим в течение рабочего дня.",bookB:"Открыть запись",miss:"К сожалению, на это я ответить не могу. Позвоните нам или оставьте вопрос в записи, мы быстро ответим.",phT:"(на образце пока нет настоящих данных)"}};
+/* keywords per topic; s0..s5 are the services in T[L].svc order */
+const KW={price:"hind hinna maksab palju price cost much eur € цен стоит прайс сколько стоит",dur:"kaua kestus kestab aega võtab long duration time takes долго времени длится",hours:"lahti avatud lahtioleku kell hours open closing работ открыт часы график",where:"aadress kus asukoht leian address where location find адрес где находит",pay:"maks kaart sularaha ülekan pay card cash transfer оплат карт налич перевод",big:"kaubik maastur suur buss van suv large big jeep бус внедорож больш микроавтоб",wait:"oota kohal wait stay ждать подожд",phone:"telefon helista number whatsapp phone call contact телефон позвон контакт",book:"broneeri aeg vaba registr book appointment reserve slot free запис бронир свобод",
+s0:"välipesu väljast pesu exterior outside wash наружн мойк",s1:"salong sisepuhast interior inside vacuum салон пылесос",s2:"täispesu täis full complete комплекс полн",s3:"keemili plek iste chemical upholster stain seat химчист пятн сиден",s4:"poleer kriim swirl polish scratch полиров царап",s5:"keraam kaitse ceramic coating protect керам защит покрыт"};
+const H=()=>HT[L]||HT.et,log=$("hlog");
+function say(html,me){const p=document.createElement("p");if(me){p.className="me";p.textContent=html}else p.innerHTML=html;log.append(p);log.scrollTop=log.scrollHeight;return p}
+const esc=x=>String(x).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function goBook(svc){$("hp").hidden=true;$("hq").setAttribute("aria-expanded","false");if(svc!=null){pick=new Set([svc]);sum()}location.hash="";$("broneeri").scrollIntoView({behavior:still?"auto":"smooth"})}
+function answer(topic){
+  const h=H(),t=T[L],P=v=>ph?esc(t.ph)+" "+h.phT:esc(v);
+  if(/^s\d$/.test(topic)){const i=+topic[1],s=t.svc[i],p=say(esc(h.svc(s[0],s[1],Math.round(s[2]),s[3])));const b=document.createElement("button");b.className="hgo";b.type="button";b.textContent=h.bookS;b.onclick=()=>goBook(i);p.append(document.createElement("br"),b);return}
+  if(topic==="price")return say(esc(h.price)+"<ul>"+t.svc.map(s=>`<li><span>${esc(s[0])}</span><span>€${Math.round(s[2])}</span></li>`).join("")+"</ul>");
+  if(topic==="dur")return say("<ul>"+t.svc.map(s=>`<li><span>${esc(s[0])}</span><span>${esc(s[3])}</span></li>`).join("")+"</ul>");
+  if(topic==="big")return say(esc(h.big));
+  if(topic==="hours")return say(esc(h.hours)+" "+P(BIZ.hours&&BIZ.hours[L]));
+  if(topic==="where")return say(esc(h.where)+" "+P(BIZ.address));
+  if(topic==="phone")return say(esc(h.phone)+" "+(tel&&!ph?`<a href="tel:${tel}">${esc(BIZ.phone)}</a>`:P(BIZ.phone)));
+  if(topic==="pay")return say(esc(t.faq[2][1]));
+  if(topic==="wait")return say(esc(t.faq[1][1]));
+  if(topic==="book"){const p=say(esc(h.book)),b=document.createElement("button");b.className="hgo";b.type="button";b.textContent=h.bookB;b.onclick=()=>goBook(null);p.append(document.createElement("br"),b);return}
+  const p=say(esc(h.miss));if(tel&&!ph)p.insertAdjacentHTML("beforeend",` <a href="tel:${tel}">${esc(BIZ.phone)}</a>`);
+}
+/* a named service wins: its answer already holds the price and the time */
+function match(q){q=q.toLowerCase();let best=null,score=0;
+  for(const k in KW){const n=KW[k].split(" ").filter(w=>w&&q.includes(w)).length*(k[0]==="s"?3:1);if(n>score){score=n;best=k}}
+  return best}
+const CH=["price","dur","hours","where","pay","book"];
+function helpLang(){const h=H();$("hqT").textContent=h.q;$("hpT").textContent=h.title;$("hpS").textContent=h.sub;$("hsend").textContent=h.send;$("hin").placeholder=h.ph;
+  $("hchips").innerHTML=h.chips.map((c,i)=>`<button type="button" data-k="${CH[i]}">${esc(c)}</button>`).join("");log.innerHTML="";say(esc(h.hi))}
+$("hchips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;say(b.textContent,1);answer(b.dataset.k)});
+$("hf").addEventListener("submit",e=>{e.preventDefault();const q=$("hin").value.trim();if(!q)return;$("hin").value="";say(q,1);answer(match(q)||"miss")});
+$("hq").addEventListener("click",()=>{const o=$("hp").hidden;$("hp").hidden=!o;$("hq").setAttribute("aria-expanded",String(o));if(o&&matchMedia("(pointer:fine)").matches)$("hin").focus()});
+$("hx").addEventListener("click",()=>{$("hp").hidden=true;$("hq").setAttribute("aria-expanded","false");$("hq").focus()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("hp").hidden)$("hx").click()});
+/* hero parallax: the photo drifts a little with the cursor (mouse only, not with reduced motion) */
+if(!still&&matchMedia("(pointer:fine)").matches){const hero=document.querySelector(".hero");hero.addEventListener("pointermove",e=>{const r=hero.getBoundingClientRect();root.style.setProperty("--px",((e.clientX-r.left)/r.width-.5)*-18+"px");root.style.setProperty("--py",((e.clientY-r.top)/r.height-.5)*-12+"px")});hero.addEventListener("pointerleave",()=>{root.style.setProperty("--px","0px");root.style.setProperty("--py","0px")})}
 render();
 }
 </script>
