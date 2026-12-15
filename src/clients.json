@@ -763,5 +763,180 @@
    "#4ade80",
    "#052e16"
   ]
+ },
+ "demos/sillpolish/index.html": {
+  "name": "Sillpolish Detailing Studio",
+  "short": "Sillpolish",
+  "city": {
+   "et": "Tallinnas",
+   "en": "in Tallinn",
+   "ru": "в Таллинне"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "for",
+  "paint": [
+   "#0284c7",
+   "#38bdf8",
+   "#082f49"
+  ]
+ },
+ "demos/skdetailing/index.html": {
+  "name": "SK Detailing",
+  "short": "SK Detailing",
+  "city": {
+   "et": "Elvas",
+   "en": "in Elva",
+   "ru": "в Элве"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "for",
+  "paint": [
+   "#e11d48",
+   "#fb7185",
+   "#4c0519"
+  ]
+ },
+ "demos/axdetailing/index.html": {
+  "name": "AX Detailing",
+  "short": "AX Detailing",
+  "city": {
+   "et": "Valgas",
+   "en": "in Valga",
+   "ru": "в Валге"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "for",
+  "paint": [
+   "#d97706",
+   "#fbbf24",
+   "#451a03"
+  ]
+ },
+ "demos/rakvere-autopesula/index.html": {
+  "name": "Rakvere Autopesula",
+  "short": "Rakvere Autopesula",
+  "city": {
+   "et": "Rakveres",
+   "en": "in Rakvere",
+   "ru": "в Раквере"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "for",
+  "paint": [
+   "#4f46e5",
+   "#818cf8",
+   "#1e1b4b"
+  ]
+ },
+ "demos/fresh-detailing/index.html": {
+  "name": "Fresh Detailing",
+  "short": "Fresh Detailing",
+  "city": {
+   "et": "Keilas",
+   "en": "in Keila",
+   "ru": "в Кейле"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "for",
+  "paint": [
+   "#059669",
+   "#34d399",
+   "#022c22"
+  ]
+ },
+ "demos/alex-wolf/index.html": {
+  "name": "Alex Wolf Detailing",
+  "short": "Alex Wolf",
+  "city": {
+   "et": "Kohtla-Järvel",
+   "en": "in Kohtla-Järve",
+   "ru": "в Кохтла-Ярве"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "ru",
+  "demo": "for",
+  "paint": [
+   "#64748b",
+   "#cbd5e1",
+   "#0f172a"
+  ]
+ },
+ "demos/jogeva-autopesula/index.html": {
+  "name": "Jõgeva Autopesula",
+  "short": "Jõgeva Autopesula",
+  "city": {
+   "et": "Jõgeval",
+   "en": "in Jõgeva",
+   "ru": "в Йыгева"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@laige-demo.ee",
+  "address": "Näidise tn 1, Tallinn",
+  "hours": {
+   "et": "E–R 9–19, L 10–16",
+   "en": "Mon–Fri 9–19, Sat 10–16",
+   "ru": "Пн–Пт 9–19, Сб 10–16"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "for",
+  "paint": [
+   "#0d9488",
+   "#5eead4",
+   "#042f2e"
+  ]
  }
 }
