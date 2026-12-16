@@ -986,5 +986,402 @@
    "#fb923c",
    "#431407"
   ]
+ },
+ "demos/maramaa/index.html": {
+  "name": "Maramaa Ehitus",
+  "short": "Maramaa Ehitus",
+  "city": {
+   "et": "Tartus ja Lõuna-Eestis",
+   "en": "in Tartu and South Estonia",
+   "ru": "в Тарту и Южной Эстонии"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@naidis.ee",
+  "address": "Näidise tn 1",
+  "hours": {
+   "et": "E–R 8–17",
+   "en": "Mon–Fri 8–17",
+   "ru": "Пн–Пт 8–17"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "for",
+  "niche": "build",
+  "open": {
+   "1": [
+    8,
+    17
+   ],
+   "2": [
+    8,
+    17
+   ],
+   "3": [
+    8,
+    17
+   ],
+   "4": [
+    8,
+    17
+   ],
+   "5": [
+    8,
+    17
+   ]
+  },
+  "paint": [
+   "#ca8a04",
+   "#facc15",
+   "#422006"
+  ],
+  "svc": {
+   "et": [
+    [
+     "Siselammutus",
+     "Vaheseinte, põrandate ja lagede lammutus enne remonti.",
+     "490",
+     "1–3 päeva"
+    ],
+    [
+     "Põrandate ja plaatide eemaldus",
+     "Vanad katted, plaadid ja tasanduskihid maha, tolmu kontrolliga.",
+     "290",
+     "1–2 päeva"
+    ],
+    [
+     "Vannitoa lammutus",
+     "Plaadid, sanitaartehnika ja hüdroisolatsioon maha, valmis uueks remondiks.",
+     "690",
+     "1–2 päeva"
+    ],
+    [
+     "Köögi lammutus",
+     "Köögimööbel, plaadid ja seinad maha, sorteerimine ja äravedu.",
+     "590",
+     "1–2 päeva"
+    ],
+    [
+     "Hoonete lammutus",
+     "Majade, saunade ja kõrvalhoonete lammutus koos platsi koristusega.",
+     "2900",
+     "1–2 nädalat"
+    ],
+    [
+     "Ehitusprahi vedu",
+     "Prügi sorteerimine, laadimine ja äravedu jäätmejaama.",
+     "190",
+     "1 päev"
+    ]
+   ],
+   "en": [
+    [
+     "Interior demolition",
+     "Partition walls, floors and ceilings removed before renovation.",
+     "490",
+     "1–3 days"
+    ],
+    [
+     "Floor and tile removal",
+     "Old coverings, tiles and screed removed, with dust control.",
+     "290",
+     "1–2 days"
+    ],
+    [
+     "Bathroom strip-out",
+     "Tiles, fixtures and waterproofing removed, ready for the new bathroom.",
+     "690",
+     "1–2 days"
+    ],
+    [
+     "Kitchen strip-out",
+     "Kitchen units, tiles and walls removed, sorted and taken away.",
+     "590",
+     "1–2 days"
+    ],
+    [
+     "Building demolition",
+     "Houses, saunas and outbuildings demolished, site cleared.",
+     "2900",
+     "1–2 weeks"
+    ],
+    [
+     "Waste removal",
+     "Construction waste sorted, loaded and taken to the waste station.",
+     "190",
+     "1 day"
+    ]
+   ],
+   "ru": [
+    [
+     "Внутренний демонтаж",
+     "Демонтаж перегородок, полов и потолков перед ремонтом.",
+     "490",
+     "1–3 дня"
+    ],
+    [
+     "Снятие полов и плитки",
+     "Старые покрытия, плитка и стяжка, с контролем пыли.",
+     "290",
+     "1–2 дня"
+    ],
+    [
+     "Демонтаж ванной",
+     "Плитка, сантехника и гидроизоляция, готово к новому ремонту.",
+     "690",
+     "1–2 дня"
+    ],
+    [
+     "Демонтаж кухни",
+     "Мебель, плитка и стены, сортировка и вывоз.",
+     "590",
+     "1–2 дня"
+    ],
+    [
+     "Снос зданий",
+     "Снос домов, саун и хозпостроек с уборкой участка.",
+     "2900",
+     "1–2 недели"
+    ],
+    [
+     "Вывоз мусора",
+     "Сортировка, погрузка и вывоз строительного мусора.",
+     "190",
+     "1 день"
+    ]
+   ]
+  },
+  "lead": {
+   "et": "Lammutustööd Tartus ja Lõuna-Eestis: siselammutus, vannitoad, köögid, hoonete lammutus ja prügivedu.",
+   "en": "Demolition in Tartu and South Estonia: interior strip-outs, bathrooms, kitchens, buildings and waste removal.",
+   "ru": "Демонтаж в Тарту и Южной Эстонии: внутренний демонтаж, ванные, кухни, снос зданий и вывоз мусора."
+  },
+  "t": {
+   "et": {
+    "hTitle": "Lammutustööd kiirelt, puhtalt ja kokkulepitud ajal"
+   },
+   "en": {
+    "hTitle": "Demolition done fast, clean and on schedule"
+   },
+   "ru": {
+    "hTitle": "Демонтаж быстро, чисто и в срок"
+   }
+  }
+ },
+ "demos/askomer/index.html": {
+  "name": "Askomer Ehitus",
+  "short": "Askomer Ehitus",
+  "city": {
+   "et": "Pärnus ja Pärnumaal",
+   "en": "in Pärnu and Pärnu County",
+   "ru": "в Пярну и Пярнумаа"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@naidis.ee",
+  "address": "Näidise tn 1",
+  "hours": {
+   "et": "E–R 8–17",
+   "en": "Mon–Fri 8–17",
+   "ru": "Пн–Пт 8–17"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "for",
+  "niche": "build",
+  "open": {
+   "1": [
+    8,
+    17
+   ],
+   "2": [
+    8,
+    17
+   ],
+   "3": [
+    8,
+    17
+   ],
+   "4": [
+    8,
+    17
+   ],
+   "5": [
+    8,
+    17
+   ]
+  },
+  "paint": [
+   "#0369a1",
+   "#38bdf8",
+   "#082f49"
+  ],
+  "svc": {
+   "et": [
+    [
+     "Siseviimistlus",
+     "Pahteldus, värvimine ja seinte viimistlus.",
+     "290",
+     "1–3 päeva"
+    ],
+    [
+     "Plaatimine",
+     "Köögi, vannitoa ja põrandate plaatimine, ka erilahendused.",
+     "390",
+     "2–4 päeva"
+    ],
+    [
+     "Vannitoa remont",
+     "Hüdroisolatsioon, plaatimine ja sanitaartehnika. Võtmed kätte.",
+     "2900",
+     "2–3 nädalat"
+    ],
+    [
+     "Köögi remont",
+     "Köögi plaatimine, seinad ja põrand.",
+     "1900",
+     "1–2 nädalat"
+    ],
+    [
+     "Kapitaalremont",
+     "Maja või korteri renoveerimine ühest kohast.",
+     "9900",
+     "1–3 kuud"
+    ],
+    [
+     "Terrass ja puitfassaad",
+     "Terrassid vundamendist hoolduseni, puitfassaadide paigaldus.",
+     "2400",
+     "1–3 nädalat"
+    ]
+   ],
+   "en": [
+    [
+     "Interior finishing",
+     "Filling, painting and wall finishing.",
+     "290",
+     "1–3 days"
+    ],
+    [
+     "Tiling",
+     "Kitchen, bathroom and floor tiling, including custom solutions.",
+     "390",
+     "2–4 days"
+    ],
+    [
+     "Bathroom renovation",
+     "Waterproofing, tiling and fixtures. Turnkey.",
+     "2900",
+     "2–3 weeks"
+    ],
+    [
+     "Kitchen renovation",
+     "Kitchen tiling, walls and floor.",
+     "1900",
+     "1–2 weeks"
+    ],
+    [
+     "Full renovation",
+     "House or apartment renovation from one place.",
+     "9900",
+     "1–3 months"
+    ],
+    [
+     "Terrace and wooden facade",
+     "Terraces from foundation to maintenance, wooden facade installation.",
+     "2400",
+     "1–3 weeks"
+    ]
+   ],
+   "ru": [
+    [
+     "Внутренняя отделка",
+     "Шпаклёвка, покраска и отделка стен.",
+     "290",
+     "1–3 дня"
+    ],
+    [
+     "Укладка плитки",
+     "Плитка на кухне, в ванной и на полу, нестандартные решения.",
+     "390",
+     "2–4 дня"
+    ],
+    [
+     "Ремонт ванной",
+     "Гидроизоляция, плитка и сантехника. Под ключ.",
+     "2900",
+     "2–3 недели"
+    ],
+    [
+     "Ремонт кухни",
+     "Плитка, стены и пол на кухне.",
+     "1900",
+     "1–2 недели"
+    ],
+    [
+     "Капитальный ремонт",
+     "Ремонт дома или квартиры в одних руках.",
+     "9900",
+     "1–3 месяца"
+    ],
+    [
+     "Терраса и деревянный фасад",
+     "Террасы от фундамента до ухода, монтаж деревянных фасадов.",
+     "2400",
+     "1–3 недели"
+    ]
+   ]
+  },
+  "lead": {
+   "et": "Ehitus ja remont Pärnus: plaatimine, vannitoad, terrassid, puitfassaadid ja kapitaalremont.",
+   "en": "Building and renovation in Pärnu: tiling, bathrooms, terraces, wooden facades and full renovations.",
+   "ru": "Строительство и ремонт в Пярну: плитка, ванные, террасы, деревянные фасады и капремонт."
+  }
+ },
+ "demos/redo/index.html": {
+  "name": "Redo Ehitus",
+  "short": "Redo Ehitus",
+  "city": {
+   "et": "Viljandis ja Viljandimaal",
+   "en": "in Viljandi and Viljandi County",
+   "ru": "в Вильянди и Вильяндимаа"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@naidis.ee",
+  "address": "Näidise tn 1",
+  "hours": {
+   "et": "E–R 8–17",
+   "en": "Mon–Fri 8–17",
+   "ru": "Пн–Пт 8–17"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "for",
+  "niche": "build",
+  "open": {
+   "1": [
+    8,
+    17
+   ],
+   "2": [
+    8,
+    17
+   ],
+   "3": [
+    8,
+    17
+   ],
+   "4": [
+    8,
+    17
+   ],
+   "5": [
+    8,
+    17
+   ]
+  },
+  "paint": [
+   "#dc2626",
+   "#f87171",
+   "#450a0a"
+  ]
  }
 }

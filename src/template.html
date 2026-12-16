@@ -274,6 +274,7 @@ footer p+p{margin-top:6px}
 const BIZ={{BIZ}};
 const SIZE=[1,1.2,1.4]; // price factor: car, SUV, van
 {{TEXT}}
+if(BIZ.svc)for(const k in BIZ.svc)if(T[k])T[k].svc=BIZ.svc[k];if(BIZ.t)for(const k in BIZ.t)if(T[k])Object.assign(T[k],BIZ.t[k]);
 const STOCK=[
  {id:"photo-1746079074371-e28f14c76e37",alt:{et:"Auto poleerimine masinaga",en:"Machine polishing a car",ru:"Машинная полировка автомобиля"}},
  {id:"photo-1746079074539-4810544770dd",alt:{et:"Auto pesu survepesuriga",en:"Pressure washing a car",ru:"Мойка автомобиля под давлением"}},
