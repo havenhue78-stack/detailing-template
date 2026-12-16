@@ -371,7 +371,7 @@ function render(){
   $("faqList").innerHTML=t.faq.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join("");
   const rv=BIZ.reviews||[];$("reviews").hidden=!rv.length;$("rvList").replaceChildren(...rv.map(r=>{const a=document.createElement("figure"),s=document.createElement("span"),p=document.createElement("blockquote"),c=document.createElement("figcaption");s.className="stars";s.innerHTML=STAR.repeat(r.stars||5);s.setAttribute("aria-label",(r.stars||5)+"/5");p.textContent=typeof r.text==="object"?(r.text[L]||r.text.en):r.text;c.textContent=r.name;a.append(s,p,c);return a}));
   $("fAddr").textContent=ph?t.ph:BIZ.address;$("fHours").textContent=ph?t.ph:BIZ.hours[L];$("fPhone2").textContent=ph?t.ph:BIZ.phone;
-  $("iAddr").textContent=ph?t.ph:BIZ.address;$("iPhone").textContent=ph?t.ph:BIZ.phone;$("iMail").textContent=ph?t.ph:BIZ.email;$("iHours").textContent=ph?t.ph:BIZ.hours[L];
+  $("iAddr").textContent=ph?t.ph:BIZ.address;$("iPhone").textContent=ph?t.ph:BIZ.phone;$("iMail").textContent=ph?t.ph:BIZ.email;$("iMail").hidden=$("iMail").previousElementSibling.hidden=!ph&&!BIZ.email;$("iHours").textContent=ph?t.ph:BIZ.hours[L];
   $("foot").textContent=`© 2026 ${(BIZ.shortL&&BIZ.shortL[L])||BIZ.name}. ${t.rights}.`;
   if(BIZ.demo==="real"){let b=$("demoTop");if(!b){b=document.createElement("div");b.id="demoTop";document.body.prepend(b)}b.textContent=t.demoFor(BIZ.name)}
   if(demo){$("demoBar").hidden=false;$("demoBar").textContent=BIZ.demo==="for"||BIZ.demo==="real"?t.demoFor(BIZ.name):BIZ.demo==="blank"?t.demoBlank:t.demoSample}
