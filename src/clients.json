@@ -597,21 +597,129 @@
    "en": "in Tartu",
    "ru": "в Тарту"
   },
-  "phone": "+372 5555 0000",
-  "email": "info@laige-demo.ee",
-  "address": "Näidise tn 1, Tallinn",
+  "phone": "+372 557 4433",
+  "email": "",
+  "address": "Tehnika tn 24, 50104 Tartu",
   "hours": {
-   "et": "E–R 9–19, L 10–16",
-   "en": "Mon–Fri 9–19, Sat 10–16",
-   "ru": "Пн–Пт 9–19, Сб 10–16"
+   "et": "E–R 9–18",
+   "en": "Mon–Fri 9–18",
+   "ru": "Пн–Пт 9–18"
   },
-  "rating": null,
+  "rating": 5.0,
   "lang": "et",
-  "demo": "for",
+  "demo": "real",
   "paint": [
    "#ca8a04",
    "#facc15",
    "#422006"
+  ],
+  "theme": "light",
+  "open": {
+   "1": [
+    9,
+    18
+   ],
+   "2": [
+    9,
+    18
+   ],
+   "3": [
+    9,
+    18
+   ],
+   "4": [
+    9,
+    18
+   ],
+   "5": [
+    9,
+    18
+   ]
+  },
+  "ratingCount": 23,
+  "photos": [
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5dQMnmJsekeTdcTSynNoCOODi_Tlg57I_EGDIXaVrgD8yDlom79aj92AYgOYSrTNUZKFhveETsDSLa-tXNWvsu9PkVjmjmhS8MRGb--biRSLnVHPZAlUncCDQb0q6gBI878yGxx0jUIHU0",
+    "alt": {
+     "et": "Must BMW Lemo stuudios",
+     "en": "A black BMW in the Lemo studio",
+     "ru": "Чёрный BMW в студии Lemo"
+    }
+   },
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7-hqQ2JBL5nbq3_IKn2vzn4q8rUq1-JTu09yyrJFAQ6Pf0PsL71zFO34imVECjB-H1ep4vnvuNftW4VDXULgdOpHBwiM-qioUY3fEbVelSgcW1dBZRC7L8K2ZFZZ7yvRPNni12zS4Cu9d4",
+    "alt": {
+     "et": "Käsipesu vahuga",
+     "en": "Hand wash with snow foam",
+     "ru": "Ручная мойка с пеной"
+    }
+   },
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7cpx2saHwyjCtCUY-K2le1GOmUsR_k5QZ8eP5Wf4YAMjROWSPmDUxofRjn6yL3utNaity3mdZP4TrlXMrt7B8mOKoXgzAj2U3iY_8l2qbBi28D9q6BGEsCDSmPd2QTzAHAPRAJUjl1Ff0",
+    "alt": {
+     "et": "Värvi poleerimine käsitsi",
+     "en": "Polishing the paint by hand",
+     "ru": "Ручная полировка кузова"
+    }
+   },
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5380tn1Gxi8rjY99lDigtHG8qI0vdDdvsogmweV1FyTvZGmp0O3RA-JUfVCBbzSY_DrLejgGQh4HAoAUYjgIECI7nFa1txjRwp_hc-zpWoeLI-i4vz0zy0JuJs-zKizuqpCLpD4P8bp6Cq",
+    "alt": {
+     "et": "Esitule kaitsekile paigaldus",
+     "en": "Fitting protective film on a headlight",
+     "ru": "Защитная плёнка на фару"
+    }
+   },
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5MClUJhHeuAOOB21IOX1OU8L4fslES6Z0w-hAZpLbum1eRPD6PiS6qwYW80pSktuMPwn5RgapOmyE_QnQ0LWb0PIRVGhxbI643i2ULnpSy5z02M0z5vAifIcJI7JmKuBJgmFK0Aeufw9KQ",
+    "alt": {
+     "et": "Puhas ja läikiv BMW X5",
+     "en": "A clean, glossy BMW X5",
+     "ru": "Чистый блестящий BMW X5"
+    }
+   },
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb43mJZoGS7JKyCeloxzjVYMOeB54JQ4hKK1KnvMqVZTWGHPWxSZ2Vw22lMOD_YBzyvonoaqFnDJhGKZbMN7gktbJYKF5zrsb0FgLjP_N9OHQCxNnEAeWJJHHuzkOPt0OPKHYDpijEkFlDMD",
+    "alt": {
+     "et": "Tagatule viimistlus",
+     "en": "Rear light detailing",
+     "ru": "Детейлинг заднего фонаря"
+    }
+   },
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6E7454q3CtIrLzzRpJYogqoaI6Gvo-qEv1pnQpr-phs9S9HpmzkcPABZdQ7qG72yTH6561xWm8AFiHF5n7BOYG_d0JAQLe4eCRkWS3bEv1bFE2bgRgIHgn3xWlTbTAabHhFiSLon6En3A",
+    "alt": {
+     "et": "Mootorratas stuudios",
+     "en": "A motorbike in the studio",
+     "ru": "Мотоцикл в студии"
+    }
+   }
+  ],
+  "reviews": [
+   {
+    "name": "Nadin Guiement",
+    "text": {
+     "et": "Tõin auto soovituse peale Tallinnast ja see oli seda igati väärt. Tehti täispesu, poleeriti esituled, puhastati põhjalikult salong ja pesti auto.",
+     "en": "I brought my car all the way from Tallinn based on a recommendation, and it was absolutely worth it. They did a full detail, polished the headlights, deep-cleaned the interior and washed the car.",
+     "ru": "Привезла машину из Таллинна по рекомендации, и это того стоило. Сделали полный детейлинг, отполировали фары, глубоко почистили салон и помыли машину."
+    }
+   },
+   {
+    "name": "Max Dolgin",
+    "text": {
+     "et": "Tõin oma vanema Mercedes SL-i kosmeetilisele tööle ja tulemus oli suurepärane. Töö sai valmis enne tähtaega ja hinnad olid väga õiglased.",
+     "en": "I brought in my older Mercedes SL for some cosmetic work, and the results were excellent. The job was finished ahead of schedule, and the prices were very fair.",
+     "ru": "Привёз свой старый Mercedes SL на косметические работы, результат отличный. Работу закончили раньше срока, а цены очень честные."
+    }
+   },
+   {
+    "name": "Artur Tiido",
+    "text": {
+     "et": "Väga kvaliteetne töö. Tahan eraldi esile tõsta meistri tõsist ja vastutustundlikku suhtumist ning tähelepanu detailidele.",
+     "en": "Extremely high-quality work. I'd especially highlight the technician's serious, responsible approach to every task and his attention to detail.",
+     "ru": "Работа выполнена очень качественно. Отдельно отмечу серьёзный и ответственный подход мастера к каждой задаче и внимание к деталям."
+    }
+   }
   ]
  },
  "demos/mkcarclean/index.html": {

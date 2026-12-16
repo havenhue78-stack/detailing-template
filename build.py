@@ -39,8 +39,10 @@ def on_colour(hexa):
 
 
 def hero(biz):
-    first = (biz.get("photos") or [{"id": "photo-1746079074371-e28f14c76e37"}])[0]["id"]
-    return f"https://images.unsplash.com/{first}?w=1800&q=72&auto=format&fit=crop"
+    first = (biz.get("photos") or [{"id": "photo-1746079074371-e28f14c76e37"}])[0]
+    if first.get("src"):
+        return first["src"] + "=w1800-h1200-k-no"
+    return f"https://images.unsplash.com/{first['id']}?w=1800&q=72&auto=format&fit=crop"
 
 
 def page(biz):
@@ -56,7 +58,7 @@ def page(biz):
     desc = (biz.get("lead") or {}).get(lang) or (n.get("lead") or LEAD)[lang].format(biz["city"][lang])
     out = read("template.html")
     for key, val in {
-        "LANG": lang, "P0": biz["paint"][0], "P1": biz["paint"][1], "P2": biz["paint"][2],
+        "LANG": lang, "HTMLCLASS": ' class="light"' if biz.get("theme") == "light" else "", "P0": biz["paint"][0], "P1": biz["paint"][1], "P2": biz["paint"][2],
         "ON": on_colour(biz["paint"][0]), "TITLE": html.escape(("Ehitusfirma veebilehe näidis" if n else "Autopesula veebilehe näidis") if biz.get("demo") == "blank" else biz["name"] + (" – demo" if for_client else "")),
         "DESC": html.escape(desc), "SHORT": html.escape(biz["short"]),
         "ROBOTS": '\n<meta name="robots" content="noindex, nofollow">' if no_form else "",
