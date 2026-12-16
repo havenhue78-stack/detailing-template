@@ -6,6 +6,23 @@ ROOT = pathlib.Path(__file__).parent
 SRC = ROOT / "src"
 PHOTO = "https://images.unsplash.com/photo-1714008384412-97137b26ab42?fm=jpg&q=72&w=1800&auto=format&fit=crop"
 read = lambda n: (SRC / n).read_text(encoding="utf-8").strip()
+NICHE = {
+    "build": {
+        "text": "text-builder.js", "credit": "Fotod: Unsplash", "takes": [1, 1, 1, 1, 1, 1],
+        "og": "https://images.unsplash.com/photo-1731168273756-e02cae42265b?fm=jpg&q=70&w=1200&h=630&fit=crop",
+        "lead": {"et": "Remont ja ehitus {}: värvimine, põrandad, vannitoad, köögid ja täisremont.",
+                 "en": "Renovation and building {}: painting, flooring, bathrooms, kitchens and full renovations.",
+                 "ru": "Ремонт и строительство {}: покраска, полы, ванные, кухни и ремонт под ключ."},
+        "photos": [
+            {"id": "photo-1731168273756-e02cae42265b", "alt": {"et": "Plaatija lõikab plaati", "en": "A tiler cutting a tile", "ru": "Плиточник режет плитку"}},
+            {"id": "photo-1584622650111-993a426fbf0a", "alt": {"et": "Valmis vannituba", "en": "A finished bathroom", "ru": "Готовая ванная"}},
+            {"id": "photo-1768839725085-829e6ac7ac26", "alt": {"et": "Seina krohvimine", "en": "Plastering a wall", "ru": "Штукатурка стены"}},
+            {"id": "photo-1502005097973-6a7082348e28", "alt": {"et": "Valmis köök", "en": "A finished kitchen", "ru": "Готовая кухня"}},
+            {"id": "photo-1599619585752-c3edb42a414c", "alt": {"et": "Värvirull ja värv", "en": "A paint roller and paint", "ru": "Валик и краска"}},
+            {"id": "photo-1618832515490-e181c4794a45", "alt": {"et": "Köök remondi ajal", "en": "A kitchen during renovation", "ru": "Кухня во время ремонта"}},
+            {"id": "photo-1505798577917-a65157d3320a", "alt": {"et": "Puidu saagimine", "en": "Cutting wood", "ru": "Распил дерева"}}],
+    },
+}
 LEAD = {
     "et": "Käsipesu, salongipuhastus, poleerimine ja keraamiline kaitse {}.",
     "en": "Hand wash, interior cleaning, polishing and ceramic coating {}.",
@@ -27,21 +44,25 @@ def hero(biz):
 
 
 def page(biz):
+    n = NICHE.get(biz.get("niche"), {})
+    if n:
+        biz = {**biz, "takes": n["takes"]}
     for_client = biz.get("demo") == "for"
     no_form = bool(biz.get("demo"))
     lang = biz["lang"]
     form = '<form id="qf" novalidate>' if no_form else (
         '<form id="qf" name="quote" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>\n'
         '    <input type="hidden" name="form-name" value="quote"><p hidden><label>Leave empty <input name="bot-field"></label></p>')
-    desc = (biz.get("lead") or {}).get(lang) or LEAD[lang].format(biz["city"][lang])
+    desc = (biz.get("lead") or {}).get(lang) or (n.get("lead") or LEAD)[lang].format(biz["city"][lang])
     out = read("template.html")
     for key, val in {
         "LANG": lang, "P0": biz["paint"][0], "P1": biz["paint"][1], "P2": biz["paint"][2],
-        "ON": on_colour(biz["paint"][0]), "TITLE": html.escape("Autopesula veebilehe näidis" if biz.get("demo") == "blank" else biz["name"] + (" – demo" if for_client else "")),
+        "ON": on_colour(biz["paint"][0]), "TITLE": html.escape(("Ehitusfirma veebilehe näidis" if n else "Autopesula veebilehe näidis") if biz.get("demo") == "blank" else biz["name"] + (" – demo" if for_client else "")),
         "DESC": html.escape(desc), "SHORT": html.escape(biz["short"]),
         "ROBOTS": '\n<meta name="robots" content="noindex, nofollow">' if no_form else "",
-        "PHOTO": html.escape(PHOTO), "HERO": html.escape(hero(biz)), "CAR": read("car.path"), "BODY": read("body.path"), "FORM": form,
-        "TEXT": read("text.js"), "BIZ": json.dumps(biz, ensure_ascii=False).replace("</", "<\\/"),
+        "PHOTO": html.escape(PHOTO), "HERO": html.escape(hero(biz) if biz.get("photos") or not n else f"https://images.unsplash.com/{n['photos'][0]['id']}?w=1800&q=72&auto=format&fit=crop"), "CAR": read("car.path"), "BODY": read("body.path"), "FORM": form,
+        "TEXT": read("text.js") + ("\n" + read(n["text"]) + "\nconst STOCKX=" + json.dumps(n["photos"], ensure_ascii=False) + ";" if n else ""), "CREDIT": n.get("credit", "Fotod: Fine Automotive Detailing, Unsplash"),
+        "OG": html.escape(n.get("og", "https://images.unsplash.com/photo-1714008384412-97137b26ab42?fm=jpg&q=70&w=1200&h=630&fit=crop")), "BIZ": json.dumps(biz, ensure_ascii=False).replace("</", "<\\/"),
     }.items():
         out = out.replace("{{" + key + "}}", val)
     return out + "\n"

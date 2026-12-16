@@ -7,7 +7,7 @@
 <meta name="description" content="Käsipesu, salongipuhastus, poleerimine ja keraamiline kaitse Põltsamaal.">
 <meta property="og:title" content="G6 Detailing – demo">
 <meta property="og:description" content="Käsipesu, salongipuhastus, poleerimine ja keraamiline kaitse Põltsamaal.">
-<meta property="og:image" content="https://images.unsplash.com/photo-1714008384412-97137b26ab42?fm=jpg&q=70&w=1200&h=630&fit=crop">
+<meta property="og:image" content="https://images.unsplash.com/photo-1714008384412-97137b26ab42?fm=jpg&amp;q=70&amp;w=1200&amp;h=630&amp;fit=crop">
 <meta name="theme-color" content="#000000">
 <meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -304,7 +304,7 @@ if(location.hostname.endsWith(".netlify.app"))root.classList.add("badge");
 let size=0,pick=new Set([2]);
 const price=i=>Math.round(T[L].svc[i][2]*SIZE[size]);
 /* booking: opening hours per weekday (0 = Sunday), hours each service takes */
-const OPEN=BIZ.open||{1:[9,19],2:[9,19],3:[9,19],4:[9,19],5:[9,19],6:[10,16]},TAKES=[1,2,3,6,9,9];
+const OPEN=BIZ.open||{1:[9,19],2:[9,19],3:[9,19],4:[9,19],5:[9,19],6:[10,16]},TAKES=BIZ.takes||[1,2,3,6,9,9];
 let day=0,hour=null;
 const DAYS=[];for(let i=1;DAYS.length<12&&i<40;i++){const d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()+i);if(OPEN[d.getDay()])DAYS.push(d)}
 function book(){
@@ -344,7 +344,7 @@ function render(){
   if(demo){$("demoBar").hidden=false;$("demoBar").textContent=BIZ.demo==="for"?t.demoFor(BIZ.name):BIZ.demo==="blank"?t.demoBlank:t.demoSample}
   if(tel&&!ph){$("tTel").hidden=false;$("tTel").href="tel:"+tel;$("tTel").innerHTML=PHONE+BIZ.phone;$("bCall").href=$("hCall").href="tel:"+tel;$("hCall").hidden=false;$("bWa").href="https://wa.me/"+tel.replace("+","")}
   const nm=(BIZ.shortL&&BIZ.shortL[L])||BIZ.short;$("bName").textContent=nm;
-  const P=BIZ.photos||STOCK;$("gal").innerHTML=P.slice(1).map(p=>`<figure><img src="https://images.unsplash.com/${p.id}?w=900&q=70&auto=format" alt="${p.alt[L]}" loading="lazy" width="900" height="600"></figure>`).join("");$("heroImg").alt=P[0].alt[L];
+  const P=BIZ.photos||(typeof STOCKX!=="undefined"?STOCKX:STOCK);$("gal").innerHTML=P.slice(1).map(p=>`<figure><img src="https://images.unsplash.com/${p.id}?w=900&q=70&auto=format" alt="${p.alt[L]}" loading="lazy" width="900" height="600"></figure>`).join("");$("heroImg").alt=P[0].alt[L];
   $("stockNote").hidden=!!BIZ.photos;$("stockNote").textContent=t.stockNote;$("credit").hidden=!!BIZ.photos;
   $("prices").innerHTML=`<thead><tr><th scope="col">${t.svcCol}</th><th scope="col" class="dur">${t.durCol}</th>${t.sizes.map(z=>`<th scope="col" class="num">${z}</th>`).join("")}</tr></thead><tbody>`+t.svc.map((s,i)=>`<tr><th scope="row"><b>${s[0]}</b><span>${s[1]}</span></th><td class="dur">${s[3]}</td>${SIZE.map((f,k)=>`<td class="num" data-l="${t.sizes[k]}">€${Math.round(s[2]*f)}</td>`).join("")}</tr>`).join("")+"</tbody>";
   if(BIZ.rating)$("rStars").innerHTML=STAR.repeat(5);
@@ -371,24 +371,24 @@ et:{q:"Küsi",title:"Kiirabi",sub:"Vastab kohe, ööpäev läbi",hi:"Tere! Mida 
 en:{q:"Ask",title:"Quick help",sub:"Answers instantly, day and night",hi:"Hi! What would you like to know? Pick a question or type your own.",send:"Send",ph:"Type a question…",chips:["Prices","How long","Opening hours","Location","Payment","Book"],price:"Prices for a car:",big:"SUVs cost about 20% more and vans about 40% more. We confirm the exact price before we start.",hours:"We're open:",where:"You'll find us at:",phone:"Call or message:",svc:(n,d,p,t)=>`${n}: ${d} From €${p}, takes ${t}.`,bookS:"Book this",book:"Pick a day and time in the booking form. We confirm it within one working day.",bookB:"Open booking",miss:"Sorry, I can't answer that one. Call us or add your question to a booking and we'll reply quickly.",phT:"(this sample page has no real details yet)"},
 ru:{q:"Спросить",title:"Быстрая помощь",sub:"Отвечает сразу, круглосуточно",hi:"Здравствуйте! Что вы хотите узнать? Выберите вопрос или напишите свой.",send:"Отправить",ph:"Напишите вопрос…",chips:["Цены","Сколько времени","Часы работы","Адрес","Оплата","Записаться"],price:"Цены для легкового авто:",big:"Для внедорожника цена примерно на 20% выше, для буса на 40%. Точную цену скажем до начала работы.",hours:"Мы работаем:",where:"Наш адрес:",phone:"Позвоните или напишите:",svc:(n,d,p,t)=>`${n}: ${d} От €${p}, занимает ${t}.`,bookS:"Записаться на это",book:"Выберите день и время в форме записи. Мы подтвердим в течение рабочего дня.",bookB:"Открыть запись",miss:"К сожалению, на это я ответить не могу. Позвоните нам или оставьте вопрос в записи, мы быстро ответим.",phT:"(на образце пока нет настоящих данных)"}};
 /* keywords per topic; s0..s5 are the services in T[L].svc order */
-const KW={price:"hind hinna maksab palju price cost much eur € цен стоит прайс сколько стоит",dur:"kaua kestus kestab aega võtab long duration time takes долго времени длится",hours:"lahti avatud lahtioleku kell hours open closing работ открыт часы график",where:"aadress kus asukoht leian address where location find адрес где находит",pay:"maks kaart sularaha ülekan pay card cash transfer оплат карт налич перевод",big:"kaubik maastur suur buss van suv large big jeep бус внедорож больш микроавтоб",wait:"oota kohal wait stay ждать подожд",phone:"telefon helista number whatsapp phone call contact телефон позвон контакт",book:"broneeri aeg vaba registr book appointment reserve slot free запис бронир свобод",
+const KW=typeof KWX!=="undefined"?KWX:{price:"hind hinna maksab palju price cost much eur € цен стоит прайс сколько стоит",dur:"kaua kestus kestab aega võtab long duration time takes долго времени длится",hours:"lahti avatud lahtioleku kell hours open closing работ открыт часы график",where:"aadress kus asukoht leian address where location find адрес где находит",pay:"maks kaart sularaha ülekan pay card cash transfer оплат карт налич перевод",big:"kaubik maastur suur buss van suv large big jeep бус внедорож больш микроавтоб",wait:"oota kohal wait stay ждать подожд",phone:"telefon helista number whatsapp phone call contact телефон позвон контакт",book:"broneeri aeg vaba registr book appointment reserve slot free запис бронир свобод",
 s0:"välipesu väljast pesu exterior outside wash наружн мойк",s1:"salong sisepuhast interior inside vacuum салон пылесос",s2:"täispesu täis full complete комплекс полн",s3:"keemili plek iste chemical upholster stain seat химчист пятн сиден",s4:"poleer kriim swirl polish scratch полиров царап",s5:"keraam kaitse ceramic coating protect керам защит покрыт"};
-const H=()=>HT[L]||HT.et,log=$("hlog");
+const HXL=()=>(typeof HX!=="undefined"&&HX[L])||{},H=()=>HT[L]||HT.et,log=$("hlog");
 function say(html,me){const p=document.createElement("p");if(me){p.className="me";p.textContent=html}else p.innerHTML=html;log.append(p);log.scrollTop=log.scrollHeight;return p}
 const esc=x=>String(x).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 function goBook(svc){$("hp").hidden=true;$("hq").setAttribute("aria-expanded","false");if(svc!=null){pick=new Set([svc]);sum()}location.hash="";$("broneeri").scrollIntoView({behavior:still?"auto":"smooth"})}
 function answer(topic){
   const h=H(),t=T[L],P=v=>ph?esc(t.ph)+" "+h.phT:esc(v);
   if(/^s\d$/.test(topic)){const i=+topic[1],s=t.svc[i],p=say(esc(h.svc(s[0],s[1],Math.round(s[2]),s[3])));const b=document.createElement("button");b.className="hgo";b.type="button";b.textContent=h.bookS;b.onclick=()=>goBook(i);p.append(document.createElement("br"),b);return}
-  if(topic==="price")return say(esc(h.price)+"<ul>"+t.svc.map(s=>`<li><span>${esc(s[0])}</span><span>€${Math.round(s[2])}</span></li>`).join("")+"</ul>");
+  if(topic==="price")return say(esc(HXL().price||h.price)+"<ul>"+t.svc.map(s=>`<li><span>${esc(s[0])}</span><span>€${Math.round(s[2])}</span></li>`).join("")+"</ul>");
   if(topic==="dur")return say("<ul>"+t.svc.map(s=>`<li><span>${esc(s[0])}</span><span>${esc(s[3])}</span></li>`).join("")+"</ul>");
-  if(topic==="big")return say(esc(h.big));
+  if(topic==="big")return say(esc(HXL().big||h.big));
   if(topic==="hours")return say(esc(h.hours)+" "+P(BIZ.hours&&BIZ.hours[L]));
   if(topic==="where")return say(esc(h.where)+" "+P(BIZ.address));
   if(topic==="phone")return say(esc(h.phone)+" "+(tel&&!ph?`<a href="tel:${tel}">${esc(BIZ.phone)}</a>`:P(BIZ.phone)));
   if(topic==="pay")return say(esc(t.faq[2][1]));
   if(topic==="wait")return say(esc(t.faq[1][1]));
-  if(topic==="book"){const p=say(esc(h.book)),b=document.createElement("button");b.className="hgo";b.type="button";b.textContent=h.bookB;b.onclick=()=>goBook(null);p.append(document.createElement("br"),b);return}
+  if(topic==="book"){const p=say(esc(HXL().book||h.book)),b=document.createElement("button");b.className="hgo";b.type="button";b.textContent=h.bookB;b.onclick=()=>goBook(null);p.append(document.createElement("br"),b);return}
   const p=say(esc(h.miss));if(tel&&!ph)p.insertAdjacentHTML("beforeend",` <a href="tel:${tel}">${esc(BIZ.phone)}</a>`);
 }
 /* a named service wins: its answer already holds the price and the time */

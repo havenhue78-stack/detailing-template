@@ -938,5 +938,53 @@
    "#5eead4",
    "#042f2e"
   ]
+ },
+ "demos/ehitus-naidis/index.html": {
+  "name": "Ehitus Näidis",
+  "short": "Ehitus Näidis",
+  "city": {
+   "et": "Tartus",
+   "en": "in Tartu",
+   "ru": "в Тарту"
+  },
+  "phone": "+372 5555 0000",
+  "email": "info@naidis.ee",
+  "address": "Näidise tn 1, Tartu",
+  "hours": {
+   "et": "E–R 8–17",
+   "en": "Mon–Fri 8–17",
+   "ru": "Пн–Пт 8–17"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "blank",
+  "niche": "build",
+  "open": {
+   "1": [
+    8,
+    17
+   ],
+   "2": [
+    8,
+    17
+   ],
+   "3": [
+    8,
+    17
+   ],
+   "4": [
+    8,
+    17
+   ],
+   "5": [
+    8,
+    17
+   ]
+  },
+  "paint": [
+   "#ea580c",
+   "#fb923c",
+   "#431407"
+  ]
  }
 }
