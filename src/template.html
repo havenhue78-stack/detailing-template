@@ -307,6 +307,7 @@ html.light #prices tbody td.num:nth-child(3){color:var(--paintd)}
 <script>
 {
 const BIZ={{BIZ}};
+try{if(BIZ.heroVideo&&!matchMedia("(prefers-reduced-motion: reduce)").matches){const im=document.getElementById("heroImg"),v=document.createElement("video");v.muted=true;v.defaultMuted=true;v.playsInline=true;v.setAttribute("playsinline","");v.autoplay=true;v.preload="auto";v.setAttribute("aria-hidden","true");v.src=BIZ.heroVideo;v.addEventListener("playing",()=>v.classList.add("on"),{once:true});v.addEventListener("error",()=>v.remove());im.after(v);v.play().catch(()=>{})}}catch(e){}
 const SIZE=[1,1.2,1.4]; // price factor: car, SUV, van
 {{TEXT}}
 if(BIZ.svc)for(const k in BIZ.svc)if(T[k])T[k].svc=BIZ.svc[k];if(BIZ.t)for(const k in BIZ.t)if(T[k])Object.assign(T[k],BIZ.t[k]);
@@ -436,7 +437,6 @@ render();
 
 try{if(!matchMedia("(prefers-reduced-motion: reduce)").matches&&"IntersectionObserver"in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("on");io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll(".sec .wrap>*,.cta .wrap>*").forEach(el=>{if(el.getBoundingClientRect().top>innerHeight){el.classList.add("rv-in");io.observe(el)}})}}catch(e){}
 
-try{if(BIZ.heroVideo&&!matchMedia("(prefers-reduced-motion: reduce)").matches){const im=document.getElementById("heroImg"),v=document.createElement("video");v.muted=true;v.defaultMuted=true;v.playsInline=true;v.setAttribute("playsinline","");v.autoplay=true;v.preload="auto";v.setAttribute("aria-hidden","true");v.src=BIZ.heroVideo;v.addEventListener("playing",()=>v.classList.add("on"),{once:true});v.addEventListener("error",()=>v.remove());im.after(v);v.play().catch(()=>{})}}catch(e){}
 </script>
 </body>
 </html>
