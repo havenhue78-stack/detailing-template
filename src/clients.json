@@ -796,7 +796,8 @@
     }
    }
   ],
-  "fb": "https://www.facebook.com/mkautopesula/"
+  "fb": "https://www.facebook.com/mkautopesula/",
+  "heroVideo": "https://d8j0ntlcm91z4.cloudfront.net/user_3MHmYwLdjgbThc02ZnbgsPab1yM/hf_20261217_194628_e2abc4ce-46de-4162-9a74-3306949aecb9.mp4"
  },
  "demos/autospa-narva/index.html": {
   "name": "Detailing AutoSpa Narva",
