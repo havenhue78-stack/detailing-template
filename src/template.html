@@ -249,7 +249,7 @@ html.light #prices tbody td.num:nth-child(3){color:var(--paintd)}
 
 <section class="hero" id="top">
   <div class="grain" aria-hidden="true"></div>
-  <img id="heroImg" src="{{HERO}}" alt="" width="1800" height="1200" fetchpriority="high">
+  <img id="heroImg" src="{{HERO}}" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1746079074371-e28f14c76e37?w=1800&q=72&auto=format&fit=crop'" alt="" width="1800" height="1200" fetchpriority="high">
   <div class="wrap">
     <p class="rate" id="rate" hidden><span class="stars" id="rStars"></span><span><b id="rateN"></b> <span id="rateT"></span></span></p>
     <h1 id="hTitle"></h1>
@@ -368,7 +368,7 @@ function render(){
   if(demo){$("demoBar").hidden=false;$("demoBar").textContent=BIZ.demo==="for"||BIZ.demo==="real"?t.demoFor(BIZ.name):BIZ.demo==="blank"?t.demoBlank:t.demoSample}
   if(tel&&!ph){$("tTel").hidden=false;$("tTel").href="tel:"+tel;$("tTel").innerHTML=PHONE+BIZ.phone;$("bCall").href=$("hCall").href="tel:"+tel;$("hCall").hidden=false;$("bWa").href="https://wa.me/"+tel.replace("+","")}
   const nm=(BIZ.shortL&&BIZ.shortL[L])||BIZ.short;$("bName").textContent=nm;
-  const SP=typeof STOCKX!=="undefined"?STOCKX:STOCK,P=BIZ.photos?BIZ.photos.concat(SP.slice(1)).slice(0,Math.max(6,BIZ.photos.length)):SP;$("gal").innerHTML=P.slice(1).map(p=>`<figure><img src="${p.src?p.src+"=w900-h600-k-no":"https://images.unsplash.com/"+p.id+"?w=900&q=70&auto=format"}" alt="${p.alt[L]}" loading="lazy" width="900" height="600"></figure>`).join("");$("heroImg").alt=P[0].alt[L];
+  const SP=typeof STOCKX!=="undefined"?STOCKX:STOCK,P=BIZ.photos?BIZ.photos.concat(SP.slice(1)).slice(0,Math.max(6,BIZ.photos.length)):SP;$("gal").innerHTML=P.slice(1).map(p=>`<figure><img src="${p.src?(p.raw?p.src:p.src+"=w900-h600-k-no"):"https://images.unsplash.com/"+p.id+"?w=900&q=70&auto=format"}" alt="${p.alt[L]}" loading="lazy" width="900" height="600"></figure>`).join("");$("gal").querySelectorAll("img").forEach((im,k)=>im.onerror=()=>{im.onerror=null;const q=SP[(k+1)%SP.length];im.src=q.src?q.src+"=w900-h600-k-no":"https://images.unsplash.com/"+q.id+"?w=900&q=70&auto=format"});$("heroImg").alt=P[0].alt[L];
   $("stockNote").hidden=!!BIZ.photos;$("stockNote").textContent=t.stockNote;$("credit").hidden=!!BIZ.photos;
   {const B=typeof KWX!=="undefined",C={et:B?"Valmis oma projekti alustama?":"Valmis, et auto jälle särama lööks?",en:B?"Ready to start your project?":"Ready to make your car shine again?",ru:B?"Готовы начать ваш проект?":"Готовы, чтобы машина снова сияла?"},K={et:B?"Küsi pakkumist":"Broneeri aeg",en:B?"Get a quote":"Book a time",ru:B?"Получить предложение":"Записаться"};$("ctaT").textContent=C[L]||C.en;$("ctaB").textContent=K[L]||K.en;const m=t.svc.map(x=>`<span>${x[0]}</span><i></i>`).join("");$("mq").innerHTML=m+m+m+m;}
 $("prices").innerHTML=`<thead><tr><th scope="col">${t.svcCol}</th><th scope="col" class="dur">${t.durCol}</th>${t.sizes.map(z=>`<th scope="col" class="num">${z}</th>`).join("")}</tr></thead><tbody>`+t.svc.map((s,i)=>`<tr><th scope="row"><b>${s[0]}</b><span>${s[1]}</span></th><td class="dur">${s[3]}</td>${SIZE.map((f,k)=>`<td class="num" data-l="${t.sizes[k]}">€${Math.round(s[2]*f)}</td>`).join("")}</tr>`).join("")+"</tbody>";

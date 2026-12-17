@@ -41,7 +41,7 @@ def on_colour(hexa):
 def hero(biz):
     first = (biz.get("photos") or [{"id": "photo-1746079074371-e28f14c76e37"}])[0]
     if first.get("src"):
-        return first["src"] + "=w1800-h1200-k-no"
+        return first["src"] if first.get("raw") else first["src"] + "=w1800-h1200-k-no"
     return f"https://images.unsplash.com/{first['id']}?w=1800&q=72&auto=format&fit=crop"
 
 
