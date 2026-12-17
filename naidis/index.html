@@ -239,6 +239,34 @@ html.light #prices tbody td.num:nth-child(3){color:var(--paintd)}
 .rv-in{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}.rv-in.on{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.mq div{animation:none}.rv-in{opacity:1;transform:none}}
 .hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%;z-index:-2;filter:contrast(1.05) brightness(.78);opacity:0;transition:opacity .8s}.hero video.on{opacity:1}
+
+/* styles (?style=) */
+html[data-style=midnight]{--paint:#3d7bff!important;--paint2:#22d3ee!important;--paintd:#1e3a8a!important;--on:#fff!important;--black:#060a13;--graph:#0d1424;--graph2:#152036;--white:#eef3ff;--mute:#93a0bd;--line:rgb(255 255 255/.12);--edge:rgb(255 255 255/.25)}
+html[data-style=racing]{--paint:#e11d2e!important;--paint2:#ff7a1a!important;--paintd:#7f1019!important;--on:#fff!important;--black:#0a0a0a;--graph:#151515;--graph2:#1f1f1f;--white:#f5f5f5;--mute:#a3a3a3;--line:rgb(255 255 255/.13);--edge:rgb(255 255 255/.28)}
+html[data-style=emerald]{--paint:#10b981!important;--paint2:#a3e635!important;--paintd:#065f46!important;--on:#04130d!important;--black:#05100c;--graph:#0b1a14;--graph2:#11261d;--white:#ecfdf5;--mute:#9bb8ab;--line:rgb(255 255 255/.12);--edge:rgb(255 255 255/.26)}
+html[data-style=gold]{--paint:#b8893b!important;--paint2:#e6c27a!important;--paintd:#6e4f1c!important;--on:#15130f!important;--black:#f7f3ea;--graph:#efe7d7;--graph2:#fffdf8;--white:#15130f;--mute:#6b6457;--line:rgb(21 19 15/.12);--edge:rgb(21 19 15/.3)}
+html[data-style]{--r:14px}
+html[data-style] .btn{border-radius:999px;background:linear-gradient(120deg,var(--paint),var(--paint2));box-shadow:0 12px 32px -12px var(--paint);position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s,filter .2s}
+html[data-style] .btn:hover{transform:translateY(-2px);box-shadow:0 18px 44px -14px var(--paint);filter:none}
+html[data-style] .btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,#0000 35%,#ffffff60 50%,#0000 65%);transform:translateX(-120%);transition:transform .7s;pointer-events:none}
+html[data-style] .btn:hover::after{transform:translateX(120%)}
+html[data-style] .btn.light{background:#ffffff14;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:inset 0 0 0 1px #ffffff55;color:#fff}
+html[data-style] .hero h1{background:linear-gradient(100deg,#fff 35%,var(--paint2) 80%,var(--paint));-webkit-background-clip:text;background-clip:text;color:transparent}
+html[data-style] .facts{background:linear-gradient(110deg,var(--paintd),var(--paint) 55%,var(--paint2))}
+html[data-style] .mq i{background:linear-gradient(135deg,var(--paint),var(--paint2))}
+html[data-style] .sec h2::after{background:linear-gradient(90deg,var(--paint),var(--paint2));width:84px}
+html[data-style] #prices tbody tr:hover{background:color-mix(in srgb,var(--paint) 10%,transparent);box-shadow:inset 4px 0 0 var(--paint2)}
+html[data-style] #prices tbody td.num:nth-child(3){color:var(--paint2)}
+html[data-style=gold] #prices tbody td.num:nth-child(3){color:var(--paintd)}
+html[data-style] .gal{gap:10px}html[data-style] .gal figure{border-radius:var(--r)}
+html[data-style]:not(.light) #tood,html[data-style]:not(.light) .mq{background:var(--graph)}
+html[data-style=gold] #tood,html[data-style=gold] .mq{background:#15130f}
+html[data-style]:not(.light) .sec{background-image:radial-gradient(55% 45% at 100% 0%,color-mix(in srgb,var(--paint) 14%,transparent),transparent 70%)}
+html[data-style] .cta{background:radial-gradient(130% 150% at 0% 0%,var(--paint2) 0%,var(--paint) 42%,var(--paintd) 100%)}
+html[data-style=gold] .cta h2,html[data-style=emerald] .cta h2{color:#111}html[data-style=gold] .cta h2::after,html[data-style=emerald] .cta h2::after{background:#111}
+html[data-style] .cta .btn{background:#fff;color:#111}
+html[data-style] form :is(input,select,textarea){border-radius:10px}
+html[data-style] .hq{border-radius:999px}
 </style>
 </head>
 <body>
@@ -308,6 +336,7 @@ html.light #prices tbody td.num:nth-child(3){color:var(--paintd)}
 <script>
 {
 const BIZ={"name": "Teie firma", "short": "Teie firma", "city": {"et": "teie linnas", "en": "in your town", "ru": "в вашем городе"}, "phone": "+372 5555 0000", "email": "info@laige-demo.ee", "address": "Näidise tn 1, Tallinn", "hours": {"et": "E–R 9–19, L 10–16", "en": "Mon–Fri 9–19, Sat 10–16", "ru": "Пн–Пт 9–19, Сб 10–16"}, "rating": null, "lang": "et", "demo": "blank", "paint": ["#1d4ed8", "#60a5fa", "#172554"], "shortL": {"et": "Teie firma", "en": "Your brand", "ru": "Ваш бренд"}};
+try{const st=new URLSearchParams(location.search).get("style")||BIZ.style;if(st&&/^(midnight|racing|emerald|gold)$/.test(st)){const h=document.documentElement;h.dataset.style=st;h.classList.toggle("light",st==="gold")}}catch(e){}
 try{if(BIZ.heroVideo&&!matchMedia("(prefers-reduced-motion: reduce)").matches){const im=document.getElementById("heroImg"),v=document.createElement("video");v.muted=true;v.defaultMuted=true;v.playsInline=true;v.setAttribute("playsinline","");v.autoplay=true;v.preload="auto";v.setAttribute("aria-hidden","true");v.src=BIZ.heroVideo;v.addEventListener("playing",()=>v.classList.add("on"),{once:true});v.addEventListener("error",()=>v.remove());im.after(v);v.play().catch(()=>{})}}catch(e){}
 const SIZE=[1,1.2,1.4]; // price factor: car, SUV, van
 const T={
