@@ -722,22 +722,24 @@
    "en": "in Viljandi",
    "ru": "в Вильянди"
   },
-  "phone": "+372 5555 0000",
-  "email": "info@laige-demo.ee",
-  "address": "Näidise tn 1, Tallinn",
+  "phone": "+372 5590 0055",
+  "email": "",
+  "address": "Raua tn 18-9, 71020 Viljandi",
   "hours": {
-   "et": "E–R 9–19, L 10–16",
-   "en": "Mon–Fri 9–19, Sat 10–16",
-   "ru": "Пн–Пт 9–19, Сб 10–16"
+   "et": "Helista ja lepi aeg kokku",
+   "en": "Call to book a time",
+   "ru": "Позвоните и договоритесь о времени"
   },
-  "rating": null,
+  "rating": 5.0,
   "lang": "et",
-  "demo": "for",
+  "demo": "real",
   "paint": [
    "#2563eb",
    "#60a5fa",
    "#172554"
-  ]
+  ],
+  "ratingCount": 1,
+  "theme": "light"
  },
  "demos/autospa-narva/index.html": {
   "name": "Detailing AutoSpa Narva",
