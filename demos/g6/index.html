@@ -259,6 +259,35 @@ form input,form textarea,.sizes span,.days button,.times button,.hf input,.hf bu
 .hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%;z-index:-2;filter:contrast(1.05) brightness(.78);opacity:0;transition:opacity .8s}.hero video.on{opacity:1}
 /* phones: the fixed bar already holds call and book, so the hero does not repeat them */
 @media(max-width:900px){.hero .row{display:none}.hero .wrap{padding-bottom:calc(150px + env(safe-area-inset-bottom))}}
+/* depth hero: their car in front, one giant word behind it */
+.dp,.dw{display:none}
+html.depth{--hh:min(100svh - 60px,860px);--sw:max(100vw,calc(var(--hh)*1.336));--sh:calc(var(--sw)/1.336);--ty:calc((var(--hh) - var(--sh))*.3)}
+html.depth .hero{min-height:var(--hh);height:var(--hh);background:#0c1a2b}
+html.depth .hero>img,html.depth .dp{display:block;position:absolute;inset:auto;top:var(--ty);left:calc((100vw - var(--sw))*.36);width:var(--sw);max-width:none;height:var(--sh);object-fit:fill;filter:none;transform:none;transition:none}
+html.depth .hero>#heroImg{z-index:-4;filter:brightness(.72) saturate(1.15)}
+html.depth .dw{display:block;position:absolute;z-index:-3;left:0;right:0;top:calc(var(--ty) + var(--sh)*.405);text-align:center;font:800 25.5vw/0 var(--disp);letter-spacing:-.045em;color:#f4f1ea;white-space:nowrap;transform:translateY(calc(var(--s,0)*.55px));will-change:transform}
+html.depth .dw span{display:inline-block}
+html.depth .hero>.dp{z-index:-2}
+html.depth .hero::before{z-index:-1;background:linear-gradient(180deg,#0000 46%,#000000d9 92%)}
+html.depth .hero::after,html.depth .grain{display:none}
+html.depth .hero .wrap{padding-block:0 34px;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:6px 40px}
+html.depth .hero .rate{grid-column:1/-1;margin-bottom:4px}
+html.depth .hero h1{font-size:clamp(24px,2.9vw,42px);line-height:1.08;max-width:22ch}
+html.depth .hero .lead{grid-column:1;margin-top:8px}
+html.depth .hero .row{grid-column:2;grid-row:2/4;margin:0}
+@media(prefers-reduced-motion:no-preference){html.depth .dw span{animation:dwup 1.5s cubic-bezier(.16,1,.3,1) .15s both}@keyframes dwup{from{transform:translateY(.95em)}}}
+@media(max-width:900px){html.depth{--hh:calc(100svh - 124px)}html.depth .hero .wrap{display:block;padding-bottom:calc(142px + env(safe-area-inset-bottom))}html.depth .dw{font-size:29vw;top:calc(var(--ty) + var(--sh)*.36)}html.depth .hero .lead{font-size:16px}}
+/* services as big rows that light up */
+html.depth #prices thead th{padding-bottom:16px}
+html.depth #prices tbody th b{font-size:clamp(24px,3.7vw,50px);font-weight:600;letter-spacing:-.035em;line-height:1.05}
+html.depth #prices tbody tr{transition:background .18s,color .18s}
+@media(min-width:721px){html.depth #prices tbody :is(th,td):first-child{padding-left:0;transition:padding .3s cubic-bezier(.22,1,.36,1)}html.depth #prices tbody tr:hover{background:var(--paint);color:var(--on)}html.depth #prices tbody tr:hover :is(span,.dur){color:inherit}html.depth #prices tbody tr:hover th{padding-left:22px}html.depth .num{font-size:22px}
+html.depth #tood .wrap{max-width:none;padding-inline:0}html.depth #tood h2,html.depth #tood .note{padding-inline:max(5vw,18px,calc((100vw - 1200px)/2))}html.depth .gal{height:clamp(420px,52vw,720px);gap:3px}html.depth .gal figure{border-radius:0}}
+html.depth .sec h2{font-size:clamp(34px,5.6vw,76px)}
+/* closing band plays the short film of their own car */
+.cta{position:relative;overflow:hidden;isolation:isolate}
+.cta video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;filter:brightness(.62)}
+html.depth .cta{min-height:min(74vh,640px);display:flex;align-items:flex-end}html.depth .cta .wrap{width:100%}html.depth .cta h2{font-size:clamp(34px,6vw,84px);max-width:13ch}
 /* palettes (?style=): quiet pair + one loud accent */
 html[data-style=midnight]{--paint:#cf2318!important;--on:#fff!important;--deep:#12307a;--black:#eef2f5;--graph:#dce5ec;--graph2:#fff;--white:#101d3a;--mute:#4b5a74}
 html[data-style=racing]{--paint:#d3261c!important;--on:#fff!important;--deep:#1a1c1e;--black:#f3f1eb;--graph:#e6e2d8;--graph2:#fff;--white:#191a1b;--mute:#5b5a55}
@@ -275,7 +304,7 @@ html[data-style=gold]{--paint:#e0a91b!important;--on:#17183a!important;--deep:#2
 </div></header>
 
 <section class="hero" id="top">
-  <div class="grain" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div><div class="dw" id="dw" aria-hidden="true"></div><img class="dp" id="dp" alt="" hidden>
   <img id="heroImg" src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5DXSDp4Ey2kkieeOKNYh-9tt2STeDrDK70jrxR-codpMZeKq0hMvKuoxanfnHG1j_DcsoXgDsNOJ361YlY7aL9G3U0qNKT9IPguC39GCnEJ5-voVXe6YBAQUZ1BWmvJSFbey3zHw=w1800-h1200-k-no" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1746079074371-e28f14c76e37?w=1800&q=72&auto=format&fit=crop'" alt="" width="1800" height="1200" fetchpriority="high">
   <div class="wrap">
     <p class="rate" id="rate" hidden><span class="stars" id="rStars"></span><span><b id="rateN"></b> <span id="rateT"></span></span></p>
@@ -332,6 +361,9 @@ html[data-style=gold]{--paint:#e0a91b!important;--on:#17183a!important;--deep:#2
 <script>
 {
 const BIZ={"name": "G6 Detailing", "short": "G6 Detailing", "city": {"et": "Põltsamaal", "en": "in Põltsamaa", "ru": "в Пылтсамаа"}, "phone": "+372 5656 0292", "email": "", "address": "Gaasi tn 6, 48104 Põltsamaa", "hours": {"et": "E–R 9–17", "en": "Mon–Fri 9–17", "ru": "Пн–Пт 9–17"}, "rating": 4.8, "lang": "et", "demo": "real", "paint": ["#16a34a", "#4ade80", "#052e16"], "theme": "light", "open": {"1": [9, 17], "2": [9, 17], "3": [9, 17], "4": [9, 17], "5": [9, 17]}, "ratingCount": 5, "style": "emerald", "reviews": [{"name": "Allan Kärp, Google", "text": "Igati rahul. Auto läigib ja särab peale vahatamist.", "stars": 0}, {"name": "Hannes Metsalu, Google", "text": "Väga asjalik koht! Soovitan. Töö on väga põhjalik ja korralik!", "stars": 0}, {"name": "Jaana Luts, Google", "text": "Suurepärane töö, soovitan", "stars": 0}], "photos": [{"src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5DXSDp4Ey2kkieeOKNYh-9tt2STeDrDK70jrxR-codpMZeKq0hMvKuoxanfnHG1j_DcsoXgDsNOJ361YlY7aL9G3U0qNKT9IPguC39GCnEJ5-voVXe6YBAQUZ1BWmvJSFbey3zHw", "alt": {"et": "Vahatatud must auto", "en": "A waxed black car", "ru": "Чёрный автомобиль после воска"}}, {"src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6NdJMbCitcL-Ji_NXF9_fKVB8ZzPolWQB6-FW-B71LodM2nmEJKDY5c25COoaxtHySo9F0xOlbKZQ5i7Q2yXwyu6E1BV-geeqaT9_oZW_hnEwXhNtJ4_6P3BevZXduN0K4I6mR8Q", "alt": {"et": "Puhas valge Audi", "en": "A clean white Audi", "ru": "Чистый белый Audi"}}, {"src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb48ujXwJhxQWpJwW2HxWEqhSdcoKCGzL_59V7ky0fSTDc7jeJudXvHZ6XsYS1BPT_tKl9Ud_vS72VF_b7yITBqWb5lQqMDqdOHMU6EYF-Q3zHfAmAb2dw5O3gzjDCqKXFBybyo8Bg", "alt": {"et": "Puhastatud salong", "en": "A cleaned interior", "ru": "Чистый салон"}}, {"src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4ekBhm_0p__8vcDSsfC5HDAggPCiBtYAZFavLZVLwEXOUYdJAzOAqNWsYLB8ahlphAF-JXkGbfsR52y2ro7lD0PMULFjMwd0YUUt8hx0FBFyZ_MJvTNeA-0uNhgoju5VqaOxaSBQ", "alt": {"et": "Puhas velg", "en": "A clean wheel", "ru": "Чистый диск"}}, {"src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb69mDLUcNs3Eob7dttS12lYQiryFyChTe4hfBvXYoBsAEqh7ZMG5ZGPria738p0VuOhGU79vauSk8nTNy2tD6GBsSkc-Mj5VHlPjwKUMN7JCNAuLIKADF0-H3pSDrqy1wKkjn5b", "alt": {"et": "Pestud Škoda", "en": "A washed Skoda", "ru": "Чистая Skoda"}}, {"src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4vHBeTutF6zR28oQYTGQoU-AhrekRFVsq_VDdwnB-AlHxchS9s-Z7xrp343eSo8wDBSuZ_M-I1e6Di14WVOs1_roAsJB8-tdqGEMIwRBksxMOgTqQb9jVPmZsD_EB7vtwia4rQ", "alt": {"et": "Läikiv must auto", "en": "A glossy black car", "ru": "Блестящий чёрный автомобиль"}}]};
+if(BIZ.depth){const h=document.documentElement,f=document.getElementById("dp");h.classList.add("depth");f.hidden=false;f.onerror=()=>h.classList.remove("depth");f.src=BIZ.depth.fg;
+ if(!matchMedia("(prefers-reduced-motion: reduce)").matches){let q=0;addEventListener("scroll",()=>{if(q)return;q=requestAnimationFrame(()=>{q=0;h.style.setProperty("--s",Math.min(scrollY,900))})},{passive:true})
+ if(BIZ.ctaVideo){const v=document.createElement("video"),c=document.querySelector(".cta");v.muted=v.playsInline=v.loop=true;v.preload="none";v.setAttribute("aria-hidden","true");v.src=BIZ.ctaVideo;v.onerror=()=>v.remove();c.prepend(v);new IntersectionObserver(e=>e[0].isIntersecting?v.play().catch(()=>{}):v.pause(),{threshold:.15}).observe(c)}}}
 try{const st=new URLSearchParams(location.search).get("style")||BIZ.style;if(st&&/^(midnight|racing|emerald|gold)$/.test(st)){const h=document.documentElement;h.dataset.style=st;h.classList.add("light")}}catch(e){}
 try{if(BIZ.heroVideo&&!matchMedia("(prefers-reduced-motion: reduce)").matches){const im=document.getElementById("heroImg"),v=document.createElement("video");v.muted=true;v.defaultMuted=true;v.playsInline=true;v.setAttribute("playsinline","");v.autoplay=true;v.preload="auto";v.setAttribute("aria-hidden","true");v.src=BIZ.heroVideo;v.addEventListener("playing",()=>v.classList.add("on"),{once:true});v.addEventListener("error",()=>v.remove());im.after(v);v.play().catch(()=>{})}}catch(e){}
 const SIZE=[1,1.2,1.4]; // price factor: car, SUV, van
@@ -395,6 +427,7 @@ function render(){
   document.querySelectorAll("[data-t]").forEach(e=>{const v=t[e.dataset.t];if(typeof v==="string")e.textContent=v});
   document.querySelectorAll(".langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===L));
     $("hTitle").textContent=(BIZ.title&&BIZ.title[L])||t.hTitle;
+  if(BIZ.depth){const w=document.createElement("span");w.textContent=BIZ.depth.word[L];$("dw").replaceChildren(w)}
   $("hLead").textContent=(BIZ.lead&&BIZ.lead[L])||t.hLead(BIZ.city[L]);
   if(BIZ.rating){$("rate").hidden=false;$("rateN").textContent=Number(BIZ.rating).toFixed(1).replace(".",L==="en"?".":",");$("rateT").textContent=t.pRate+(BIZ.ratingCount?` (${BIZ.ratingCount})`:"")}
   $("sizes").innerHTML=`<legend>${t.sizeL}</legend>`+t.sizes.map((s,i)=>`<label><input type="radio" name="size" value="${i}"${i===size?" checked":""}><span>${s}</span></label>`).join("");
