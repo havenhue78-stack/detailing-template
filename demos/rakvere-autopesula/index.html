@@ -219,54 +219,49 @@ html.light .svc i{box-shadow:inset 0 0 0 1.5px #7a7f7b}
 #demoTop{background:var(--paint);color:var(--on);text-align:center;font-size:14px;font-weight:600;padding:7px 16px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-/* bold */
-.facts{background:var(--paint);color:var(--on);border:0}.facts dt{color:inherit;opacity:.75}.facts dd{font-size:clamp(15px,1.4vw,18px)}
-.mq{background:#111;color:#f3f4f2;overflow:hidden;padding-block:18px;white-space:nowrap}
-.mq div{display:inline-flex;gap:28px;animation:mq 38s linear infinite;font-family:var(--disp);font-weight:600;font-size:clamp(20px,2.6vw,34px);letter-spacing:-.02em}
-.mq i{display:inline-block;width:.5em;height:.5em;border-radius:50%;background:var(--paint2);align-self:center;font-style:normal}
-@keyframes mq{to{transform:translateX(-50%)}}
-.sec h2::after{content:"";display:block;width:56px;height:6px;border-radius:3px;background:var(--paint);margin-top:18px}
-#prices tbody tr{transition:background .2s,box-shadow .2s}
-#prices tbody tr:hover{background:color-mix(in srgb,var(--paint) 9%,transparent);box-shadow:inset 4px 0 0 var(--paint)}
-#prices tbody td.num:nth-child(3){color:var(--paint)}
-html.light #prices tbody td.num:nth-child(3){color:var(--paintd)}
-#tood{background:#111;color:#f3f4f2}#tood .note{color:#a9b0ae}
-#tood .gal figure img{transition:transform .5s}#tood .gal figure:hover img{transform:scale(1.05)}
-.cta{background:linear-gradient(120deg,var(--paintd),var(--paint) 60%,var(--paint2));color:#fff;padding-block:clamp(56px,7vw,96px)}
+/* v3: two quiet colours carry the page, one loud colour is kept for the action. No glow, no gradient text, no blobs. */
+html{--deep:var(--paintd);--deepT:#f3f1ea;--deepM:rgb(243 241 234/.68)}
+.btn,.menu a.book,.bar a,.hq,.hgo{border-radius:6px}
+form input,form textarea,.sizes span,.days button,.times button,.hf input,.hf button,.hchips button,.hlog p{border-radius:4px}
+.menu a.book{background:none;color:var(--white);box-shadow:inset 0 0 0 1.5px var(--edge)}
+.menu a.book:hover{filter:none;box-shadow:inset 0 0 0 1.5px var(--white)}
+#demoTop,.facts,#tood,.cta{background:var(--deep);color:var(--deepT)}
+#demoTop{font-weight:500}
+.facts{border:0}.facts dt{color:var(--deepM)}.facts dd{font-size:clamp(16px,1.4vw,18px)}
+#tood{padding-bottom:clamp(64px,8vw,120px)}#tood .note{color:var(--deepM)}
+.nodur .dur{display:none}
+.sample{font-size:15px;color:var(--mute);margin-top:18px}
+/* gallery: point at a photo and it opens while the others make room */
+@media(min-width:721px){
+.gal{display:flex;gap:6px;height:clamp(340px,42vw,540px)}
+.gal figure{flex:1 1 0;border-radius:4px;transition:flex-grow .6s cubic-bezier(.22,1,.36,1);background:#0003}
+.gal figure.on{flex-grow:4.2}
+.gal img,.gal figure:hover img{height:100%;min-height:0;aspect-ratio:auto;transform:none}
+}
+@media(max-width:720px){.gal figure{border-radius:4px}}
+/* before / after: drag the line */
+.ba{display:grid;grid-template-columns:3.4fr 1fr;gap:14px;margin-top:40px}
+.ba+.gal{margin-top:14px}
+.baf{position:relative;overflow:hidden;border-radius:4px;--x:50%;height:clamp(220px,31vw,400px);touch-action:pan-y}
+.baf img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.baf img+img{clip-path:inset(0 0 0 var(--x))}
+.baf::after{content:"";position:absolute;inset-block:0;left:var(--x);width:3px;margin-left:-1.5px;background:#fff;pointer-events:none}
+.baf i{position:absolute;top:50%;left:var(--x);width:44px;height:44px;margin:-22px;border-radius:50%;background:#fff;color:#111;display:grid;place-items:center;font:700 17px/1 Onest,sans-serif;pointer-events:none;z-index:1}
+.baf b{position:absolute;bottom:12px;padding:4px 10px;border-radius:4px;background:#000b;color:#fff;font-size:14px;font-weight:600;pointer-events:none}
+.baf b:first-of-type{left:12px}.baf b:last-of-type{right:12px}
+.baf input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;z-index:2}
+.baf:has(input:focus-visible){outline:3px solid #fff;outline-offset:3px}
+@media(max-width:720px){.ba{grid-template-columns:1fr}.baf{height:auto;aspect-ratio:2.2}.baf.tall{aspect-ratio:.9}}
+.cta{padding-block:clamp(52px,6vw,88px)}
+#tood+.sec+.cta{border:0}
 .cta .wrap{display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center;justify-content:space-between}
-.cta h2{font-size:clamp(30px,4.4vw,58px);max-width:16ch;color:#fff}.cta h2::after{background:#fff}
-.cta .btn{background:#fff;color:#111;border-color:#fff}
-.rv-in{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}.rv-in.on{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.mq div{animation:none}.rv-in{opacity:1;transform:none}}
+.cta h2{font-size:clamp(28px,4vw,52px);max-width:17ch}
 .hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%;z-index:-2;filter:contrast(1.05) brightness(.78);opacity:0;transition:opacity .8s}.hero video.on{opacity:1}
-
-/* styles (?style=) */
-html[data-style=midnight]{--paint:#3d7bff!important;--paint2:#22d3ee!important;--paintd:#1e3a8a!important;--on:#fff!important;--black:#060a13;--graph:#0d1424;--graph2:#152036;--white:#eef3ff;--mute:#93a0bd;--line:rgb(255 255 255/.12);--edge:rgb(255 255 255/.25)}
-html[data-style=racing]{--paint:#e11d2e!important;--paint2:#ff7a1a!important;--paintd:#7f1019!important;--on:#fff!important;--black:#0a0a0a;--graph:#151515;--graph2:#1f1f1f;--white:#f5f5f5;--mute:#a3a3a3;--line:rgb(255 255 255/.13);--edge:rgb(255 255 255/.28)}
-html[data-style=emerald]{--paint:#10b981!important;--paint2:#a3e635!important;--paintd:#065f46!important;--on:#04130d!important;--black:#05100c;--graph:#0b1a14;--graph2:#11261d;--white:#ecfdf5;--mute:#9bb8ab;--line:rgb(255 255 255/.12);--edge:rgb(255 255 255/.26)}
-html[data-style=gold]{--paint:#b8893b!important;--paint2:#e6c27a!important;--paintd:#6e4f1c!important;--on:#15130f!important;--black:#f7f3ea;--graph:#efe7d7;--graph2:#fffdf8;--white:#15130f;--mute:#6b6457;--line:rgb(21 19 15/.12);--edge:rgb(21 19 15/.3)}
-html[data-style]{--r:14px}
-html[data-style] .btn{border-radius:999px;background:linear-gradient(120deg,var(--paint),var(--paint2));box-shadow:0 12px 32px -12px var(--paint);position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s,filter .2s}
-html[data-style] .btn:hover{transform:translateY(-2px);box-shadow:0 18px 44px -14px var(--paint);filter:none}
-html[data-style] .btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,#0000 35%,#ffffff60 50%,#0000 65%);transform:translateX(-120%);transition:transform .7s;pointer-events:none}
-html[data-style] .btn:hover::after{transform:translateX(120%)}
-html[data-style] .btn.light{background:#ffffff14;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:inset 0 0 0 1px #ffffff55;color:#fff}
-html[data-style] .hero h1{background:linear-gradient(100deg,#fff 35%,var(--paint2) 80%,var(--paint));-webkit-background-clip:text;background-clip:text;color:transparent}
-html[data-style] .facts{background:linear-gradient(110deg,var(--paintd),var(--paint) 55%,var(--paint2))}
-html[data-style] .mq i{background:linear-gradient(135deg,var(--paint),var(--paint2))}
-html[data-style] .sec h2::after{background:linear-gradient(90deg,var(--paint),var(--paint2));width:84px}
-html[data-style] #prices tbody tr:hover{background:color-mix(in srgb,var(--paint) 10%,transparent);box-shadow:inset 4px 0 0 var(--paint2)}
-html[data-style] #prices tbody td.num:nth-child(3){color:var(--paint2)}
-html[data-style=gold] #prices tbody td.num:nth-child(3){color:var(--paintd)}
-html[data-style] .gal{gap:10px}html[data-style] .gal figure{border-radius:var(--r)}
-html[data-style]:not(.light) #tood,html[data-style]:not(.light) .mq{background:var(--graph)}
-html[data-style=gold] #tood,html[data-style=gold] .mq{background:#15130f}
-html[data-style]:not(.light) .sec{background-image:radial-gradient(55% 45% at 100% 0%,color-mix(in srgb,var(--paint) 14%,transparent),transparent 70%)}
-html[data-style] .cta{background:radial-gradient(130% 150% at 0% 0%,var(--paint2) 0%,var(--paint) 42%,var(--paintd) 100%)}
-html[data-style=gold] .cta h2,html[data-style=emerald] .cta h2{color:#111}html[data-style=gold] .cta h2::after,html[data-style=emerald] .cta h2::after{background:#111}
-html[data-style] .cta .btn{background:#fff;color:#111}
-html[data-style] form :is(input,select,textarea){border-radius:10px}
-html[data-style] .hq{border-radius:999px}
+/* palettes (?style=): quiet pair + one loud accent */
+html[data-style=midnight]{--paint:#cf2318!important;--on:#fff!important;--deep:#12307a;--black:#eef2f5;--graph:#dce5ec;--graph2:#fff;--white:#101d3a;--mute:#4b5a74}
+html[data-style=racing]{--paint:#d3261c!important;--on:#fff!important;--deep:#1a1c1e;--black:#f3f1eb;--graph:#e6e2d8;--graph2:#fff;--white:#191a1b;--mute:#5b5a55}
+html[data-style=emerald]{--paint:#cf3a16!important;--on:#fff!important;--deep:#0d3b2e;--black:#f5f1e6;--graph:#e7e2d1;--graph2:#fff;--white:#10271f;--mute:#4f5f56}
+html[data-style=gold]{--paint:#e0a91b!important;--on:#17183a!important;--deep:#23265c;--black:#f1f5f0;--graph:#dbe7dd;--graph2:#fff;--white:#1a1c42;--mute:#525a6e}
 </style>
 </head>
 <body>
@@ -290,13 +285,12 @@ html[data-style] .hq{border-radius:999px}
 
 <div class="facts"><div class="wrap"><dl><div><dt data-t="lAddr"></dt><dd id="fAddr"></dd></div><div><dt data-t="lHours"></dt><dd id="fHours"></dd></div><div><dt data-t="lPhone"></dt><dd id="fPhone2"></dd></div></dl></div></div>
 
-<div class="mq" aria-hidden="true"><div id="mq"></div></div>
 <section class="sec" id="teenused"><div class="wrap">
   <div class="head"><h2 data-t="svTitle"></h2><p class="mute" data-t="sNote"></p></div>
-  <table id="prices"></table>
+  <table id="prices"></table><p class="sample" id="sampleP" hidden></p>
 </div></section>
 
-<section class="sec grey" id="tood"><div class="wrap"><h2 data-t="gTitle"></h2><div class="gal" id="gal"></div><p class="note" id="stockNote" hidden></p></div></section>
+<section class="sec grey" id="tood"><div class="wrap"><h2 data-t="gTitle"></h2><div class="ba" id="ba" hidden></div><div class="gal" id="gal"></div><p class="note" id="stockNote" hidden></p></div></section>
 
 <section class="sec"><div class="wrap two">
   <div id="reviews" hidden><h2 data-t="rTitle"></h2><div class="rv" id="rvList"></div></div>
@@ -336,9 +330,10 @@ html[data-style] .hq{border-radius:999px}
 <script>
 {
 const BIZ={"name": "Rakvere Autopesula", "short": "Rakvere Autopesula", "city": {"et": "Rakveres", "en": "in Rakvere", "ru": "в Раквере"}, "phone": "+372 514 4872", "email": "", "address": "Ringtee 4, Taaravainu, Rakvere vald", "hours": {"et": "Helista ja lepi aeg kokku", "en": "Call to book a time", "ru": "Позвоните и договоритесь о времени"}, "rating": 5.0, "lang": "et", "demo": "real", "paint": ["#4f46e5", "#818cf8", "#1e1b4b"], "ratingCount": 5, "theme": "light"};
-try{const st=new URLSearchParams(location.search).get("style")||BIZ.style;if(st&&/^(midnight|racing|emerald|gold)$/.test(st)){const h=document.documentElement;h.dataset.style=st;h.classList.toggle("light",st==="gold")}}catch(e){}
+try{const st=new URLSearchParams(location.search).get("style")||BIZ.style;if(st&&/^(midnight|racing|emerald|gold)$/.test(st)){const h=document.documentElement;h.dataset.style=st;h.classList.add("light")}}catch(e){}
 try{if(BIZ.heroVideo&&!matchMedia("(prefers-reduced-motion: reduce)").matches){const im=document.getElementById("heroImg"),v=document.createElement("video");v.muted=true;v.defaultMuted=true;v.playsInline=true;v.setAttribute("playsinline","");v.autoplay=true;v.preload="auto";v.setAttribute("aria-hidden","true");v.src=BIZ.heroVideo;v.addEventListener("playing",()=>v.classList.add("on"),{once:true});v.addEventListener("error",()=>v.remove());im.after(v);v.play().catch(()=>{})}}catch(e){}
 const SIZE=[1,1.2,1.4]; // price factor: car, SUV, van
+const PR=(s,k)=>Array.isArray(s[2])?s[2][k]:Math.round(s[2]*SIZE[k]);
 const T={
 et:{stockNote:"Näidispildid. Päris lehele tulevad teie enda tööde pildid.",youTitle:"Teie andmed",durCol:"Kestus",svcCol:"Teenus",bookCta:"Broneeri aeg",nBook:"Broneeri",nWork:"Tööd",totalL:"Kokku",gTitle:"Meie tööd",svTitle:"Teenused ja hinnad",wDay:"Millal sobib?",errTime:"Vali kellaaeg.",sTitle:"Mida teeme?",sizeL:"Auto suurus",sizes:["Sõiduauto", "Maastur", "Kaubik"],sumCta:"Vali aeg",none:"Vali vähemalt üks teenus",noneForm:"Teenust pole valitud. Kirjelda soovi lisainfos.",sumNote:"Lõpliku hinna ütleme enne töö algust.",demoPrice:"Hinnad on näidised. Päris lehele tulevad teie hinnad.",wTitle:"Vesi ei jää keraamikale pidama",wText:"Libista üle värvi, et vett pritsida. Keraamilise kaitsega tõmbub vesi tilkadeks ja veereb maha. Ilma kaitseta jääb see laiali ja jätab kuivades plekid.",wOff:"Kaitseta",wOn:"Keraamikaga",wAlt:"Veepiisad auto värvil",okDemoT:"Näidis töötab",errSend:"Päringut ei õnnestunud saata. Proovi uuesti või helista.",nServ:"Teenused",nRev:"Arvustused",nFaq:"KKK",nCon:"Kontakt",cta:"Küsi pakkumist",hTitle:"Käsipesu, poleerimine ja keraamiline kaitse",hLead:c=>`Teeme ${c}. Vali teenus, vaata hinda ja broneeri aeg. Kinnitame selle ühe tööpäeva jooksul.`,seePrices:"Arvuta hind",pRate:"Google'i hinnang",pHandV:"Käsitsi",pHand:"iga pesu",pFixV:"Fikseeritud",pFix:"hinnad",after:"Pärast",before:"Enne",drag:"Lohista, et auto puhtaks teha",sNote:"Lõplik hind sõltub auto suurusest ja seisukorrast. Ütleme selle enne töö algust.",from:"alates",hTitle2:"Kuidas see käib",rTitle:"Mida kliendid ütlevad",rPh:"Siia tulevad teie päris Google'i arvustused.",rPhCard:"Kliendi arvustus Google'ist",fTitle:"Korduma kippuvad küsimused",cTitle:"Broneeri aeg",cLead:"Vali päev ja kellaaeg. Kinnitame selle ühe tööpäeva jooksul.",lAddr:"Aadress",lPhone:"Telefon",lMail:"E-post",lHours:"Lahtiolekuajad",fName:"Nimi",fPhone:"Telefon",fCar:"Auto mark ja mudel",fSvc:"Teenus",fMsg:"Lisainfo",send:"Broneeri aeg",bCall:"Helista",bQuote:"Broneeri",errReq:"Lisa palun nimi ja telefoninumber.",okT:"Soov saadetud",okLive:"Aitäh! Kinnitame aja ühe tööpäeva jooksul.",okDemo:"See on näidisleht, seega broneeringut ei saadetud. Päris lehel jõuaks see kohe teieni.",demoSample:"Näidisleht: nimi, hinnad ja kontaktid on näidisandmed.",demoBlank:"Näidisleht. Siia tulevad teie nimi, värvid, hinnad ja kontaktid.",demoFor:n=>`Kujunduse näidis ettevõttele ${n}. See ei ole ${n} ametlik veebileht.`,ph:"Siia tuleb teie info",rights:"Kõik õigused kaitstud",
 svc:[["Välipesu","Käsipesu, velgede puhastus, kuivatus ja kiire vaha.","39","1 h"],["Salongipuhastus","Tolmuimemine, plastide ja klaaside puhastus, matid.","59","2 h"],["Täispesu","Välipesu ja salongipuhastus koos, auto puhas seest ja väljast.","89","3 h"],["Keemiline puhastus","Istmete ja põrandate märgpesu, plekkide eemaldus.","149","4–6 h"],["Poleerimine","Kriimude ja swirl-märkide eemaldus, sügav läige tagasi.","249","1 päev"],["Keraamiline kaitse","Kauakestev läige, vesi pärlendub ja auto püsib kauem puhas.","449","1–2 päeva"]],
@@ -352,7 +347,7 @@ ru:{stockNote:"Примерные фото. На настоящем сайте �
 svc:[["Наружная мойка","Ручная мойка, чистка дисков, сушка и быстрый воск.","39","1 ч"],["Уборка салона","Пылесос, пластик и стёкла, коврики.","59","2 ч"],["Комплексная мойка","Снаружи и внутри, машина чистая полностью.","89","3 ч"],["Химчистка","Влажная чистка сидений и пола, удаление пятен.","149","4–6 ч"],["Полировка","Убираем царапины и паутинку, возвращаем глубокий блеск.","249","1 день"],["Керамическое покрытие","Долгий блеск, вода скатывается, машина дольше чистая.","449","1–2 дня"]],
 steps:[["Выберите услугу и время","На сайте или по телефону."],["Мы подтвердим время","В течение рабочего дня."],["Мы делаем работу","Аккуратно и вручную."],["Уезжаете с блеском","Оплата, когда вы довольны."]],
 faq:[["Сколько это занимает?","Наружная мойка около часа, полировка и керамика 1–2 дня. Точное время скажем при записи."],["Нужно ли ждать на месте?","Нет. Мы сообщим, когда машина будет готова."],["Как можно оплатить?","Картой или банковским переводом после работы."],["Работаете с большими машинами и бусами?","Да. Для больших машин цена немного выше, мы скажем её заранее."]]}};
-if(BIZ.svc)for(const k in BIZ.svc)if(T[k])T[k].svc=BIZ.svc[k];if(BIZ.t)for(const k in BIZ.t)if(T[k])Object.assign(T[k],BIZ.t[k]);
+if(BIZ.svc)for(const k in BIZ.svc)if(T[k])T[k].svc=BIZ.svc[k];if(BIZ.addSvc)for(const k in BIZ.addSvc)if(T[k])T[k].svc=[...T[k].svc,BIZ.addSvc[k]];if(BIZ.t)for(const k in BIZ.t)if(T[k])Object.assign(T[k],BIZ.t[k]);
 const STOCK=[
  {id:"photo-1746079074371-e28f14c76e37",alt:{et:"Auto poleerimine masinaga",en:"Machine polishing a car",ru:"Машинная полировка автомобиля"}},
  {id:"photo-1746079074539-4810544770dd",alt:{et:"Auto pesu survepesuriga",en:"Pressure washing a car",ru:"Мойка автомобиля под давлением"}},
@@ -369,7 +364,7 @@ let L=BIZ.lang;try{const s=localStorage.getItem("siteLang:"+BIZ.name);if(s&&T[s]
 const demo=!!BIZ.demo,ph=demo&&BIZ.demo!=="sample"&&BIZ.demo!=="real",tel=BIZ.phone?BIZ.phone.replace(/\s/g,""):"";
 if(location.hostname.endsWith(".netlify.app"))root.classList.add("badge");
 let size=0,pick=new Set([2]);
-const price=i=>Math.round(T[L].svc[i][2]*SIZE[size]);
+const price=i=>PR(T[L].svc[i],size);
 /* booking: opening hours per weekday (0 = Sunday), hours each service takes */
 const OPEN=BIZ.open||{1:[9,19],2:[9,19],3:[9,19],4:[9,19],5:[9,19],6:[10,16]},TAKES=BIZ.takes||[1,2,3,6,9,9];
 let day=0,hour=null;
@@ -402,9 +397,9 @@ function render(){
   if(BIZ.rating){$("rate").hidden=false;$("rateN").textContent=Number(BIZ.rating).toFixed(1).replace(".",L==="en"?".":",");$("rateT").textContent=t.pRate+(BIZ.ratingCount?` (${BIZ.ratingCount})`:"")}
   $("sizes").innerHTML=`<legend>${t.sizeL}</legend>`+t.sizes.map((s,i)=>`<label><input type="radio" name="size" value="${i}"${i===size?" checked":""}><span>${s}</span></label>`).join("");
   $("svcList").innerHTML=t.svc.map((s,i)=>`<label class="svc"><input type="checkbox" value="${i}"><i></i><b>${s[0]}</b><span class="pr"></span><small>${s[1]}</small><small>${s[3]}</small></label>`).join("");
-  $("sumNote").textContent=demo?t.demoPrice:t.sumNote;
+  {const own=!!BIZ.priceNote,n=own?BIZ.priceNote[L]:t.demoPrice;$("sumNote").textContent=demo?n:t.sumNote;$("sampleP").hidden=!demo;$("sampleP").textContent=n}
   $("faqList").innerHTML=t.faq.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join("");
-  const rv=BIZ.reviews||[];$("reviews").hidden=!rv.length;$("rvList").replaceChildren(...rv.map(r=>{const a=document.createElement("figure"),s=document.createElement("span"),p=document.createElement("blockquote"),c=document.createElement("figcaption");s.className="stars";s.innerHTML=STAR.repeat(r.stars||5);s.setAttribute("aria-label",(r.stars||5)+"/5");p.textContent=typeof r.text==="object"?(r.text[L]||r.text.en):r.text;c.textContent=r.name;a.append(s,p,c);return a}));
+  const rv=BIZ.reviews||[];$("reviews").hidden=!rv.length;$("rvList").replaceChildren(...rv.map(r=>{const a=document.createElement("figure"),s=document.createElement("span"),p=document.createElement("blockquote"),c=document.createElement("figcaption");s.className="stars";if(r.stars===0)s.hidden=true;s.innerHTML=STAR.repeat(r.stars||5);s.setAttribute("aria-label",(r.stars||5)+"/5");p.textContent=typeof r.text==="object"?(r.text[L]||r.text.en):r.text;c.textContent=r.name;a.append(s,p,c);return a}));
   $("fAddr").textContent=ph?t.ph:BIZ.address;$("fHours").textContent=ph?t.ph:BIZ.hours[L];$("fPhone2").textContent=ph?t.ph:BIZ.phone;
   $("iAddr").textContent=ph?t.ph:BIZ.address;$("iPhone").textContent=ph?t.ph:BIZ.phone;$("iMail").textContent=ph?t.ph:BIZ.email;$("iMail").hidden=$("iMail").previousElementSibling.hidden=!ph&&!BIZ.email;$("iHours").textContent=ph?t.ph:BIZ.hours[L];
   $("foot").textContent=`© 2026 ${(BIZ.shortL&&BIZ.shortL[L])||BIZ.name}. ${t.rights}.`;
@@ -412,10 +407,12 @@ function render(){
   if(demo){$("demoBar").hidden=false;$("demoBar").textContent=BIZ.demo==="for"||BIZ.demo==="real"?t.demoFor(BIZ.name):BIZ.demo==="blank"?t.demoBlank:t.demoSample}
   if(tel&&!ph){$("tTel").hidden=false;$("tTel").href="tel:"+tel;$("tTel").innerHTML=PHONE+BIZ.phone;$("bCall").href=$("hCall").href="tel:"+tel;$("hCall").hidden=false;$("bWa").href="https://wa.me/"+tel.replace("+","")}
   const nm=(BIZ.shortL&&BIZ.shortL[L])||BIZ.short;$("bName").textContent=nm;
-  const SP=typeof STOCKX!=="undefined"?STOCKX:STOCK,P=BIZ.photos?BIZ.photos.concat(SP.slice(1)).slice(0,Math.max(6,BIZ.photos.length)):SP;$("gal").innerHTML=P.slice(1).map(p=>`<figure><img src="${p.src?(p.raw?p.src:p.src+"=w900-h600-k-no"):"https://images.unsplash.com/"+p.id+"?w=900&q=70&auto=format"}" alt="${p.alt[L]}" loading="lazy" width="900" height="600"></figure>`).join("");$("gal").querySelectorAll("img").forEach((im,k)=>im.onerror=()=>{im.onerror=null;const q=SP[(k+1)%SP.length];im.src=q.src?q.src+"=w900-h600-k-no":"https://images.unsplash.com/"+q.id+"?w=900&q=70&auto=format"});$("heroImg").alt=P[0].alt[L];
+  const SP=typeof STOCKX!=="undefined"?STOCKX:STOCK,P=BIZ.photos?(BIZ.photos.length>3?BIZ.photos:BIZ.photos.concat(SP.slice(1)).slice(0,6)):SP;$("gal").innerHTML=P.slice(1).map(p=>`<figure><img src="${p.src?(p.raw?p.src:p.src+"=w900-h600-k-no"):"https://images.unsplash.com/"+p.id+"?w=900&q=70&auto=format"}" alt="${p.alt[L]}" loading="lazy" width="900" height="600"></figure>`).join("");$("gal").querySelectorAll("img").forEach((im,k)=>im.onerror=()=>{im.onerror=null;const q=SP[(k+1)%SP.length];im.src=q.src?q.src+"=w900-h600-k-no":"https://images.unsplash.com/"+q.id+"?w=900&q=70&auto=format"});$("heroImg").alt=P[0].alt[L];
+  if(BIZ.ba){const w={et:["Enne","Pärast"],en:["Before","After"],ru:["До","После"]}[L];$("ba").hidden=false;$("ba").innerHTML=BIZ.ba.map(x=>`<div class="baf${x.tall?" tall":""}"><img src="${x.b}" alt="${w[0]}: ${x.alt[L]}"><img src="${x.a}" alt="${w[1]}: ${x.alt[L]}"><i aria-hidden="true">↔</i><b>${w[0]}</b><b>${w[1]}</b><input type="range" min="2" max="98" value="50" aria-label="${w[0]} / ${w[1]}: ${x.alt[L]}"></div>`).join("");$("ba").oninput=e=>e.target.parentNode.style.setProperty("--x",e.target.value+"%")}
+  {const F=[...$("gal").children],on=f=>F.forEach(x=>x.classList.toggle("on",x===f));F.length&&on(F[0]);F.forEach(f=>{f.onpointerenter=f.onclick=()=>on(f)})}
   $("stockNote").hidden=!!BIZ.photos;$("stockNote").textContent=t.stockNote;$("credit").hidden=!!BIZ.photos;
-  {const B=typeof KWX!=="undefined",C={et:B?"Valmis oma projekti alustama?":"Valmis, et auto jälle särama lööks?",en:B?"Ready to start your project?":"Ready to make your car shine again?",ru:B?"Готовы начать ваш проект?":"Готовы, чтобы машина снова сияла?"},K={et:B?"Küsi pakkumist":"Broneeri aeg",en:B?"Get a quote":"Book a time",ru:B?"Получить предложение":"Записаться"};$("ctaT").textContent=C[L]||C.en;$("ctaB").textContent=K[L]||K.en;const m=t.svc.map(x=>`<span>${x[0]}</span><i></i>`).join("");$("mq").innerHTML=m+m+m+m;}
-$("prices").innerHTML=`<thead><tr><th scope="col">${t.svcCol}</th><th scope="col" class="dur">${t.durCol}</th>${t.sizes.map(z=>`<th scope="col" class="num">${z}</th>`).join("")}</tr></thead><tbody>`+t.svc.map((s,i)=>`<tr><th scope="row"><b>${s[0]}</b><span>${s[1]}</span></th><td class="dur">${s[3]}</td>${SIZE.map((f,k)=>`<td class="num" data-l="${t.sizes[k]}">€${Math.round(s[2]*f)}</td>`).join("")}</tr>`).join("")+"</tbody>";
+  {const B=typeof KWX!=="undefined",C={et:B?"Valmis oma projekti alustama?":"Valmis, et auto jälle särama lööks?",en:B?"Ready to start your project?":"Ready to make your car shine again?",ru:B?"Готовы начать ваш проект?":"Готовы, чтобы машина снова сияла?"},K={et:B?"Küsi pakkumist":"Broneeri aeg",en:B?"Get a quote":"Book a time",ru:B?"Получить предложение":"Записаться"};$("ctaT").textContent=C[L]||C.en;$("ctaB").textContent=K[L]||K.en;}
+$("prices").classList.toggle("nodur",!t.svc[0][3]);$("prices").innerHTML=`<thead><tr><th scope="col">${t.svcCol}</th><th scope="col" class="dur">${t.durCol}</th>${t.sizes.map(z=>`<th scope="col" class="num">${z}</th>`).join("")}</tr></thead><tbody>`+t.svc.map((s,i)=>`<tr><th scope="row"><b>${s[0]}</b><span>${s[1]}</span></th><td class="dur">${s[3]}</td>${SIZE.map((f,k)=>`<td class="num" data-l="${t.sizes[k]}">€${PR(s,k)}</td>`).join("")}</tr>`).join("")+"</tbody>";
   if(BIZ.rating)$("rStars").innerHTML=STAR.repeat(5);
   sum();helpLang();
 }
@@ -442,15 +439,18 @@ ru:{q:"Спросить",title:"Быстрая помощь",sub:"Отвечае
 /* keywords per topic; s0..s5 are the services in T[L].svc order */
 const KW=typeof KWX!=="undefined"?KWX:{price:"hind hinna maksab palju price cost much eur € цен стоит прайс сколько стоит",dur:"kaua kestus kestab aega võtab long duration time takes долго времени длится",hours:"lahti avatud lahtioleku kell hours open closing работ открыт часы график",where:"aadress kus asukoht leian address where location find адрес где находит",pay:"maks kaart sularaha ülekan pay card cash transfer оплат карт налич перевод",big:"kaubik maastur suur buss van suv large big jeep бус внедорож больш микроавтоб",wait:"oota kohal wait stay ждать подожд",phone:"telefon helista number whatsapp phone call contact телефон позвон контакт",book:"broneeri aeg vaba registr book appointment reserve slot free запис бронир свобод",
 s0:"välipesu väljast pesu exterior outside wash наружн мойк",s1:"salong sisepuhast interior inside vacuum салон пылесос",s2:"täispesu täis full complete комплекс полн",s3:"keemili plek iste chemical upholster stain seat химчист пятн сиден",s4:"poleer kriim swirl polish scratch полиров царап",s5:"keraam kaitse ceramic coating protect керам защит покрыт"};
+if(BIZ.svc){for(const k in KW)if(/^s\d$/.test(k))delete KW[k];Object.values(BIZ.svc).forEach(a=>a.forEach((v,i)=>{KW["s"+i]=((KW["s"+i]||"")+" "+v[0].toLowerCase().split(/[^\p{L}]+/u).filter(w=>w.length>4).map(w=>w.slice(0,6)).join(" ")).trim()}))}
+if(BIZ.addSvc)KW["s"+(T.et.svc.length-1)]="rehv tyre tire wheel шин перебор колес";
 const HXL=()=>(typeof HX!=="undefined"&&HX[L])||{},H=()=>HT[L]||HT.et,log=$("hlog");
 function say(html,me){const p=document.createElement("p");if(me){p.className="me";p.textContent=html}else p.innerHTML=html;log.append(p);log.scrollTop=log.scrollHeight;return p}
 const esc=x=>String(x).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 function goBook(svc){$("hp").hidden=true;$("hq").setAttribute("aria-expanded","false");if(svc!=null){pick=new Set([svc]);sum()}location.hash="";$("broneeri").scrollIntoView({behavior:still?"auto":"smooth"})}
 function answer(topic){
   const h=H(),t=T[L],P=v=>ph?esc(t.ph)+" "+h.phT:esc(v);
-  if(/^s\d$/.test(topic)){const i=+topic[1],s=t.svc[i],p=say(esc(h.svc(s[0],s[1],Math.round(s[2]),s[3])));const b=document.createElement("button");b.className="hgo";b.type="button";b.textContent=h.bookS;b.onclick=()=>goBook(i);p.append(document.createElement("br"),b);return}
-  if(topic==="price")return say(esc(HXL().price||h.price)+"<ul>"+t.svc.map(s=>`<li><span>${esc(s[0])}</span><span>€${Math.round(s[2])}</span></li>`).join("")+"</ul>");
-  if(topic==="dur")return say("<ul>"+t.svc.map(s=>`<li><span>${esc(s[0])}</span><span>${esc(s[3])}</span></li>`).join("")+"</ul>");
+  if(/^s\d$/.test(topic)){const i=+topic[1],s=t.svc[i],p=say(esc(s[3]?h.svc(s[0],s[1],PR(s,0),s[3]):h.svc(s[0],s[1],PR(s,0),"").replace(/,[^,]*$/,".")));const b=document.createElement("button");b.className="hgo";b.type="button";b.textContent=h.bookS;b.onclick=()=>goBook(i);p.append(document.createElement("br"),b);return}
+  if(topic==="price")return say(esc(HXL().price||h.price)+"<ul>"+t.svc.map(s=>`<li><span>${esc(s[0])}</span><span>€${PR(s,0)}</span></li>`).join("")+"</ul>");
+  if(topic==="dur"&&t.svc[0][3])return say("<ul>"+t.svc.map(s=>`<li><span>${esc(s[0])}</span><span>${esc(s[3])}</span></li>`).join("")+"</ul>");
+  if(topic==="big"&&Array.isArray(t.svc[0][2]))return say(`<b>${esc(t.sizes[1])} / ${esc(t.sizes[2])}</b><ul>`+t.svc.map(s=>`<li><span>${esc(s[0])}</span><span>€${PR(s,1)} / €${PR(s,2)}</span></li>`).join("")+"</ul>");
   if(topic==="big")return say(esc(HXL().big||h.big));
   if(topic==="hours")return say(esc(h.hours)+" "+P(BIZ.hours&&BIZ.hours[L]));
   if(topic==="where")return say(esc(h.where)+" "+P(BIZ.address));
@@ -462,7 +462,7 @@ function answer(topic){
 }
 /* a named service wins: its answer already holds the price and the time */
 function match(q){q=q.toLowerCase();let best=null,score=0;
-  for(const k in KW){const n=KW[k].split(" ").filter(w=>w&&q.includes(w)).length*(k[0]==="s"?3:1);if(n>score){score=n;best=k}}
+  for(const k in KW){const n=KW[k].split(" ").filter(w=>w&&q.includes(w)).length*(k[0]==="s"?6:k==="big"?2:1);if(n>score){score=n;best=k}}
   return best}
 const CH=["price","dur","hours","where","pay","book"];
 function helpLang(){const h=H();$("hqT").textContent=h.q;$("hpT").textContent=h.title;$("hpS").textContent=h.sub;$("hsend").textContent=h.send;$("hin").placeholder=h.ph;
@@ -476,8 +476,6 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("hp").hidden)$("
 if(!still&&matchMedia("(pointer:fine)").matches){const hero=document.querySelector(".hero");hero.addEventListener("pointermove",e=>{const r=hero.getBoundingClientRect();root.style.setProperty("--px",((e.clientX-r.left)/r.width-.5)*-18+"px");root.style.setProperty("--py",((e.clientY-r.top)/r.height-.5)*-12+"px")});hero.addEventListener("pointerleave",()=>{root.style.setProperty("--px","0px");root.style.setProperty("--py","0px")})}
 render();
 }
-
-try{if(!matchMedia("(prefers-reduced-motion: reduce)").matches&&"IntersectionObserver"in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("on");io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll(".sec .wrap>*,.cta .wrap>*").forEach(el=>{if(el.getBoundingClientRect().top>innerHeight){el.classList.add("rv-in");io.observe(el)}})}}catch(e){}
 
 </script>
 </body>

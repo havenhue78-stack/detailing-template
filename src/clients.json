@@ -689,28 +689,16 @@
   ],
   "reviews": [
    {
-    "name": "Nadin Guiement",
-    "text": {
-     "et": "Tõin auto soovituse peale Tallinnast ja see oli seda igati väärt. Tehti täispesu, poleeriti esituled, puhastati põhjalikult salong ja pesti auto.",
-     "en": "I brought my car all the way from Tallinn based on a recommendation, and it was absolutely worth it. They did a full detail, polished the headlights, deep-cleaned the interior and washed the car.",
-     "ru": "Привезла машину из Таллинна по рекомендации, и это того стоило. Сделали полный детейлинг, отполировали фары, глубоко почистили салон и помыли машину."
-    }
+    "name": "Denis Dudarev, Google",
+    "text": "Fantastiline teenindus! Jäin teenusega väga rahule. Kohapeale jõudes sain väga põhjaliku ja põneva seletuse, kuidas ja mismoodi töö näeks välja. Soovitan soojalt külastamiseks!"
    },
    {
-    "name": "Max Dolgin",
-    "text": {
-     "et": "Tõin oma vanema Mercedes SL-i kosmeetilisele tööle ja tulemus oli suurepärane. Töö sai valmis enne tähtaega ja hinnad olid väga õiglased.",
-     "en": "I brought in my older Mercedes SL for some cosmetic work, and the results were excellent. The job was finished ahead of schedule, and the prices were very fair.",
-     "ru": "Привёз свой старый Mercedes SL на косметические работы, результат отличный. Работу закончили раньше срока, а цены очень честные."
-    }
+    "name": "Boris Kirs, Google",
+    "text": "Hea koht, kus autot sättida. Tippkvaliteet! Hea nõu! Sõbralik teenindus! Kiire töö! Mõistlik hind!"
    },
    {
-    "name": "Artur Tiido",
-    "text": {
-     "et": "Väga kvaliteetne töö. Tahan eraldi esile tõsta meistri tõsist ja vastutustundlikku suhtumist ning tähelepanu detailidele.",
-     "en": "Extremely high-quality work. I'd especially highlight the technician's serious, responsible approach to every task and his attention to detail.",
-     "ru": "Работа выполнена очень качественно. Отдельно отмечу серьёзный и ответственный подход мастера к каждой задаче и внимание к деталям."
-    }
+    "name": "Max Dolgin, Google",
+    "text": "The job was finished ahead of schedule, and the prices were very fair. Highly recommended for professional, reliable car care in Tartu."
    }
   ]
  },
@@ -742,62 +730,54 @@
   "theme": "light",
   "photos": [
    {
-    "src": "https://scontent.ftll3-2.fna.fbcdn.net/v/t39.30808-6/796585372_1644085114172408_7796233693981841874_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=s2048x1536&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=r79Q00-8MXAQ7kNvwGK1uxI&_nc_oc=AdpSVUpR6SD07BRCeVKOJ9vmtyQj1_QeFdXFRgG7QSBJk4tGLE9OMoUzP17hXuaCTBcLpyn_VBQgcrphsNugGnJS&_nc_zt=23&_nc_ht=scontent.ftll3-2.fna&_nc_gid=X2i1AyjlFVvojYc6P_hKxQ&_nc_ss=793a8&oh=00_AQWP-eMSROTs5oaexneJGwfdz2GRiIp9FgyXKNH15FMSRQ&oe=6B29A52D",
+    "src": "https://havenhue78-stack.github.io/detailing-template/img/mk1.jpg",
     "raw": true,
     "alt": {
-     "et": "MK Carcleani töö",
-     "en": "MK Carclean's work",
-     "ru": "Работа MK Carclean"
+     "et": "Pestud must Audi",
+     "en": "A washed black Audi",
+     "ru": "Чистый чёрный Audi"
     }
    },
    {
-    "src": "https://scontent.ftll3-1.fna.fbcdn.net/v/t39.30808-6/799843846_1643207850926801_7064891037636954218_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=s2048x1536&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=IH1CBLvCxlEQ7kNvwHERR20&_nc_oc=AdqdmxD8sNuw1vXBiKzx58JHKPHTtpY-zi_vzPUMrXnMt3amGXNzotgW5orSHi48gXAO6k4WxpicQwWpQHRSrsKy&_nc_zt=23&_nc_ht=scontent.ftll3-1.fna&_nc_gid=NpD0DFmWsMueiZ49jPzIyQ&_nc_ss=793a8&oh=00_AQUWXRMH4jRSWJvoWQXbc-H90wEitiIqRPf7HSKKrGhT-w&oe=6B29A74A",
+    "src": "https://havenhue78-stack.github.io/detailing-template/img/mk2.jpg",
     "raw": true,
     "alt": {
-     "et": "MK Carcleani töö",
-     "en": "MK Carclean's work",
-     "ru": "Работа MK Carclean"
+     "et": "Mercedes vahuga pesuboksis",
+     "en": "A Mercedes covered in foam",
+     "ru": "Mercedes в пене на мойке"
     }
    },
    {
-    "src": "https://scontent.ftll3-1.fna.fbcdn.net/v/t39.30808-6/795485430_1644084880839098_121074610866627403_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=s2048x1536&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=4kkprXAeOsAQ7kNvwG34hmc&_nc_oc=Adqx8CuwdmMhWKo-By04BLyddVLwa0dLkVuth3CsDhLNUX9LVEt4nEq_Zx_L4L3ajCEv9zWRgK791TywelPH4veA&_nc_zt=23&_nc_ht=scontent.ftll3-1.fna&_nc_gid=FJxMwRsmHbJmdc9v3OoG8A&_nc_ss=793a8&oh=00_AQUSITkR4owxVE60bMiHHc4eEUfeX9jvlCi50C6DGPdLJA&oe=6B29B835",
+    "src": "https://havenhue78-stack.github.io/detailing-template/img/mk4.jpg",
     "raw": true,
     "alt": {
-     "et": "MK Carcleani töö",
-     "en": "MK Carclean's work",
-     "ru": "Работа MK Carclean"
+     "et": "Puhas Mercedes õhtupäikeses",
+     "en": "A clean Mercedes in evening sun",
+     "ru": "Чистый Mercedes на закате"
     }
    },
    {
-    "src": "https://scontent.ftll3-1.fna.fbcdn.net/v/t39.30808-6/815157708_1643208104260109_4024385311644273132_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=s2048x1536&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ghf8_A2yhvcQ7kNvwH6Upkl&_nc_oc=Ado4cHjluOc3jDkNqrS-KUhygqCgY1o3vaRrI0kxcImGwgj4Nrtsb9vwzt4_ZDWT5sh0-rV2CqUQ5Z9h5cciEa2r&_nc_zt=23&_nc_ht=scontent.ftll3-1.fna&_nc_gid=A8FsaA1dQmgi7j1LwLu4IQ&_nc_ss=793a8&oh=00_AQXHs9WLWnitvKJvUWt6sNxU9E7B8zYSmPwlXlH1GgimGA&oe=6B29D81E",
+    "src": "https://havenhue78-stack.github.io/detailing-template/img/mk3.jpg",
     "raw": true,
     "alt": {
-     "et": "MK Carcleani töö",
-     "en": "MK Carclean's work",
-     "ru": "Работа MK Carclean"
+     "et": "Puhastatud nahkistmed",
+     "en": "Cleaned leather seats",
+     "ru": "Чистые кожаные сиденья"
     }
    },
    {
-    "src": "https://scontent.ftll3-1.fna.fbcdn.net/v/t39.30808-6/794791220_1644084840839102_4079615317906418964_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=s2048x1536&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=VkKVi1n6argQ7kNvwGFquxO&_nc_oc=AdpCY7e8a-NorgpWvbo4QxG9mjH7Q32ZMKbQHHK5dePLFrQImQB4X2kuVfUFirl6mxDMTkYeyrbs3-PVluGx_CFO&_nc_zt=23&_nc_ht=scontent.ftll3-1.fna&_nc_gid=eXkHqfG5eVPNZnzt0A75TA&_nc_ss=793a8&oh=00_AQUB4FFq4SxXYeGPQ3oTjs7Wp1Fdma8g-RkDvW5QzNScfA&oe=6B29A636",
+    "src": "https://havenhue78-stack.github.io/detailing-template/img/mk5.jpg",
     "raw": true,
     "alt": {
-     "et": "MK Carcleani töö",
-     "en": "MK Carclean's work",
-     "ru": "Работа MK Carclean"
-    }
-   },
-   {
-    "src": "https://scontent.ftll3-1.fna.fbcdn.net/v/t39.30808-6/817518994_1644085297505723_399697677281721291_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=s2048x1536&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ECXQT4elNjwQ7kNvwHqf4XX&_nc_oc=AdpSCLb7_f-aSMQysEx4h2eeBSLg-845_YXf6OiQHpa9DxP-IEBusvO4aBJmcs7Q7Ps4PzCaormwFfO3dwU70WQZ&_nc_zt=23&_nc_ht=scontent.ftll3-1.fna&_nc_gid=xSqbEeCNiN7fSkrS2BhUuw&_nc_ss=793a8&oh=00_AQVxJZadEKAClg1Tysm45SrmGgRwXSmYZXJ7GkNXdnKIWA&oe=6B29A45A",
-    "raw": true,
-    "alt": {
-     "et": "MK Carcleani töö",
-     "en": "MK Carclean's work",
-     "ru": "Работа MK Carclean"
+     "et": "Puhas velg",
+     "en": "A clean wheel",
+     "ru": "Чистый диск"
     }
    }
   ],
   "fb": "https://www.facebook.com/mkautopesula/",
-  "heroVideo": "https://d8j0ntlcm91z4.cloudfront.net/user_3MHmYwLdjgbThc02ZnbgsPab1yM/hf_20261217_194628_e2abc4ce-46de-4162-9a74-3306949aecb9.mp4"
+  "heroVideo": "https://d8j0ntlcm91z4.cloudfront.net/user_3MHmYwLdjgbThc02ZnbgsPab1yM/hf_20261217_194628_e2abc4ce-46de-4162-9a74-3306949aecb9.mp4",
+  "style": "racing"
  },
  "demos/autospa-narva/index.html": {
   "name": "Detailing AutoSpa Narva",
@@ -833,21 +813,51 @@
    "en": "in Narva",
    "ru": "в Нарве"
   },
-  "phone": "+372 5555 0000",
-  "email": "info@laige-demo.ee",
-  "address": "Näidise tn 1, Tallinn",
+  "phone": "+372 5825 5257",
+  "email": "",
+  "address": "Raudtee tn 3, 20103 Narva",
   "hours": {
-   "et": "E–R 9–19, L 10–16",
-   "en": "Mon–Fri 9–19, Sat 10–16",
-   "ru": "Пн–Пт 9–19, Сб 10–16"
+   "et": "E–R 10–18",
+   "en": "Mon–Fri 10–18",
+   "ru": "Пн–Пт 10–18"
   },
-  "rating": null,
+  "rating": 5.0,
   "lang": "ru",
-  "demo": "for",
+  "demo": "real",
   "paint": [
-   "#0891b2",
-   "#67e8f9",
-   "#083344"
+   "#0b6cad",
+   "#0b6cad",
+   "#0e2536"
+  ],
+  "theme": "light",
+  "open": {
+   "1": [
+    10,
+    18
+   ],
+   "2": [
+    10,
+    18
+   ],
+   "3": [
+    10,
+    18
+   ],
+   "4": [
+    10,
+    18
+   ],
+   "5": [
+    10,
+    18
+   ]
+  },
+  "ratingCount": 3,
+  "reviews": [
+   {
+    "name": "Maria Nikitina, Google",
+    "text": "Лучшая автомойка в Нарве, цены супер"
+   }
   ]
  },
  "demos/superstiil/index.html": {
@@ -858,21 +868,94 @@
    "en": "in Narva",
    "ru": "в Нарве"
   },
-  "phone": "+372 5555 0000",
-  "email": "info@laige-demo.ee",
-  "address": "Näidise tn 1, Tallinn",
+  "phone": "+372 5630 4000",
+  "email": "",
+  "address": "Kangelaste prospekt 8c, 20603 Narva",
   "hours": {
-   "et": "E–R 9–19, L 10–16",
-   "en": "Mon–Fri 9–19, Sat 10–16",
-   "ru": "Пн–Пт 9–19, Сб 10–16"
+   "et": "E–P 9–19",
+   "en": "Mon–Sun 9–19",
+   "ru": "Пн–Вс 9–19"
   },
-  "rating": null,
+  "rating": 4.4,
   "lang": "ru",
-  "demo": "for",
+  "demo": "real",
   "paint": [
-   "#9333ea",
-   "#c084fc",
-   "#3b0764"
+   "#c2410c",
+   "#c2410c",
+   "#1c1917"
+  ],
+  "theme": "light",
+  "open": {
+   "0": [
+    9,
+    19
+   ],
+   "1": [
+    9,
+    19
+   ],
+   "2": [
+    9,
+    19
+   ],
+   "3": [
+    9,
+    19
+   ],
+   "4": [
+    9,
+    19
+   ],
+   "5": [
+    9,
+    19
+   ],
+   "6": [
+    9,
+    19
+   ]
+  },
+  "ratingCount": 14,
+  "addSvc": {
+   "et": [
+    "Rehvivahetus",
+    "Rataste vahetus, tasakaalustamine ja rehvirõhk.",
+    45,
+    "1 h"
+   ],
+   "en": [
+    "Tyre change",
+    "Wheel change, balancing and tyre pressure.",
+    45,
+    "1 h"
+   ],
+   "ru": [
+    "Шиномонтаж",
+    "Замена колёс, балансировка и давление.",
+    45,
+    "1 ч"
+   ]
+  },
+  "takes": [
+   1,
+   2,
+   3,
+   6,
+   9,
+   9,
+   1
+  ],
+  "lead": {
+   "et": "Autopesula, salongi keemiline puhastus ja rehvitööd Narvas. Vali teenus ja broneeri aeg.",
+   "en": "Car wash, deep interior cleaning and tyre work in Narva. Pick a service and book a time.",
+   "ru": "Автомойка, химчистка салона и шиномонтаж в Нарве. Выберите услугу и запишитесь."
+  },
+  "reviews": [
+   {
+    "name": "Anastassia Katkova, Google",
+    "text": "Заказывала химчистку салона после лета, всё сделали быстро, качественно, машина как новая, и недорого, лучшая цена в городе на мой взгляд, спасибо, приеду еще!",
+    "stars": 0
+   }
   ]
  },
  "demos/autom/index.html": {
@@ -952,28 +1035,16 @@
   ],
   "reviews": [
    {
-    "name": "Google",
-    "text": {
-     "et": "Tellisin salongi keemilise puhastuse ja jäin väga rahule, kõik tehti hoolikalt. Soovitan.",
-     "en": "I ordered a dry clean of the interior and was very satisfied, everything was done carefully. I recommend it.",
-     "ru": "Заказывал химчистку салона, остался очень доволен, всё сделано аккуратно. Рекомендую."
-    }
+    "name": "Ангелина Тасимова, Google",
+    "text": "Заказывала химчистку в этом салоне, осталась очень довольна, сделано все аккуратно, рекомендую."
    },
    {
-    "name": "Google",
-    "text": {
-     "et": "Tipptasemel! Super meeskond ja mõnus õhkkond.",
-     "en": "Top notch! Great team and a pleasant atmosphere.",
-     "ru": "На высшем уровне! Отличная команда и приятная атмосфера."
-    }
+    "name": "Liza Obolensk, Google",
+    "text": "На высшем уровне! Здоровский коллектив и приятная атмосфера"
    },
    {
-    "name": "Google",
-    "text": {
-     "et": "Teevad oma tööd suurepäraselt.",
-     "en": "They do their job perfectly.",
-     "ru": "Делают свою работу отлично."
-    }
+    "name": "vadim dmitriev, Google",
+    "text": "Идеально делают свою работу"
    }
   ],
   "theme": "light"
@@ -986,21 +1057,113 @@
    "en": "in Põltsamaa",
    "ru": "в Пылтсамаа"
   },
-  "phone": "+372 5555 0000",
-  "email": "info@laige-demo.ee",
-  "address": "Näidise tn 1, Tallinn",
+  "phone": "+372 5656 0292",
+  "email": "",
+  "address": "Gaasi tn 6, 48104 Põltsamaa",
   "hours": {
-   "et": "E–R 9–19, L 10–16",
-   "en": "Mon–Fri 9–19, Sat 10–16",
-   "ru": "Пн–Пт 9–19, Сб 10–16"
+   "et": "E–R 9–17",
+   "en": "Mon–Fri 9–17",
+   "ru": "Пн–Пт 9–17"
   },
-  "rating": null,
+  "rating": 4.8,
   "lang": "et",
-  "demo": "for",
+  "demo": "real",
   "paint": [
    "#16a34a",
    "#4ade80",
    "#052e16"
+  ],
+  "theme": "light",
+  "open": {
+   "1": [
+    9,
+    17
+   ],
+   "2": [
+    9,
+    17
+   ],
+   "3": [
+    9,
+    17
+   ],
+   "4": [
+    9,
+    17
+   ],
+   "5": [
+    9,
+    17
+   ]
+  },
+  "ratingCount": 5,
+  "style": "emerald",
+  "reviews": [
+   {
+    "name": "Allan Kärp, Google",
+    "text": "Igati rahul. Auto läigib ja särab peale vahatamist.",
+    "stars": 0
+   },
+   {
+    "name": "Hannes Metsalu, Google",
+    "text": "Väga asjalik koht! Soovitan. Töö on väga põhjalik ja korralik!",
+    "stars": 0
+   },
+   {
+    "name": "Jaana Luts, Google",
+    "text": "Suurepärane töö, soovitan",
+    "stars": 0
+   }
+  ],
+  "photos": [
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5DXSDp4Ey2kkieeOKNYh-9tt2STeDrDK70jrxR-codpMZeKq0hMvKuoxanfnHG1j_DcsoXgDsNOJ361YlY7aL9G3U0qNKT9IPguC39GCnEJ5-voVXe6YBAQUZ1BWmvJSFbey3zHw",
+    "alt": {
+     "et": "Vahatatud must auto",
+     "en": "A waxed black car",
+     "ru": "Чёрный автомобиль после воска"
+    }
+   },
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6NdJMbCitcL-Ji_NXF9_fKVB8ZzPolWQB6-FW-B71LodM2nmEJKDY5c25COoaxtHySo9F0xOlbKZQ5i7Q2yXwyu6E1BV-geeqaT9_oZW_hnEwXhNtJ4_6P3BevZXduN0K4I6mR8Q",
+    "alt": {
+     "et": "Puhas valge Audi",
+     "en": "A clean white Audi",
+     "ru": "Чистый белый Audi"
+    }
+   },
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb48ujXwJhxQWpJwW2HxWEqhSdcoKCGzL_59V7ky0fSTDc7jeJudXvHZ6XsYS1BPT_tKl9Ud_vS72VF_b7yITBqWb5lQqMDqdOHMU6EYF-Q3zHfAmAb2dw5O3gzjDCqKXFBybyo8Bg",
+    "alt": {
+     "et": "Puhastatud salong",
+     "en": "A cleaned interior",
+     "ru": "Чистый салон"
+    }
+   },
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4ekBhm_0p__8vcDSsfC5HDAggPCiBtYAZFavLZVLwEXOUYdJAzOAqNWsYLB8ahlphAF-JXkGbfsR52y2ro7lD0PMULFjMwd0YUUt8hx0FBFyZ_MJvTNeA-0uNhgoju5VqaOxaSBQ",
+    "alt": {
+     "et": "Puhas velg",
+     "en": "A clean wheel",
+     "ru": "Чистый диск"
+    }
+   },
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb69mDLUcNs3Eob7dttS12lYQiryFyChTe4hfBvXYoBsAEqh7ZMG5ZGPria738p0VuOhGU79vauSk8nTNy2tD6GBsSkc-Mj5VHlPjwKUMN7JCNAuLIKADF0-H3pSDrqy1wKkjn5b",
+    "alt": {
+     "et": "Pestud Škoda",
+     "en": "A washed Skoda",
+     "ru": "Чистая Skoda"
+    }
+   },
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4vHBeTutF6zR28oQYTGQoU-AhrekRFVsq_VDdwnB-AlHxchS9s-Z7xrp343eSo8wDBSuZ_M-I1e6Di14WVOs1_roAsJB8-tdqGEMIwRBksxMOgTqQb9jVPmZsD_EB7vtwia4rQ",
+    "alt": {
+     "et": "Läikiv must auto",
+     "en": "A glossy black car",
+     "ru": "Блестящий чёрный автомобиль"
+    }
+   }
   ]
  },
  "demos/sillpolish/index.html": {
@@ -1011,21 +1174,120 @@
    "en": "in Tallinn",
    "ru": "в Таллинне"
   },
-  "phone": "+372 5555 0000",
-  "email": "info@laige-demo.ee",
-  "address": "Näidise tn 1, Tallinn",
+  "phone": "+372 5823 2344",
+  "email": "sillpolish@gmail.com",
+  "address": "Sarruse tn 8, 13816 Tallinn",
   "hours": {
-   "et": "E–R 9–19, L 10–16",
-   "en": "Mon–Fri 9–19, Sat 10–16",
-   "ru": "Пн–Пт 9–19, Сб 10–16"
+   "et": "E–R 9–18",
+   "en": "Mon–Fri 9–18",
+   "ru": "Пн–Пт 9–18"
   },
-  "rating": null,
+  "rating": 5.0,
   "lang": "et",
-  "demo": "for",
+  "demo": "real",
   "paint": [
-   "#0284c7",
-   "#38bdf8",
-   "#082f49"
+   "#6a3fd6",
+   "#6a3fd6",
+   "#17151c"
+  ],
+  "theme": "light",
+  "open": {
+   "1": [
+    9,
+    18
+   ],
+   "2": [
+    9,
+    18
+   ],
+   "3": [
+    9,
+    18
+   ],
+   "4": [
+    9,
+    18
+   ],
+   "5": [
+    9,
+    18
+   ]
+  },
+  "ratingCount": 6,
+  "lead": {
+   "et": "Poleerimine, keraamiline kaitse, PPF-kile ja salongi süvapuhastus Tallinnas. Vali teenus ja broneeri aeg.",
+   "en": "Polishing, ceramic coating, PPF and deep interior cleaning in Tallinn. Pick a service and book a time.",
+   "ru": "Полировка, керамика, плёнка PPF и глубокая чистка салона в Таллинне. Выберите услугу и запишитесь."
+  },
+  "reviews": [
+   {
+    "name": "Mark Merimaa, Google",
+    "text": "Suurepärane kogemus! Soovitan raudselt kõigile"
+   },
+   {
+    "name": "Vadim M, Google",
+    "text": "Работа выполнена на высоком уровне! Цена и качество более чем достойные."
+   },
+   {
+    "name": "Dmytro Isaiev, Google",
+    "text": "Очень приветливый хозяин, работа сделана лучшее ожидаемого. Машинка блестит! Всем советую!"
+   }
+  ],
+  "photos": [
+   {
+    "src": "https://havenhue78-stack.github.io/detailing-template/img/sp1.jpg",
+    "raw": true,
+    "alt": {
+     "et": "Poleeritud must Volvo stuudios",
+     "en": "A polished black Volvo in the studio",
+     "ru": "Чёрный Volvo после полировки"
+    }
+   },
+   {
+    "src": "https://havenhue78-stack.github.io/detailing-template/img/sp2.jpg",
+    "raw": true,
+    "alt": {
+     "et": "BMW X5 stuudio valguses",
+     "en": "A BMW X5 under the studio lights",
+     "ru": "BMW X5 в студии"
+    }
+   },
+   {
+    "src": "https://havenhue78-stack.github.io/detailing-template/img/sp3.jpg",
+    "raw": true,
+    "alt": {
+     "et": "Hele nahksalong",
+     "en": "A light leather interior",
+     "ru": "Светлый кожаный салон"
+    }
+   },
+   {
+    "src": "https://havenhue78-stack.github.io/detailing-template/img/sp4.jpg",
+    "raw": true,
+    "alt": {
+     "et": "Läikiv kapott ja esituli",
+     "en": "Glossy bonnet and headlight",
+     "ru": "Блестящий капот и фара"
+    }
+   },
+   {
+    "src": "https://havenhue78-stack.github.io/detailing-template/img/sp6.jpg",
+    "raw": true,
+    "alt": {
+     "et": "Audi tagaistmed",
+     "en": "Audi rear seats",
+     "ru": "Задние сиденья Audi"
+    }
+   },
+   {
+    "src": "https://havenhue78-stack.github.io/detailing-template/img/sp5.jpg",
+    "raw": true,
+    "alt": {
+     "et": "BMW X5 tagant",
+     "en": "A BMW X5 from behind",
+     "ru": "BMW X5 сзади"
+    }
+   }
   ]
  },
  "demos/skdetailing/index.html": {
@@ -1036,21 +1298,125 @@
    "en": "in Elva",
    "ru": "в Элве"
   },
-  "phone": "+372 5555 0000",
-  "email": "info@laige-demo.ee",
-  "address": "Näidise tn 1, Tallinn",
+  "phone": "+372 5559 9718",
+  "email": "skdetailing@mail.ee",
+  "address": "Käo tee, 61006 Elva",
   "hours": {
-   "et": "E–R 9–19, L 10–16",
-   "en": "Mon–Fri 9–19, Sat 10–16",
-   "ru": "Пн–Пт 9–19, Сб 10–16"
+   "et": "Helista ja lepi aeg kokku",
+   "en": "Call to book a time",
+   "ru": "Позвоните и договоритесь о времени"
   },
-  "rating": null,
+  "rating": 5.0,
   "lang": "et",
-  "demo": "for",
+  "demo": "real",
   "paint": [
-   "#e11d48",
-   "#fb7185",
-   "#4c0519"
+   "#d1a432",
+   "#d1a432",
+   "#16140f"
+  ],
+  "theme": "light",
+  "ratingCount": 1,
+  "addSvc": {
+   "et": [
+    "Rehvivahetus",
+    "Rataste vahetus, tasakaalustamine ja rehvirõhk.",
+    45,
+    "1 h"
+   ],
+   "en": [
+    "Tyre change",
+    "Wheel change, balancing and tyre pressure.",
+    45,
+    "1 h"
+   ],
+   "ru": [
+    "Шиномонтаж",
+    "Замена колёс, балансировка и давление.",
+    45,
+    "1 ч"
+   ]
+  },
+  "takes": [
+   1,
+   2,
+   3,
+   6,
+   9,
+   9,
+   1
+  ],
+  "lead": {
+   "et": "Auto sise- ja välipuhastus, keemiline puhastus ning rehvivahetus ühest kohast, Elva lähedal.",
+   "en": "Interior and exterior cleaning, deep cleaning and tyre changes in one place, near Elva.",
+   "ru": "Чистка салона и кузова, химчистка и шиномонтаж в одном месте, рядом с Элвой."
+  },
+  "ba": [
+   {
+    "b": "https://havenhue78-stack.github.io/detailing-template/img/skL-b.jpg",
+    "a": "https://havenhue78-stack.github.io/detailing-template/img/skL-a.jpg",
+    "alt": {
+     "et": "Audi esituli",
+     "en": "Audi headlight",
+     "ru": "Фара Audi"
+    }
+   },
+   {
+    "b": "https://havenhue78-stack.github.io/detailing-template/img/skS-b.jpg",
+    "a": "https://havenhue78-stack.github.io/detailing-template/img/skS-a.jpg",
+    "tall": true,
+    "alt": {
+     "et": "tagaiste ja matid",
+     "en": "rear seat and mats",
+     "ru": "заднее сиденье и коврики"
+    }
+   }
+  ],
+  "photos": [
+   {
+    "src": "https://havenhue78-stack.github.io/detailing-template/img/sk1.jpg",
+    "raw": true,
+    "alt": {
+     "et": "Pestud Tesla",
+     "en": "A washed Tesla",
+     "ru": "Чистая Tesla"
+    }
+   },
+   {
+    "src": "https://havenhue78-stack.github.io/detailing-template/img/sk4.jpg",
+    "raw": true,
+    "alt": {
+     "et": "Oranž Dacia Duster",
+     "en": "An orange Dacia Duster",
+     "ru": "Оранжевый Dacia Duster"
+    }
+   },
+   {
+    "src": "https://havenhue78-stack.github.io/detailing-template/img/sk2.jpg",
+    "raw": true,
+    "alt": {
+     "et": "Puhastatud Škoda salong",
+     "en": "A cleaned Skoda interior",
+     "ru": "Чистый салон Skoda"
+    }
+   },
+   {
+    "src": "https://havenhue78-stack.github.io/detailing-template/img/sk3.jpg",
+    "raw": true,
+    "alt": {
+     "et": "Poleeritud punane Audi",
+     "en": "A polished red Audi",
+     "ru": "Красный Audi после полировки"
+    }
+   },
+   {
+    "src": "https://havenhue78-stack.github.io/detailing-template/img/sk5.jpg",
+    "raw": true,
+    "alt": {
+     "et": "Dusteri salong pärast puhastust",
+     "en": "The Duster interior after cleaning",
+     "ru": "Салон Duster после чистки"
+    }
+   }
   ]
  },
  "demos/axdetailing/index.html": {
@@ -1061,22 +1427,221 @@
    "en": "in Valga",
    "ru": "в Валге"
   },
-  "phone": "+372 5555 0000",
-  "email": "info@laige-demo.ee",
-  "address": "Näidise tn 1, Tallinn",
+  "phone": "+372 5683 5507",
+  "email": "axdetaill@gmail.com",
+  "address": "Kesk tn 6a, 68203 Valga",
   "hours": {
-   "et": "E–R 9–19, L 10–16",
-   "en": "Mon–Fri 9–19, Sat 10–16",
-   "ru": "Пн–Пт 9–19, Сб 10–16"
+   "et": "Helista ja lepi aeg kokku",
+   "en": "Call to book a time",
+   "ru": "Позвоните и договоритесь о времени"
   },
   "rating": null,
   "lang": "et",
-  "demo": "for",
+  "demo": "real",
   "paint": [
-   "#d97706",
-   "#fbbf24",
-   "#451a03"
-  ]
+   "#1f6fb2",
+   "#1f6fb2",
+   "#111519"
+  ],
+  "theme": "light",
+  "svc": {
+   "et": [
+    [
+     "Exterior detailing",
+     "Kontaktivaba pesu, rataste- ja kontaktpesu, vedel vaha, kuivatus ja rehvide läigestus.",
+     [
+      30,
+      35,
+      45
+     ],
+     ""
+    ],
+    [
+     "Interior detailing",
+     "Salongi ja pagasiruumi tolmuimemine, armatuuri ja konsooli märgpuhastus, aknad.",
+     [
+      30,
+      35,
+      45
+     ],
+     ""
+    ],
+    [
+     "Seest ja väljast",
+     "Exterior ja Interior detailing koos.",
+     [
+      60,
+      70,
+      90
+     ],
+     ""
+    ],
+    [
+     "Salongi keemiline puhastus",
+     "Istmed, vaibad ja pinnad märgpesuga, plekkide eemaldus, kuivatamine.",
+     [
+      170,
+      190,
+      250
+     ],
+     ""
+    ],
+    [
+     "Poleerimine",
+     "Eemaldab nähtavad kriimud ja tuhmunud pinna, taastab sügava läike.",
+     [
+      350,
+      400,
+      450
+     ],
+     ""
+    ],
+    [
+     "Keraamika",
+     "Sügav poleerimine ja keraamilise kaitsekihi pealekandmine.",
+     [
+      550,
+      600,
+      650
+     ],
+     ""
+    ]
+   ],
+   "en": [
+    [
+     "Exterior detailing",
+     "Touchless wash, wheels, contact wash, liquid wax, drying and tyre shine.",
+     [
+      30,
+      35,
+      45
+     ],
+     ""
+    ],
+    [
+     "Interior detailing",
+     "Vacuuming of cabin and boot, wet clean of dashboard and console, windows.",
+     [
+      30,
+      35,
+      45
+     ],
+     ""
+    ],
+    [
+     "Inside and out",
+     "Exterior and interior detailing together.",
+     [
+      60,
+      70,
+      90
+     ],
+     ""
+    ],
+    [
+     "Deep interior clean",
+     "Seats, carpets and surfaces wet cleaned, stains removed, dried.",
+     [
+      170,
+      190,
+      250
+     ],
+     ""
+    ],
+    [
+     "Polishing",
+     "Removes visible scratches and dullness, restores deep gloss.",
+     [
+      350,
+      400,
+      450
+     ],
+     ""
+    ],
+    [
+     "Ceramic coating",
+     "Deep polish plus a ceramic protective layer.",
+     [
+      550,
+      600,
+      650
+     ],
+     ""
+    ]
+   ],
+   "ru": [
+    [
+     "Мойка кузова",
+     "Бесконтактная и контактная мойка, диски, жидкий воск, сушка, чернение шин.",
+     [
+      30,
+      35,
+      45
+     ],
+     ""
+    ],
+    [
+     "Уборка салона",
+     "Пылесос салона и багажника, влажная чистка панели и консоли, стёкла.",
+     [
+      30,
+      35,
+      45
+     ],
+     ""
+    ],
+    [
+     "Кузов и салон",
+     "Кузов и салон вместе.",
+     [
+      60,
+      70,
+      90
+     ],
+     ""
+    ],
+    [
+     "Химчистка салона",
+     "Сиденья, ковры и поверхности, удаление пятен, сушка.",
+     [
+      170,
+      190,
+      250
+     ],
+     ""
+    ],
+    [
+     "Полировка",
+     "Убирает видимые царапины и матовость, возвращает блеск.",
+     [
+      350,
+      400,
+      450
+     ],
+     ""
+    ],
+    [
+     "Керамика",
+     "Глубокая полировка и керамическое покрытие.",
+     [
+      550,
+      600,
+      650
+     ],
+     ""
+    ]
+   ]
+  },
+  "priceNote": {
+   "et": "Hinnad on AXdetailingu enda hinnakirjast. Lõplik hind sõltub auto suurusest ja määrdumisest.",
+   "en": "Prices are from AXdetailing's own price list. The final price depends on size and how dirty the car is.",
+   "ru": "Цены из прайс-листа AXdetailing. Итог зависит от размера и загрязнения машины."
+  },
+  "lead": {
+   "et": "Autode detailing Valgas: puhastus, poleerimine, keraamika, mootori- ja põhjapesu.",
+   "en": "Car detailing in Valga: cleaning, polishing, ceramic, engine and underbody wash.",
+   "ru": "Детейлинг в Валге: чистка, полировка, керамика, мойка двигателя и днища."
+  }
  },
  "demos/rakvere-autopesula/index.html": {
   "name": "Rakvere Autopesula",
@@ -1212,15 +1777,12 @@
   ],
   "reviews": [
    {
-    "name": "Google",
-    "text": {
-     "et": "Suurepärane detailing. Kõik, kes armastavad oma autot ja puhtust, peaksid siin kindlasti käima. Olen vaimustuses!",
-     "en": "Excellent detailing. Anyone who loves their car and cleanliness should definitely visit this place. I'm thrilled!",
-     "ru": "Отличный детейлинг. Всем, кто любит свою машину и чистоту, обязательно стоит сюда заехать. Я в восторге!"
-    }
+    "name": "Aleksandr, Google",
+    "text": "Отличный детейлинг, всем кто любит свою машину и чистоту обязательно стоит посетить это место. Я в восторге!)"
    }
   ],
-  "theme": "light"
+  "theme": "light",
+  "style": "gold"
  },
  "demos/alex-wolf/index.html": {
   "name": "Alex Wolf Detailing",
@@ -1297,12 +1859,8 @@
   ],
   "reviews": [
    {
-    "name": "Google",
-    "text": {
-     "et": "Hind vastab kvaliteedile. Soovitan!",
-     "en": "The price matches the quality. I recommend!",
-     "ru": "Цена соответствует качеству. Рекомендую!"
-    }
+    "name": "Artjom Droganov, Google",
+    "text": "Hind vastab kvaliteedile. Soovitan!"
    }
   ],
   "theme": "light"
@@ -1317,7 +1875,7 @@
   },
   "phone": "+372 5355 5772",
   "email": "",
-  "address": "Jõgeva, 48303",
+  "address": "Pst tn 25a, Jõgeva",
   "hours": {
    "et": "E–R 9–18",
    "en": "Mon–Fri 9–18",
@@ -1356,12 +1914,12 @@
   "ratingCount": 7,
   "reviews": [
    {
-    "name": "Google",
-    "text": {
-     "et": "Väga rahul! Auto sai põhjaliku välispesu ja tulemus ületas ootusi – mu valge auto nägi välja nagu uus. Kogu mustus ja tõrvaplekid eemaldati ning vaha andis ilusa tulemuse.",
-     "en": "Very satisfied! The car got a thorough exterior wash and the result exceeded expectations – my white car looked like new. All the dirt and tar stains came off and the wax gave a beautiful finish.",
-     "ru": "Очень доволен! Машине сделали тщательную наружную мойку, результат превзошёл ожидания – моя белая машина выглядела как новая. Вся грязь и битум удалены, воск дал красивый результат."
-    }
+    "name": "Terle Roondik-Sild, Google",
+    "text": "Väga rahul teenusega! Autole tehti põhjalik välipesu ning tulemus ületas ootusi – mu valge auto nägi välja nagu uus! Kõik mustus ja pigiplekid olid põhjalikult eemaldatud ning vaha andis kauni tulemuse."
+   },
+   {
+    "name": "Koit Talve, Google",
+    "text": "Korralik töö."
    }
   ],
   "theme": "light"

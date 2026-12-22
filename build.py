@@ -64,7 +64,7 @@ def page(biz):
         "ROBOTS": '\n<meta name="robots" content="noindex, nofollow">' if no_form else "",
         "PHOTO": html.escape(PHOTO), "HERO": html.escape(hero(biz) if biz.get("photos") or not n else f"https://images.unsplash.com/{n['photos'][0]['id']}?w=1800&q=72&auto=format&fit=crop"), "CAR": read("car.path"), "BODY": read("body.path"), "FORM": form,
         "TEXT": read("text.js") + ("\n" + read(n["text"]) + "\nconst STOCKX=" + json.dumps(n["photos"], ensure_ascii=False) + ";" if n else ""), "CREDIT": n.get("credit", "Fotod: Fine Automotive Detailing, Unsplash"),
-        "OG": html.escape(n.get("og", "https://images.unsplash.com/photo-1714008384412-97137b26ab42?fm=jpg&q=70&w=1200&h=630&fit=crop")), "BIZ": json.dumps(biz, ensure_ascii=False).replace("</", "<\\/"),
+        "OG": html.escape(biz["photos"][0]["src"] if biz.get("photos") and biz["photos"][0].get("raw") else n.get("og", "https://images.unsplash.com/photo-1714008384412-97137b26ab42?fm=jpg&q=70&w=1200&h=630&fit=crop")), "BIZ": json.dumps(biz, ensure_ascii=False).replace("</", "<\\/"),
     }.items():
         out = out.replace("{{" + key + "}}", val)
     return out + "\n"
