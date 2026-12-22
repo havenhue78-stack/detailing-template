@@ -1404,7 +1404,7 @@
   ],
   "photos": [
    {
-    "src": "https://havenhue78-stack.github.io/detailing-template/img/sk1.jpg",
+    "src": "https://havenhue78-stack.github.io/detailing-template/img/sk1h.jpg",
     "raw": true,
     "alt": {
      "et": "Pestud Tesla",
@@ -1450,16 +1450,16 @@
    }
   ],
   "depth": {
-   "fg": "https://havenhue78-stack.github.io/detailing-template/img/sk1-fg.webp",
+   "fg": "https://havenhue78-stack.github.io/detailing-template/img/sk1h-fg.webp",
    "word": {
     "et": "PUHAS",
     "en": "CLEAN",
     "ru": "ЧИСТО"
    },
-   "t": 0,
-   "y": 0.2,
-   "m": 0.15,
-   "f": "brightness(.62) saturate(1.1)"
+   "t": 0.12,
+   "y": 0.3,
+   "m": 0.27,
+   "f": "brightness(.5) blur(3px)"
   }
  },
  "demos/axdetailing/index.html": {
