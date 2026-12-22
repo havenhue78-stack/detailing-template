@@ -261,12 +261,12 @@ form input,form textarea,.sizes span,.days button,.times button,.hf input,.hf bu
 @media(max-width:900px){.hero .row{display:none}.hero .wrap{padding-bottom:calc(150px + env(safe-area-inset-bottom))}}
 /* depth hero: their car in front, one giant word behind it */
 .dp,.dw{display:none}
-html.depth{--hh:min(100svh - 103px,860px);--sw:max(100vw,calc(var(--hh)*1.336));--sh:calc(var(--sw)/1.336);--ty:calc((var(--hh) - var(--sh))*.3)}
+html.depth{--hh:min(100svh - 103px,860px);--sw:max(100vw,calc(var(--hh)*1.336));--sh:calc(var(--sw)/1.336);--ty:calc((var(--hh) - var(--sh))*var(--dt,.3))}
 html.depth .hero{min-height:var(--hh);height:var(--hh);background:#0c1a2b}
 html.depth .hero>img,html.depth .dp{display:block;position:absolute;inset:auto;top:var(--ty);left:calc((100vw - var(--sw))*.36);width:var(--sw);max-width:none;height:var(--sh);object-fit:fill;filter:none;transform:none;transition:none}
-html.depth .hero>#heroImg{z-index:-4;filter:brightness(.72) saturate(1.15)}
-html.depth .dw{display:block;position:absolute;z-index:-3;left:0;right:0;top:calc(var(--ty) + var(--sh)*.312);text-align:center;font:800 25.5vw/0 var(--disp);letter-spacing:-.045em;color:#f4f1ea;white-space:nowrap;transform:translateY(calc(var(--s,0)*.55px));will-change:transform}
-html.depth .dw span{display:inline-block}
+html.depth .hero>#heroImg{z-index:-4;filter:var(--df,brightness(.72) saturate(1.15))}
+html.depth .dw{display:block;position:absolute;z-index:-3;left:0;right:0;top:calc(var(--ty) + var(--sh)*var(--dy,.312));text-align:center;font:800 25.5vw/0 var(--disp);letter-spacing:-.045em;color:#f4f1ea;white-space:nowrap;transform:translateY(calc(var(--s,0)*.55px));will-change:transform}
+html.depth .dw span{display:inline-block;font-size:var(--dz,1em)}
 html.depth .hero>.dp{z-index:-2}
 html.depth .hero::before{z-index:-1;background:linear-gradient(180deg,#0000 46%,#000000d9 92%)}
 html.depth .hero::after,html.depth .grain{display:none}
@@ -276,7 +276,7 @@ html.depth .hero h1{font-size:clamp(24px,2.9vw,42px);line-height:1.08;max-width:
 html.depth .hero .lead{grid-column:1;margin-top:8px}
 html.depth .hero .row{grid-column:2;grid-row:2/4;margin:0 0 62px}
 @media(prefers-reduced-motion:no-preference){html.depth .dw span{animation:dwup 1.5s cubic-bezier(.16,1,.3,1) .15s both}@keyframes dwup{from{transform:translateY(.95em)}}}
-@media(max-width:900px){html.depth{--hh:calc(100svh - 124px)}html.depth .hero .wrap{display:block;padding-bottom:calc(142px + env(safe-area-inset-bottom))}html.depth .dw{font-size:29vw;top:calc(var(--ty) + var(--sh)*.3)}html.depth .hero .lead{font-size:16px}}
+@media(max-width:900px){html.depth{--hh:calc(100svh - 124px)}html.depth .hero .wrap{display:block;padding-bottom:calc(142px + env(safe-area-inset-bottom))}html.depth .dw{font-size:29vw;top:calc(var(--ty) + var(--sh)*var(--dm,.3))}html.depth .hero .lead{font-size:16px}}
 /* services as big rows that light up */
 html.depth #prices thead th{padding-bottom:16px}
 html.depth #prices tbody th b{font-size:clamp(24px,3.7vw,50px);font-weight:600;letter-spacing:-.035em;line-height:1.05}
@@ -361,7 +361,7 @@ html[data-style=gold]{--paint:#e0a91b!important;--on:#17183a!important;--deep:#2
 <script>
 {
 const BIZ={"name": "MKCarclean", "short": "MKCarclean", "city": {"et": "Viljandis", "en": "in Viljandi", "ru": "в Вильянди"}, "phone": "+372 5590 0055", "email": "", "address": "Raua tn 18-9, 71020 Viljandi", "hours": {"et": "Helista ja lepi aeg kokku", "en": "Call to book a time", "ru": "Позвоните и договоритесь о времени"}, "rating": 5.0, "lang": "et", "demo": "real", "paint": ["#2563eb", "#60a5fa", "#172554"], "ratingCount": 1, "theme": "light", "photos": [{"src": "https://havenhue78-stack.github.io/detailing-template/img/mk1.jpg", "raw": true, "alt": {"et": "Pestud must Audi", "en": "A washed black Audi", "ru": "Чистый чёрный Audi"}}, {"src": "https://havenhue78-stack.github.io/detailing-template/img/mk2.jpg", "raw": true, "alt": {"et": "Mercedes vahuga pesuboksis", "en": "A Mercedes covered in foam", "ru": "Mercedes в пене на мойке"}}, {"src": "https://havenhue78-stack.github.io/detailing-template/img/mk4.jpg", "raw": true, "alt": {"et": "Puhas Mercedes õhtupäikeses", "en": "A clean Mercedes in evening sun", "ru": "Чистый Mercedes на закате"}}, {"src": "https://havenhue78-stack.github.io/detailing-template/img/mk3.jpg", "raw": true, "alt": {"et": "Puhastatud nahkistmed", "en": "Cleaned leather seats", "ru": "Чистые кожаные сиденья"}}, {"src": "https://havenhue78-stack.github.io/detailing-template/img/mk5.jpg", "raw": true, "alt": {"et": "Puhas velg", "en": "A clean wheel", "ru": "Чистый диск"}}], "fb": "https://www.facebook.com/mkautopesula/", "style": "racing", "ctaVideo": "https://d8j0ntlcm91z4.cloudfront.net/user_3MHmYwLdjgbThc02ZnbgsPab1yM/hf_20261217_194628_e2abc4ce-46de-4162-9a74-3306949aecb9.mp4", "depth": {"fg": "https://havenhue78-stack.github.io/detailing-template/img/mk1-fg.webp", "word": {"et": "LÄIGE", "en": "SHINE", "ru": "БЛЕСК"}}};
-if(BIZ.depth){const h=document.documentElement,f=document.getElementById("dp");h.classList.add("depth");f.hidden=false;f.onerror=()=>h.classList.remove("depth");f.src=BIZ.depth.fg;
+if(BIZ.depth){const h=document.documentElement,f=document.getElementById("dp");h.classList.add("depth");f.hidden=false;f.onerror=()=>h.classList.remove("depth");f.src=BIZ.depth.fg;for(const k of ["t","y","m","f"])if(BIZ.depth[k]!=null)h.style.setProperty("--d"+k,BIZ.depth[k]);
  if(!matchMedia("(prefers-reduced-motion: reduce)").matches){let q=0;addEventListener("scroll",()=>{if(q)return;q=requestAnimationFrame(()=>{q=0;h.style.setProperty("--s",Math.min(scrollY,900))})},{passive:true})
  if(BIZ.ctaVideo){const v=document.createElement("video"),c=document.querySelector(".cta");v.muted=v.playsInline=v.loop=true;v.preload="none";v.setAttribute("aria-hidden","true");v.src=BIZ.ctaVideo;v.onerror=()=>v.remove();c.prepend(v);new IntersectionObserver(e=>e[0].isIntersecting?v.play().catch(()=>{}):v.pause(),{threshold:.15}).observe(c)}}}
 try{const st=new URLSearchParams(location.search).get("style")||BIZ.style;if(st&&/^(midnight|racing|emerald|gold)$/.test(st)){const h=document.documentElement;h.dataset.style=st;h.classList.add("light")}}catch(e){}
@@ -427,7 +427,7 @@ function render(){
   document.querySelectorAll("[data-t]").forEach(e=>{const v=t[e.dataset.t];if(typeof v==="string")e.textContent=v});
   document.querySelectorAll(".langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===L));
     $("hTitle").textContent=(BIZ.title&&BIZ.title[L])||t.hTitle;
-  if(BIZ.depth){const w=document.createElement("span");w.textContent=BIZ.depth.word[L];$("dw").replaceChildren(w)}
+  if(BIZ.depth){const w=document.createElement("span");w.textContent=BIZ.depth.word[L];$("dw").replaceChildren(w);const fit=()=>{w.style.setProperty("--dz","1em");const g=w.offsetWidth;if(g)w.style.setProperty("--dz",Math.min(1.25,innerWidth*.9/g)+"em")};fit();document.fonts&&document.fonts.ready.then(fit);window.onresize=fit}
   $("hLead").textContent=(BIZ.lead&&BIZ.lead[L])||t.hLead(BIZ.city[L]);
   if(BIZ.rating){$("rate").hidden=false;$("rateN").textContent=Number(BIZ.rating).toFixed(1).replace(".",L==="en"?".":",");$("rateT").textContent=t.pRate+(BIZ.ratingCount?` (${BIZ.ratingCount})`:"")}
   $("sizes").innerHTML=`<legend>${t.sizeL}</legend>`+t.sizes.map((s,i)=>`<label><input type="radio" name="size" value="${i}"${i===size?" checked":""}><span>${s}</span></label>`).join("");

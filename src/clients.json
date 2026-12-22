@@ -639,7 +639,8 @@
   "ratingCount": 23,
   "photos": [
    {
-    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5dQMnmJsekeTdcTSynNoCOODi_Tlg57I_EGDIXaVrgD8yDlom79aj92AYgOYSrTNUZKFhveETsDSLa-tXNWvsu9PkVjmjmhS8MRGb--biRSLnVHPZAlUncCDQb0q6gBI878yGxx0jUIHU0",
+    "src": "https://havenhue78-stack.github.io/detailing-template/img/lm1.jpg",
+    "raw": true,
     "alt": {
      "et": "Must BMW Lemo stuudios",
      "en": "A black BMW in the Lemo studio",
@@ -700,7 +701,18 @@
     "name": "Max Dolgin, Google",
     "text": "The job was finished ahead of schedule, and the prices were very fair. Highly recommended for professional, reliable car care in Tartu."
    }
-  ]
+  ],
+  "depth": {
+   "fg": "https://havenhue78-stack.github.io/detailing-template/img/lm1-fg.webp",
+   "word": {
+    "et": "LEMO",
+    "en": "LEMO",
+    "ru": "LEMO"
+   },
+   "y": 0.31,
+   "m": 0.27,
+   "f": "brightness(.42) blur(3px)"
+  }
  },
  "demos/mkcarclean/index.html": {
   "name": "MKCarclean",
@@ -1243,7 +1255,7 @@
   ],
   "photos": [
    {
-    "src": "https://havenhue78-stack.github.io/detailing-template/img/sp1.jpg",
+    "src": "https://havenhue78-stack.github.io/detailing-template/img/sp7.jpg",
     "raw": true,
     "alt": {
      "et": "Poleeritud must Volvo stuudios",
@@ -1296,7 +1308,18 @@
      "ru": "BMW X5 сзади"
     }
    }
-  ]
+  ],
+  "depth": {
+   "fg": "https://havenhue78-stack.github.io/detailing-template/img/sp7-fg.webp",
+   "word": {
+    "et": "LÄIGE",
+    "en": "SHINE",
+    "ru": "БЛЕСК"
+   },
+   "y": 0.28,
+   "m": 0.24,
+   "f": "brightness(.4) blur(4px)"
+  }
  },
  "demos/skdetailing/index.html": {
   "name": "SK Detailing",
@@ -1425,7 +1448,19 @@
      "ru": "Салон Duster после чистки"
     }
    }
-  ]
+  ],
+  "depth": {
+   "fg": "https://havenhue78-stack.github.io/detailing-template/img/sk1-fg.webp",
+   "word": {
+    "et": "PUHAS",
+    "en": "CLEAN",
+    "ru": "ЧИСТО"
+   },
+   "t": 0,
+   "y": 0.2,
+   "m": 0.15,
+   "f": "brightness(.62) saturate(1.1)"
+  }
  },
  "demos/axdetailing/index.html": {
   "name": "AX Detailing",
