@@ -293,6 +293,13 @@ html[data-style=midnight]{--paint:#cf2318!important;--on:#fff!important;--deep:#
 html[data-style=racing]{--paint:#d3261c!important;--on:#fff!important;--deep:#1a1c1e;--black:#f3f1eb;--graph:#e6e2d8;--graph2:#fff;--white:#191a1b;--mute:#5b5a55}
 html[data-style=emerald]{--paint:#cf3a16!important;--on:#fff!important;--deep:#0d3b2e;--black:#f5f1e6;--graph:#e7e2d1;--graph2:#fff;--white:#10271f;--mute:#4f5f56}
 html[data-style=gold]{--paint:#e0a91b!important;--on:#17183a!important;--deep:#23265c;--black:#f1f5f0;--graph:#dbe7dd;--graph2:#fff;--white:#1a1c42;--mute:#525a6e}
+/* MKCarclean: whole word readable above the roof, text clear of the car's front */
+html.depth{--hh:min(100svh - 103px,1000px);--dt:.15;--dy:.221;--dm:.28}
+html.depth .dw{transform:translateY(calc(var(--s,0)*.55px)) scale(.84)}
+html.depth .hero::before{background:linear-gradient(180deg,#0000 50%,#000000d9 84%,#000000f0 100%)}
+@media(min-width:901px){html.depth .hero .wrap{padding-bottom:26px}html.depth .hero h1{font-size:clamp(24px,2.5vw,38px)}html.depth .hero .lead{max-width:none}}
+@media(max-width:900px){html.depth{--hh:calc(100svh - 124px);--dt:0}html.depth .dw{transform:translateY(calc(var(--s,0)*.55px))}}
+@media(min-width:560px) and (max-width:900px){html.depth{--dm:.24}}
 </style>
 </head>
 <body>
@@ -360,7 +367,7 @@ html[data-style=gold]{--paint:#e0a91b!important;--on:#17183a!important;--deep:#2
 
 <script>
 {
-const BIZ={"name": "MKCarclean", "short": "MKCarclean", "city": {"et": "Viljandis", "en": "in Viljandi", "ru": "в Вильянди"}, "phone": "+372 5590 0055", "email": "", "address": "Raua tn 18-9, 71020 Viljandi", "hours": {"et": "Helista ja lepi aeg kokku", "en": "Call to book a time", "ru": "Позвоните и договоритесь о времени"}, "rating": 5.0, "lang": "et", "demo": "real", "paint": ["#2563eb", "#60a5fa", "#172554"], "ratingCount": 1, "theme": "light", "photos": [{"src": "https://havenhue78-stack.github.io/detailing-template/img/mk1.jpg", "raw": true, "alt": {"et": "Pestud must Audi", "en": "A washed black Audi", "ru": "Чистый чёрный Audi"}}, {"src": "https://havenhue78-stack.github.io/detailing-template/img/mk2.jpg", "raw": true, "alt": {"et": "Mercedes vahuga pesuboksis", "en": "A Mercedes covered in foam", "ru": "Mercedes в пене на мойке"}}, {"src": "https://havenhue78-stack.github.io/detailing-template/img/mk4.jpg", "raw": true, "alt": {"et": "Puhas Mercedes õhtupäikeses", "en": "A clean Mercedes in evening sun", "ru": "Чистый Mercedes на закате"}}, {"src": "https://havenhue78-stack.github.io/detailing-template/img/mk3.jpg", "raw": true, "alt": {"et": "Puhastatud nahkistmed", "en": "Cleaned leather seats", "ru": "Чистые кожаные сиденья"}}, {"src": "https://havenhue78-stack.github.io/detailing-template/img/mk5.jpg", "raw": true, "alt": {"et": "Puhas velg", "en": "A clean wheel", "ru": "Чистый диск"}}], "fb": "https://www.facebook.com/mkautopesula/", "style": "racing", "ctaVideo": "https://d8j0ntlcm91z4.cloudfront.net/user_3MHmYwLdjgbThc02ZnbgsPab1yM/hf_20261217_194628_e2abc4ce-46de-4162-9a74-3306949aecb9.mp4", "depth": {"fg": "https://havenhue78-stack.github.io/detailing-template/img/mk1-fg.webp", "word": {"et": "LÄIGE", "en": "SHINE", "ru": "БЛЕСК"}}};
+const BIZ={"name": "MKCarclean", "short": "MKCarclean", "city": {"et": "Viljandis", "en": "in Viljandi", "ru": "в Вильянди"}, "phone": "+372 5590 0055", "email": "", "address": "Raua tn 18-9, 71020 Viljandi", "hours": {"et": "Kokkuleppel, broneeri aeg", "en": "By appointment, book a time", "ru": "По записи, выберите время"}, "lang": "et", "demo": "real", "paint": ["#2563eb", "#60a5fa", "#172554"], "theme": "light", "photos": [{"src": "https://havenhue78-stack.github.io/detailing-template/img/mk1.jpg", "raw": true, "alt": {"et": "Pestud must Audi", "en": "A washed black Audi", "ru": "Чистый чёрный Audi"}}, {"src": "https://havenhue78-stack.github.io/detailing-template/img/mk2.jpg", "raw": true, "alt": {"et": "Mercedes vahuga pesuboksis", "en": "A Mercedes covered in foam", "ru": "Mercedes в пене на мойке"}}, {"src": "https://havenhue78-stack.github.io/detailing-template/img/mk4.jpg", "raw": true, "alt": {"et": "Puhas Mercedes õhtupäikeses", "en": "A clean Mercedes in evening sun", "ru": "Чистый Mercedes на закате"}}, {"src": "https://havenhue78-stack.github.io/detailing-template/img/mk3.jpg", "raw": true, "alt": {"et": "Puhastatud nahkistmed", "en": "Cleaned leather seats", "ru": "Чистые кожаные сиденья"}}, {"src": "https://havenhue78-stack.github.io/detailing-template/img/mk5.jpg", "raw": true, "alt": {"et": "Puhas velg", "en": "A clean wheel", "ru": "Чистый диск"}}], "fb": "https://www.facebook.com/mkautopesula/", "style": "racing", "ctaVideo": "https://d8j0ntlcm91z4.cloudfront.net/user_3MHmYwLdjgbThc02ZnbgsPab1yM/hf_20261217_194628_e2abc4ce-46de-4162-9a74-3306949aecb9.mp4", "depth": {"fg": "https://havenhue78-stack.github.io/detailing-template/img/mk1-fg.webp", "word": {"et": "LÄIGE", "en": "SHINE", "ru": "БЛЕСК"}}, "ratingHidden": {"rating": 5.0, "count": 1, "why": "only 1 review; show again from 5"}, "t": {"et": {"cLead": "Vali sulle sobiv päev ja kellaaeg. Helistame ja kinnitame selle ühe tööpäeva jooksul."}, "en": {"cLead": "Pick the day and time you would like. We will call to confirm it within one working day."}, "ru": {"cLead": "Выберите удобные день и время. Мы позвоним и подтвердим запись в течение одного рабочего дня."}}, "skipHolidays": true, "css": "mkcarclean.css"};
 if(BIZ.depth){const h=document.documentElement,f=document.getElementById("dp");h.classList.add("depth");f.hidden=false;f.onerror=()=>h.classList.remove("depth");f.src=BIZ.depth.fg;for(const k of ["t","y","m","f"])if(BIZ.depth[k]!=null)h.style.setProperty("--d"+k,BIZ.depth[k]);
  if(!matchMedia("(prefers-reduced-motion: reduce)").matches){let q=0;addEventListener("scroll",()=>{if(q)return;q=requestAnimationFrame(()=>{q=0;h.style.setProperty("--s",Math.min(scrollY,900))})},{passive:true})
  if(BIZ.ctaVideo){const v=document.createElement("video"),c=document.querySelector(".cta");v.muted=v.playsInline=v.loop=true;v.preload="none";v.setAttribute("aria-hidden","true");v.src=BIZ.ctaVideo;v.onerror=()=>v.remove();c.prepend(v);new IntersectionObserver(e=>e[0].isIntersecting?v.play().catch(()=>{}):v.pause(),{threshold:.15}).observe(c)}}}
@@ -402,7 +409,14 @@ const price=i=>PR(T[L].svc[i],size);
 /* booking: opening hours per weekday (0 = Sunday), hours each service takes */
 const OPEN=BIZ.open||{1:[9,19],2:[9,19],3:[9,19],4:[9,19],5:[9,19],6:[10,16]},TAKES=BIZ.takes||[1,2,3,6,9,9];
 let day=0,hour=null;
-const DAYS=[];for(let i=1;DAYS.length<12&&i<40;i++){const d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()+i);if(OPEN[d.getDay()])DAYS.push(d)}
+/* Estonian public holidays: never offered in the booking calendar */
+function holiday(d){
+  const y=d.getFullYear(),k=(d.getMonth()+1)*100+d.getDate();
+  if([101,224,501,623,624,820,1224,1225,1226].includes(k))return true;
+  const a=y%19,b=y/100|0,c=y%100,h=(19*a+b-(b/4|0)-((b-((b+8)/25|0)+1)/3|0)+15)%30,l=(32+2*(b%4)+2*(c/4|0)-h-c%4)%7,m=(a+11*h+22*l)/451|0,n=h+l-7*m+114,E=new Date(y,(n/31|0)-1,n%31+1);
+  return [-2,0,49].includes(Math.round((new Date(y,d.getMonth(),d.getDate())-E)/864e5));
+}
+const DAYS=[];for(let i=1;DAYS.length<12&&i<40;i++){const d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()+i);if(OPEN[d.getDay()]&&!holiday(d))DAYS.push(d)}
 function book(){
   const [a,b]=OPEN[DAYS[day].getDay()],need=[...pick].reduce((n,i)=>n+TAKES[i],0)||1,last=Math.max(a,b-need),f=o=>DAYS[day].toLocaleDateString(L,o);
   if(hour!==null&&(hour<a||hour>last))hour=null;

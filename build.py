@@ -67,6 +67,14 @@ def page(biz):
         "OG": html.escape(biz["photos"][0]["src"] if biz.get("photos") and biz["photos"][0].get("raw") else n.get("og", "https://images.unsplash.com/photo-1714008384412-97137b26ab42?fm=jpg&q=70&w=1200&h=630&fit=crop")), "BIZ": json.dumps(biz, ensure_ascii=False).replace("</", "<\\/"),
     }.items():
         out = out.replace("{{" + key + "}}", val)
+    # per-client extras: other pages stay exactly as they were
+    if biz.get("css"):
+        out = out.replace("</style>", read(biz["css"]) + "\n</style>", 1)
+    if biz.get("skipHolidays"):
+        old = "const DAYS=[];for("
+        test = "if(OPEN[d.getDay()])DAYS.push(d)"
+        assert old in out and test in out
+        out = out.replace(old, read("holidays.js") + "\n" + old).replace(test, "if(OPEN[d.getDay()]&&!holiday(d))DAYS.push(d)")
     return out + "\n"
 
 

@@ -726,11 +726,10 @@
   "email": "",
   "address": "Raua tn 18-9, 71020 Viljandi",
   "hours": {
-   "et": "Helista ja lepi aeg kokku",
-   "en": "Call to book a time",
-   "ru": "Позвоните и договоритесь о времени"
+   "et": "Kokkuleppel, broneeri aeg",
+   "en": "By appointment, book a time",
+   "ru": "По записи, выберите время"
   },
-  "rating": 5.0,
   "lang": "et",
   "demo": "real",
   "paint": [
@@ -738,7 +737,6 @@
    "#60a5fa",
    "#172554"
   ],
-  "ratingCount": 1,
   "theme": "light",
   "photos": [
    {
@@ -797,7 +795,25 @@
     "en": "SHINE",
     "ru": "БЛЕСК"
    }
-  }
+  },
+  "ratingHidden": {
+   "rating": 5.0,
+   "count": 1,
+   "why": "only 1 review; show again from 5"
+  },
+  "t": {
+   "et": {
+    "cLead": "Vali sulle sobiv päev ja kellaaeg. Helistame ja kinnitame selle ühe tööpäeva jooksul."
+   },
+   "en": {
+    "cLead": "Pick the day and time you would like. We will call to confirm it within one working day."
+   },
+   "ru": {
+    "cLead": "Выберите удобные день и время. Мы позвоним и подтвердим запись в течение одного рабочего дня."
+   }
+  },
+  "skipHolidays": true,
+  "css": "mkcarclean.css"
  },
  "demos/autospa-narva/index.html": {
   "name": "Detailing AutoSpa Narva",
