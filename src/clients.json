@@ -2265,7 +2265,8 @@
      "ru": "Земляные работы экскаватором"
     }
    }
-  ]
+  ],
+  "skipHolidays": true
  },
  "demos/askomer/index.html": {
   "name": "Askomer Ehitus",
@@ -2541,5 +2542,2030 @@
    "en": "Building work in Viljandi County and Finland: from foundation to roof, interior finishing and renovation.",
    "ru": "Строительные работы в Вильяндимаа и Финляндии: от фундамента до крыши, отделка и реновация."
   }
+ },
+ "demos/amark/index.html": {
+  "name": "Amark Ehitus OÜ",
+  "short": "Amark Ehitus",
+  "city": {
+   "et": "Põlvamaal ja Lõuna-Eestis",
+   "en": "in Põlva County and South Estonia",
+   "ru": "в Пылвамаа и Южной Эстонии"
+  },
+  "phone": "+372 5335 9993",
+  "email": "",
+  "address": "Kooli põik 3-10, Saverna, 63418 Põlvamaa",
+  "hours": {
+   "et": "E–R 9–17",
+   "en": "Mon–Fri 9–17",
+   "ru": "Пн–Пт 9–17"
+  },
+  "rating": 5.0,
+  "lang": "et",
+  "demo": "real",
+  "niche": "build",
+  "skipHolidays": true,
+  "open": {
+   "1": [
+    9,
+    17
+   ],
+   "2": [
+    9,
+    17
+   ],
+   "3": [
+    9,
+    17
+   ],
+   "4": [
+    9,
+    17
+   ],
+   "5": [
+    9,
+    17
+   ]
+  },
+  "paint": [
+   "#b45309",
+   "#f59e0b",
+   "#1c1917"
+  ],
+  "theme": "light",
+  "lead": {
+   "et": "Eramud, puitmajad, katused ja ühiskondlikud hooned Põlvamaal ja mujal Lõuna-Eestis.",
+   "en": "Houses, timber homes, roofs and public buildings in Põlva County and across South Estonia.",
+   "ru": "Дома, деревянные постройки, крыши и общественные здания в Пылвамаа и Южной Эстонии."
+  },
+  "t": {
+   "et": {
+    "hTitle": "Eramust päästedepooni",
+    "sizes": [
+     "Kuni 100 m²",
+     "100–200 m²",
+     "Üle 200 m²"
+    ]
+   },
+   "en": {
+    "hTitle": "From homes to fire stations",
+    "sizes": [
+     "Up to 100 m²",
+     "100–200 m²",
+     "Over 200 m²"
+    ]
+   },
+   "ru": {
+    "hTitle": "От дома до пожарного депо",
+    "sizes": [
+     "До 100 м²",
+     "100–200 м²",
+     "Более 200 м²"
+    ]
+   }
+  },
+  "svc": {
+   "et": [
+    [
+     "Eramu ehitus",
+     "Maja vundamendist katuseni, ühe lepinguga.",
+     "49000",
+     "4–8 kuud"
+    ],
+    [
+     "Puitmajad ja karkass",
+     "Puitkarkass, laudis ja soojustus.",
+     "19000",
+     "2–4 kuud"
+    ],
+    [
+     "Katusetööd",
+     "Uus katus, rullmaterjal ja plekk, koos aluskattega.",
+     "5900",
+     "1–3 nädalat"
+    ],
+    [
+     "Fassaad ja laudis",
+     "Puitfassaad, soojustus ja viimistlus.",
+     "4900",
+     "1–4 nädalat"
+    ],
+    [
+     "Terrassid",
+     "Puitterrass koos aluse ja treppidega.",
+     "1900",
+     "1–2 nädalat"
+    ],
+    [
+     "Ühiskondlikud hooned",
+     "Depood, laod ja teised hooned.",
+     "90000",
+     "6–12 kuud"
+    ]
+   ],
+   "en": [
+    [
+     "House building",
+     "A house from foundation to roof, under one contract.",
+     "49000",
+     "4–8 months"
+    ],
+    [
+     "Timber houses and frames",
+     "Timber frame, cladding and insulation.",
+     "19000",
+     "2–4 months"
+    ],
+    [
+     "Roofing",
+     "New roofs in felt or metal, underlay included.",
+     "5900",
+     "1–3 weeks"
+    ],
+    [
+     "Facades and cladding",
+     "Timber facades, insulation and finishing.",
+     "4900",
+     "1–4 weeks"
+    ],
+    [
+     "Terraces",
+     "Timber terraces with base and steps.",
+     "1900",
+     "1–2 weeks"
+    ],
+    [
+     "Public buildings",
+     "Depots, storage and other buildings.",
+     "90000",
+     "6–12 months"
+    ]
+   ],
+   "ru": [
+    [
+     "Строительство дома",
+     "Дом от фундамента до крыши, один договор.",
+     "49000",
+     "4–8 мес."
+    ],
+    [
+     "Деревянные дома и каркас",
+     "Каркас, обшивка и утепление.",
+     "19000",
+     "2–4 мес."
+    ],
+    [
+     "Кровельные работы",
+     "Новая крыша, рулонная или металл, с подкладкой.",
+     "5900",
+     "1–3 нед."
+    ],
+    [
+     "Фасад и обшивка",
+     "Деревянный фасад, утепление и отделка.",
+     "4900",
+     "1–4 нед."
+    ],
+    [
+     "Террасы",
+     "Деревянная терраса с основанием и ступенями.",
+     "1900",
+     "1–2 нед."
+    ],
+    [
+     "Общественные здания",
+     "Депо, склады и другие здания.",
+     "90000",
+     "6–12 мес."
+    ]
+   ]
+  },
+  "ratingCount": 2,
+  "photos": [
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6up3plvRZOJ2vc04Nuf0RlYDwPSH7_tpwbYT1-w6FzD2bsos5UGm2y1V1hBhvova-Iq6BG2qCZN1o2A7DkBKRbTIJiKo-VYjDHH8LgjKjMVrpBvywUnasaH8c7Er_84jsOwAUny__uPlC2",
+    "alt": {
+     "et": "Klaasist otsaseinaga eramu",
+     "en": "A house with a glazed gable",
+     "ru": "Дом со стеклянным фасадом"
+    }
+   },
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7ZbOA-8DZBE7eAVej-cW0NNLcdxGofJErweI6dPz5U_CjbeCYjG-xOl7ywqqODBv_DaXz8eH-c5j9W2BxCaz_S6vuF9xpmMPK23FJ98fPOTXTREBA_3KXHkb4xUMUHQsgAWMZDXNY5iDb8",
+    "alt": {
+     "et": "Puitvoodriga maja",
+     "en": "A timber-clad house",
+     "ru": "Дом с деревянной обшивкой"
+    }
+   },
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb50rr0GUH5O_JN73BD7pg3aRd2Ls7QIFc2S-FuirUcB88ZOPG3cb3wlndvePUMKvBP3AqDmakPfSKdekaR-n9DEGvwUV3txrBV5pxj41zt-wVFWaVopanaZWgPmHzhtYmeyGdVSRerVv44z",
+    "alt": {
+     "et": "Terrass ja puitfassaad",
+     "en": "A terrace and timber facade",
+     "ru": "Терраса и деревянный фасад"
+    }
+   },
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5xUo82yghsuwaCoIkYv5yisd5kOBtJ027VlRhEZxuAtv1Wa0yP3q-x1whaib-2I7Qf08KhQH_QQR8v0Pn3mzYYYfXjiNVzKbKIzlNM1rtfZdupyTmCRO3yGy4sdf2Tqk5lcGkftZFta2BT",
+    "alt": {
+     "et": "Pruun puitmaja",
+     "en": "A brown timber house",
+     "ru": "Коричневый деревянный дом"
+    }
+   },
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4R9AlhGJjm0f6RxHphsi1r8A0x3KpiiFMX3R-CsMXIbPJiQny9s9iVPGuNVC4a2cIhxpgkcppVAGwU9cU8eoVbkiy7nnhRN258W_2XO5UErDIgecwAGAmmdfwBZHvBP6EEyB6awC9mbQyi",
+    "alt": {
+     "et": "Maja tellingutes",
+     "en": "A house in scaffolding",
+     "ru": "Дом в лесах"
+    }
+   },
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5Kq5mpEqaQtLhtzKaX1O-dTPgT6d1hRIejbAWtMlIG_ZsVOI_BLQ2euQAoQvSdwjLlrjq8FuA5kqDiSWiEYrcPDx2JjNVI8hTkL_AwXItkV3T14_rqvZVyfFi0wlJJsN6VM4hc2fpLUSku",
+    "alt": {
+     "et": "Eramu ehituse ajal",
+     "en": "A house under construction",
+     "ru": "Дом во время строительства"
+    }
+   },
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb42Ec0eh-dap_ldTQbVXvPjsOncZ66zAnw-H2TUXWwKQk6cOoDA0CryT1FgrYFthG3JmY00UQkIIAShBhPUedXu-Sb5acxUeVD7z696f3Aj_BKE9vvLHzIKFZAKtlKbe6btbli9GwLASvxa",
+    "alt": {
+     "et": "Pala päästekomando depoo objekt",
+     "en": "The Pala fire station site",
+     "ru": "Стройка депо спасательной команды Пала"
+    }
+   }
+  ]
+ },
+ "demos/terrassi-ehitus/index.html": {
+  "name": "Terrassi Ehitus",
+  "short": "Terrassi Ehitus",
+  "city": {
+   "et": "Tartus ja Tartumaal",
+   "en": "in Tartu and Tartu County",
+   "ru": "в Тарту и Тартумаа"
+  },
+  "phone": "+372 512 4464",
+  "email": "",
+  "address": "Ravila tn 48, 50408 Tartu",
+  "hours": {
+   "et": "E–R 9–17",
+   "en": "Mon–Fri 9–17",
+   "ru": "Пн–Пт 9–17"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "real",
+  "niche": "build",
+  "skipHolidays": true,
+  "open": {
+   "1": [
+    9,
+    17
+   ],
+   "2": [
+    9,
+    17
+   ],
+   "3": [
+    9,
+    17
+   ],
+   "4": [
+    9,
+    17
+   ],
+   "5": [
+    9,
+    17
+   ]
+  },
+  "paint": [
+   "#9a4a16",
+   "#d97706",
+   "#231710"
+  ],
+  "theme": "light",
+  "lead": {
+   "et": "Puitterrassid Tartus ja Tartumaal. Vali töö, vaata hinda ja broneeri tasuta ülevaatus.",
+   "en": "Timber terraces in Tartu and Tartu County. Pick a job, see the price and book a free visit.",
+   "ru": "Деревянные террасы в Тарту и Тартумаа. Выберите работу, посмотрите цену и запишитесь на осмотр."
+  },
+  "t": {
+   "et": {
+    "hTitle": "Terrass, mis on suveks valmis",
+    "sizes": [
+     "Kuni 20 m²",
+     "20–40 m²",
+     "Üle 40 m²"
+    ]
+   },
+   "en": {
+    "hTitle": "A terrace that's ready for summer",
+    "sizes": [
+     "Up to 20 m²",
+     "20–40 m²",
+     "Over 40 m²"
+    ]
+   },
+   "ru": {
+    "hTitle": "Терраса, готовая к лету",
+    "sizes": [
+     "До 20 м²",
+     "20–40 м²",
+     "Более 40 м²"
+    ]
+   }
+  },
+  "svc": {
+   "et": [
+    [
+     "Puitterrass",
+     "Terrass koos aluse, laudise ja servadega.",
+     "1900",
+     "3–7 päeva"
+    ],
+    [
+     "Terrass ümber maja",
+     "Mitmest küljest terrass, ka kaldus krundile.",
+     "3900",
+     "1–2 nädalat"
+    ],
+    [
+     "Trepid ja astmed",
+     "Laiad astmed ja trepid terrassi külge.",
+     "490",
+     "1–3 päeva"
+    ],
+    [
+     "Vana terrassi uuendamine",
+     "Pehkinud laudade vahetus ja tugevdamine.",
+     "690",
+     "2–4 päeva"
+    ],
+    [
+     "Õlitamine ja hooldus",
+     "Puhastus ja õlitamine, et puit kestaks.",
+     "290",
+     "1–2 päeva"
+    ],
+    [
+     "Piirded ja varjualused",
+     "Piirded, varjualused ja aiaehitised.",
+     "890",
+     "2–6 päeva"
+    ]
+   ],
+   "en": [
+    [
+     "Timber terrace",
+     "A terrace with base, boards and edging.",
+     "1900",
+     "3–7 days"
+    ],
+    [
+     "Wrap-around terrace",
+     "A terrace on several sides, also on a slope.",
+     "3900",
+     "1–2 weeks"
+    ],
+    [
+     "Steps and stairs",
+     "Wide steps and stairs joined to the terrace.",
+     "490",
+     "1–3 days"
+    ],
+    [
+     "Terrace repair",
+     "Rotten boards replaced and the base made solid.",
+     "690",
+     "2–4 days"
+    ],
+    [
+     "Oiling and care",
+     "Cleaning and oiling so the wood lasts.",
+     "290",
+     "1–2 days"
+    ],
+    [
+     "Railings and shelters",
+     "Railings, shelters and garden structures.",
+     "890",
+     "2–6 days"
+    ]
+   ],
+   "ru": [
+    [
+     "Деревянная терраса",
+     "Терраса с основанием, доской и краями.",
+     "1900",
+     "3–7 дн."
+    ],
+    [
+     "Терраса вокруг дома",
+     "Терраса с нескольких сторон, и на склоне.",
+     "3900",
+     "1–2 нед."
+    ],
+    [
+     "Ступени и лестницы",
+     "Широкие ступени и лестницы к террасе.",
+     "490",
+     "1–3 дн."
+    ],
+    [
+     "Ремонт старой террасы",
+     "Замена гнилых досок и усиление основания.",
+     "690",
+     "2–4 дн."
+    ],
+    [
+     "Масло и уход",
+     "Очистка и масло, чтобы дерево служило дольше.",
+     "290",
+     "1–2 дн."
+    ],
+    [
+     "Ограждения и навесы",
+     "Ограждения, навесы и садовые постройки.",
+     "890",
+     "2–6 дн."
+    ]
+   ]
+  },
+  "photos": [
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb76x1hHXboSHbIIOehLcrr8De8qLEU3tsJJW1_C5e6sZoRWLkAE0ENUeRFvNCfaoRgn6fcONGVZ_l6XadXUEkWwJ-cCJNJp6PWfValwN6UR_GstlqcVVls8xYZswCK0uddYiVM9",
+    "alt": {
+     "et": "Terrass palkmaja ees",
+     "en": "A terrace in front of a log house",
+     "ru": "Терраса перед деревянным домом"
+    }
+   },
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4mcjqRH0k-Co4apQ9yf4j2ZiNGs355ncXIBe7sN_dHVYdDL2gjkFyTCoOUW1dH8U1YU2MpixQNhgjAnJMtePM8fGX6WD5nr6Z95y_rfrWlcuUtCgnvEx1MLsQyrs6FdQhk_SIt",
+    "alt": {
+     "et": "Astmetega terrass kollase maja taga",
+     "en": "A stepped terrace behind a yellow house",
+     "ru": "Терраса со ступенями за жёлтым домом"
+    }
+   },
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5O3BEIdgORWI2SPGPpeZaO4bdIXc8-raxuOGwjIllJnfau5_k9gzu4I56W2cnVp-dlY0KEKX5INvfmn4eGtl3XX79ZAvOdok69tshKYbjCTxuJjj12VChMiPYx1Wdaxh2gtDg",
+    "alt": {
+     "et": "Terrass ümber palkmaja",
+     "en": "A terrace around a log house",
+     "ru": "Терраса вокруг деревянного дома"
+    }
+   },
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6whUp4XsIOJfeXbwdTbyWH7sicGmqxtbrG-OFJg4uVENWa3FSGD-VcNYcAVqp7W1IiPXCwAsa1Jx4yueLuqBKskioBS_xHbOQwcaumsvjHOF9fbOsNPgjnPacLR1wpG79JfPA",
+    "alt": {
+     "et": "Postidel terrass maja küljel",
+     "en": "A raised terrace at the side of the house",
+     "ru": "Терраса на опорах сбоку дома"
+    }
+   },
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4ktBDdqTFrojWX98e815dzNi8s6jY16QQn-f4DyrdBrWf1scFcerRAM3CKdg6aoYLkuzs9IqZXrYW9-uOTyIK0iOBBIPyFOSszbghZAWB_Z1pc8IvNRE4bLSHJY4RuCTqye_YqXA",
+    "alt": {
+     "et": "Terrass kaldus krundil",
+     "en": "A terrace on sloping ground",
+     "ru": "Терраса на склоне"
+    }
+   }
+  ]
+ },
+ "demos/plaatija/index.html": {
+  "name": "Plaatija.ee",
+  "short": "Plaatija.ee",
+  "city": {
+   "et": "Tartus ja Lõuna-Eestis",
+   "en": "in Tartu and South Estonia",
+   "ru": "в Тарту и Южной Эстонии"
+  },
+  "phone": "+372 5560 0877",
+  "email": "kiri@plaatija.ee",
+  "address": "Nurme tn 42, 50304 Tartu",
+  "hours": {
+   "et": "E–R 9–17",
+   "en": "Mon–Fri 9–17",
+   "ru": "Пн–Пт 9–17"
+  },
+  "rating": 5.0,
+  "lang": "et",
+  "demo": "real",
+  "niche": "build",
+  "skipHolidays": true,
+  "open": {
+   "1": [
+    9,
+    17
+   ],
+   "2": [
+    9,
+    17
+   ],
+   "3": [
+    9,
+    17
+   ],
+   "4": [
+    9,
+    17
+   ],
+   "5": [
+    9,
+    17
+   ]
+  },
+  "paint": [
+   "#2f5d50",
+   "#4d8b79",
+   "#14231f"
+  ],
+  "theme": "light",
+  "lead": {
+   "et": "Plaatimistööd, looduskivi, vannitoad ja saunad Tartus ja Lõuna-Eestis.",
+   "en": "Tiling, natural stone, bathrooms and saunas in Tartu and South Estonia.",
+   "ru": "Плитка, натуральный камень, ванные и сауны в Тарту и Южной Эстонии."
+  },
+  "t": {
+   "et": {
+    "hTitle": "Plaat paigas, muster täpne"
+   },
+   "en": {
+    "hTitle": "Every tile in line"
+   },
+   "ru": {
+    "hTitle": "Плитка ровно, узор точно"
+   }
+  },
+  "svc": {
+   "et": [
+    [
+     "Põrandate plaatimine",
+     "Põranda ettevalmistus, plaatimine ja vuukimine.",
+     "590",
+     "2–5 päeva"
+    ],
+    [
+     "Seinte plaatimine",
+     "Köök, vannituba ja dušinurk, ka mustriga plaat.",
+     "490",
+     "2–5 päeva"
+    ],
+    [
+     "Looduskivi paigaldus",
+     "Teerajad, terrassid ja põrandad looduskivist.",
+     "990",
+     "1–2 nädalat"
+    ],
+    [
+     "Vannitoa ehitus",
+     "Hüdroisolatsioon, plaatimine ja viimistlus.",
+     "2900",
+     "2–3 nädalat"
+    ],
+    [
+     "Sauna ehitus",
+     "Leiliruum ja pesuruum ühe meeskonnaga.",
+     "3900",
+     "2–4 nädalat"
+    ],
+    [
+     "Viimistlustööd",
+     "Pahteldus, värvimine ja lõppviimistlus.",
+     "390",
+     "2–6 päeva"
+    ]
+   ],
+   "en": [
+    [
+     "Floor tiling",
+     "Floor preparation, tiling and grouting.",
+     "590",
+     "2–5 days"
+    ],
+    [
+     "Wall tiling",
+     "Kitchen, bathroom and shower, patterned tiles too.",
+     "490",
+     "2–5 days"
+    ],
+    [
+     "Natural stone",
+     "Paths, terraces and floors in natural stone.",
+     "990",
+     "1–2 weeks"
+    ],
+    [
+     "Bathrooms",
+     "Waterproofing, tiling and finishing.",
+     "2900",
+     "2–3 weeks"
+    ],
+    [
+     "Saunas",
+     "Steam room and washroom by one team.",
+     "3900",
+     "2–4 weeks"
+    ],
+    [
+     "Finishing",
+     "Filling, painting and final finish.",
+     "390",
+     "2–6 days"
+    ]
+   ],
+   "ru": [
+    [
+     "Плитка на пол",
+     "Подготовка пола, укладка и затирка.",
+     "590",
+     "2–5 дн."
+    ],
+    [
+     "Плитка на стены",
+     "Кухня, ванная и душ, также узорная плитка.",
+     "490",
+     "2–5 дн."
+    ],
+    [
+     "Натуральный камень",
+     "Дорожки, террасы и полы из натурального камня.",
+     "990",
+     "1–2 нед."
+    ],
+    [
+     "Ванные комнаты",
+     "Гидроизоляция, плитка и отделка.",
+     "2900",
+     "2–3 нед."
+    ],
+    [
+     "Сауны",
+     "Парная и душевая одной командой.",
+     "3900",
+     "2–4 нед."
+    ],
+    [
+     "Отделочные работы",
+     "Шпаклёвка, покраска и финишная отделка.",
+     "390",
+     "2–6 дн."
+    ]
+   ]
+  },
+  "ratingCount": 2,
+  "photos": [
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5YdvsZSB-7Evgli7udtP1wDFLpT2wQS-GpDBouq0y9NU5hA1Nn-ZQrg16WPSAidR77Advs96TjOhDRptmkP-Y80YDryp-2D5NGGJPkED6dTitrzXy_YqBDzG0h42Yb3RAxTJTcng",
+    "alt": {
+     "et": "Mustriga plaatpõrand esikus",
+     "en": "A patterned tile floor in a hallway",
+     "ru": "Узорная плитка в прихожей"
+    }
+   },
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7mTfWtpEO1ot6xLbtaBq8mealwlI1IHgvttXW54dhZkS3Yf7oxeKwIyBgQgHg47wKB6KdVgfI48hBPaJ5PbdAFwC24kiYIu1bJRamU9R7VNdPrhwUBXhEgol_YnNXxG9s62Zks",
+    "alt": {
+     "et": "Looduskivist aiatee",
+     "en": "A natural stone garden path",
+     "ru": "Садовая дорожка из камня"
+    }
+   },
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4hXlSY0NX1BtEcORlVFBvJG64A9W1kyYq8c0qkm3mu8IzU2i12FcX-WB2w2tELZwc9Pi9iak9nTlyGHS4KN4HZJy-5oPLOzbO0153tLPf53mrj5pnwrsCW8qL0tinIsLc1fn8G",
+    "alt": {
+     "et": "Reljeefse plaadiga dušinurk",
+     "en": "A shower with textured tiles",
+     "ru": "Душ с рельефной плиткой"
+    }
+   },
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7jldoA3uUUOAwh4k4e7KliTe_Sbq2NuZGk7D6wLUW7lTuhpfDNdhwgJElf5ACSjGrJdHltTtuuax7CfgWPxzO3CumxdzRSZOQzR42JdxtRXIp13y_sEjXChIBMTMpvExWmIwql1g",
+    "alt": {
+     "et": "Esik plaatpõranda ja valgustatud trepiga",
+     "en": "A hallway with tiled floor and lit stairs",
+     "ru": "Прихожая с плиткой и лестницей"
+    }
+   },
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5p6coapj2QX7z-CzwWoLLVFVd_2pTkc5IB4GXSMTMls4fqQw7wVmPZzTHymY91f65VQmls7RPAY36Jds9ztmNPTipNgsVAoeJCqHN-QG6q7rZjU38LR6b3PwGHXNtXWpOBPVs",
+    "alt": {
+     "et": "Heledast kivist terrass",
+     "en": "A pale stone terrace",
+     "ru": "Терраса из светлого камня"
+    }
+   },
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5mjFWjtch20njwmqYMhhI6NM_TKFF0KsTqPBXeEIngTjaLW1Yc_GbXaVpji486gBH9YpkiY8arWp2qx9Kt6SOuU_Z43-NQdGLIiySN-dAJEhE3N2KNzIM49A8crR9Ou20KgfE0jg",
+    "alt": {
+     "et": "Kasvuhoone ümbrus looduskivist",
+     "en": "Stonework around a greenhouse",
+     "ru": "Камень вокруг теплицы"
+    }
+   }
+  ]
+ },
+ "demos/pottser/index.html": {
+  "name": "Pottser OÜ",
+  "short": "Pottser",
+  "city": {
+   "et": "Tartus ja Lõuna-Eestis",
+   "en": "in Tartu and South Estonia",
+   "ru": "в Тарту и Южной Эстонии"
+  },
+  "phone": "+372 5629 7521",
+  "email": "",
+  "address": "Leevikese tn 2a, 50413 Tartu",
+  "hours": {
+   "et": "Helista ja lepi aeg kokku",
+   "en": "Call to agree a time",
+   "ru": "Позвоните и договоритесь о времени"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "real",
+  "niche": "build",
+  "skipHolidays": true,
+  "open": {
+   "1": [
+    9,
+    17
+   ],
+   "2": [
+    9,
+    17
+   ],
+   "3": [
+    9,
+    17
+   ],
+   "4": [
+    9,
+    17
+   ],
+   "5": [
+    9,
+    17
+   ]
+  },
+  "paint": [
+   "#b23a1e",
+   "#dc6b3f",
+   "#26130d"
+  ],
+  "theme": "light",
+  "lead": {
+   "et": "Ahjud, kaminad, pliidid ja korstnad Tartus ja Lõuna-Eestis.",
+   "en": "Stoves, fireplaces, wood cookers and chimneys in Tartu and South Estonia.",
+   "ru": "Печи, камины, плиты и дымоходы в Тарту и Южной Эстонии."
+  },
+  "t": {
+   "et": {
+    "hTitle": "Soe kodu algab ahjust",
+    "sizes": [
+     "Väike",
+     "Keskmine",
+     "Suur"
+    ]
+   },
+   "en": {
+    "hTitle": "A warm home starts with the stove",
+    "sizes": [
+     "Small",
+     "Medium",
+     "Large"
+    ]
+   },
+   "ru": {
+    "hTitle": "Тёплый дом начинается с печи",
+    "sizes": [
+     "Малый",
+     "Средний",
+     "Большой"
+    ]
+   }
+  },
+  "svc": {
+   "et": [
+    [
+     "Ahju ehitus",
+     "Tellisahi või krohvitud ahi, sinu kodu järgi.",
+     "2900",
+     "1–2 nädalat"
+    ],
+    [
+     "Kamina ehitus",
+     "Südamikuga kamin koos viimistlusega.",
+     "2500",
+     "1–2 nädalat"
+    ],
+    [
+     "Pliit ja soemüür",
+     "Puupliit soemüüri või lesoga.",
+     "1900",
+     "1–2 nädalat"
+    ],
+    [
+     "Korstnad",
+     "Uue korstna ladumine ja vana parandamine.",
+     "1500",
+     "3–7 päeva"
+    ],
+    [
+     "Vana ahju taastamine",
+     "Ümarahjud, vuugid, uksed ja siseosad.",
+     "690",
+     "2–5 päeva"
+    ],
+    [
+     "Remont ja tihendamine",
+     "Pragude parandus ja uste vahetus.",
+     "190",
+     "1–2 päeva"
+    ]
+   ],
+   "en": [
+    [
+     "Heating stoves",
+     "A brick or plastered stove to suit your home.",
+     "2900",
+     "1–2 weeks"
+    ],
+    [
+     "Fireplaces",
+     "A fireplace with insert, fully finished.",
+     "2500",
+     "1–2 weeks"
+    ],
+    [
+     "Cookers and heating walls",
+     "A wood cooker with a heating wall or bench.",
+     "1900",
+     "1–2 weeks"
+    ],
+    [
+     "Chimneys",
+     "New chimneys built and old ones repaired.",
+     "1500",
+     "3–7 days"
+    ],
+    [
+     "Stove restoration",
+     "Round stoves, joints, doors and inner parts.",
+     "690",
+     "2–5 days"
+    ],
+    [
+     "Repairs and sealing",
+     "Cracks repaired and doors replaced.",
+     "190",
+     "1–2 days"
+    ]
+   ],
+   "ru": [
+    [
+     "Печи",
+     "Кирпичная или оштукатуренная печь под ваш дом.",
+     "2900",
+     "1–2 нед."
+    ],
+    [
+     "Камины",
+     "Камин с топкой и отделкой.",
+     "2500",
+     "1–2 нед."
+    ],
+    [
+     "Плиты и тёплые стенки",
+     "Дровяная плита с тёплой стенкой или лежанкой.",
+     "1900",
+     "1–2 нед."
+    ],
+    [
+     "Дымоходы",
+     "Кладка новых и ремонт старых дымоходов.",
+     "1500",
+     "3–7 дн."
+    ],
+    [
+     "Восстановление печей",
+     "Круглые печи, швы, дверцы и внутренние части.",
+     "690",
+     "2–5 дн."
+    ],
+    [
+     "Ремонт",
+     "Заделка трещин и замена дверец.",
+     "190",
+     "1–2 дн."
+    ]
+   ]
+  },
+  "photos": [
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7yQeZSchtVe2OVzDziPDfo1WfNaXiA6lRnZRp_V2HW089NiQV0YAtyIAnaoprGNFa8rSmuHOJO-kAoFJsAQdqU2ZmB1lVR6gI90LpHs4QvhJEMNALYWobl2MH9cNrpUn5ynEZ3zA",
+    "alt": {
+     "et": "Tellisahi ja soojapink palkmajas",
+     "en": "A brick stove and warm bench in a log house",
+     "ru": "Кирпичная печь и лежанка в деревянном доме"
+    }
+   },
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb74v-_YLcpijecZruJ1lLqeXiLkLajnUqvdFGw_OYNaC1t342nE2dPKQkea4Wv9wILWregJMuvxOSsbouZQ8pzcXDP7Jr_IUnqghGGYL7gD6PO0JVBEtSWNVkM6vJ4CHJaaHCKkCw",
+    "alt": {
+     "et": "Krohvitud ahi, tuli sees",
+     "en": "A plastered stove with the fire lit",
+     "ru": "Оштукатуренная печь с огнём"
+    }
+   },
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5wVuvjh1LGDN_zaVzkuPzux_suHtDJk8SG-_Hl2YdeYtGSj2goDHZ45A9uHrsvaZNrCIJKGuUsn01RbOC0mM3v9sv3UGLLFIf1-B3WIOmKmuMJkAkk1ColFyCuYSUqFHfH8IKj0w",
+    "alt": {
+     "et": "Valge nurgakamin",
+     "en": "A white corner fireplace",
+     "ru": "Белый угловой камин"
+    }
+   },
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5A4Jm83u9w543d1Sf6DjPPUnRBEtrrEryiTAMQelM8gDO3O323F0V-JFNoa5RJrtRZ2H6RAZI-MA0v8X_3fy6M9hiwvb39WTZXnw0uObtLstiF4VhoAQLElrEo0UjBS0_ZC2zZ",
+    "alt": {
+     "et": "Tellistest puupliit soemüüriga",
+     "en": "A brick wood cooker with heating wall",
+     "ru": "Кирпичная плита с тёплой стенкой"
+    }
+   },
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7HDPpbndaqjM9bFePG7zUZAeGX62WnWyJm-EYm_pXdvazr9NhNmgkbjS5kNqRlJv7_4FSwuLsp4QkcYakKocYQIPbiZZWNYVf0wuRzgAh6T8QOXvDKVDeFtgpF5uhTmOijv4sa",
+    "alt": {
+     "et": "Uus tellistest korsten",
+     "en": "A new brick chimney",
+     "ru": "Новый кирпичный дымоход"
+    }
+   },
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb53L99AE3ibWZTgygR3RkoiX4vGe2etiRDFucn_-8TfkO_r-lu_cjCZ8iuVxHhCiS7Z649pPe08FmGaDnt8_gWykZ4NVg7LnufYgZJpmFE2nPWrXkQJnF1vAmALvyZdSGSKjlgGSw",
+    "alt": {
+     "et": "Valge ümarahi",
+     "en": "A white round stove",
+     "ru": "Белая круглая печь"
+    }
+   },
+   {
+    "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7Mi9KnS2HinWwD3WzKaTnVYcWz2SViNOI6vJoUL5c1l52IVo4xTiwr04dquUYr3VB9tg2dUQfPRZ4KGyLdHjvDJHhUXFvOBI-Z_airqUuJTjh01H4V3FcoARfJWxmytmePpNM",
+    "alt": {
+     "et": "Punasest tellisest ahi",
+     "en": "A red brick stove",
+     "ru": "Печь из красного кирпича"
+    }
+   }
+  ]
+ },
+ "demos/katusekass/index.html": {
+  "name": "Katusekass OÜ",
+  "short": "Katusekass",
+  "city": {
+   "et": "Põlvamaal ja Lõuna-Eestis",
+   "en": "in Põlva County and South Estonia",
+   "ru": "в Пылвамаа и Южной Эстонии"
+  },
+  "phone": "+372 5866 6388",
+  "email": "",
+  "address": "Keskuse tee 11, Himmaste, Põlvamaa",
+  "hours": {
+   "et": "E–R 9–17",
+   "en": "Mon–Fri 9–17",
+   "ru": "Пн–Пт 9–17"
+  },
+  "rating": 4.5,
+  "lang": "et",
+  "demo": "real",
+  "niche": "build",
+  "skipHolidays": true,
+  "open": {
+   "1": [
+    9,
+    17
+   ],
+   "2": [
+    9,
+    17
+   ],
+   "3": [
+    9,
+    17
+   ],
+   "4": [
+    9,
+    17
+   ],
+   "5": [
+    9,
+    17
+   ]
+  },
+  "paint": [
+   "#1f4e79",
+   "#3b82c4",
+   "#0f1c28"
+  ],
+  "theme": "light",
+  "lead": {
+   "et": "Katusetööd Põlvamaal ja mujal Lõuna-Eestis: vahetus, parandus, plekk ja kivi.",
+   "en": "Roofing in Põlva County and South Estonia: replacement, repair, metal and tile.",
+   "ru": "Кровельные работы в Пылвамаа и Южной Эстонии: замена, ремонт, металл и черепица."
+  },
+  "t": {
+   "et": {
+    "hTitle": "Katus, mis peab vett",
+    "sizes": [
+     "Kuni 100 m²",
+     "100–200 m²",
+     "Üle 200 m²"
+    ]
+   },
+   "en": {
+    "hTitle": "A roof that keeps water out",
+    "sizes": [
+     "Up to 100 m²",
+     "100–200 m²",
+     "Over 200 m²"
+    ]
+   },
+   "ru": {
+    "hTitle": "Крыша, которая не течёт",
+    "sizes": [
+     "До 100 м²",
+     "100–200 м²",
+     "Более 200 м²"
+    ]
+   }
+  },
+  "svc": {
+   "et": [
+    [
+     "Katuse vahetus",
+     "Vana katuse eemaldus ja uus kate võtmed kätte.",
+     "5900",
+     "1–3 nädalat"
+    ],
+    [
+     "Plekk-katused",
+     "Valtsplekk ja profiilplekk koos liitekohtadega.",
+     "4900",
+     "1–2 nädalat"
+    ],
+    [
+     "Kivikatused",
+     "Katusekivide paigaldus ja vahetus.",
+     "6900",
+     "1–3 nädalat"
+    ],
+    [
+     "Katuse parandus",
+     "Lekete leidmine ja kiire parandus.",
+     "190",
+     "1–3 päeva"
+    ],
+    [
+     "Vihmaveesüsteemid",
+     "Rennid, torud ja lumetõkked.",
+     "490",
+     "1–3 päeva"
+    ],
+    [
+     "Katuse soojustus",
+     "Aluskate, soojustus ja tuulutus.",
+     "1900",
+     "3–7 päeva"
+    ]
+   ],
+   "en": [
+    [
+     "Roof replacement",
+     "Old roof removed and a new one fitted, turnkey.",
+     "5900",
+     "1–3 weeks"
+    ],
+    [
+     "Metal roofs",
+     "Standing seam and profiled sheet, flashings included.",
+     "4900",
+     "1–2 weeks"
+    ],
+    [
+     "Tiled roofs",
+     "Roof tiles laid and replaced.",
+     "6900",
+     "1–3 weeks"
+    ],
+    [
+     "Roof repair",
+     "Finding leaks and fixing them fast.",
+     "190",
+     "1–3 days"
+    ],
+    [
+     "Gutters",
+     "Gutters, downpipes and snow guards.",
+     "490",
+     "1–3 days"
+    ],
+    [
+     "Roof insulation",
+     "Underlay, insulation and ventilation.",
+     "1900",
+     "3–7 days"
+    ]
+   ],
+   "ru": [
+    [
+     "Замена крыши",
+     "Снятие старой и монтаж новой крыши под ключ.",
+     "5900",
+     "1–3 нед."
+    ],
+    [
+     "Металлические крыши",
+     "Фальц и профлист с примыканиями.",
+     "4900",
+     "1–2 нед."
+    ],
+    [
+     "Черепичные крыши",
+     "Укладка и замена черепицы.",
+     "6900",
+     "1–3 нед."
+    ],
+    [
+     "Ремонт крыши",
+     "Поиск протечек и быстрый ремонт.",
+     "190",
+     "1–3 дн."
+    ],
+    [
+     "Водостоки",
+     "Желоба, трубы и снегозадержатели.",
+     "490",
+     "1–3 дн."
+    ],
+    [
+     "Утепление крыши",
+     "Подкладка, утепление и вентиляция.",
+     "1900",
+     "3–7 дн."
+    ]
+   ]
+  },
+  "ratingCount": 2,
+  "stock": [
+   {
+    "id": "photo-1763665814538-8ba04597286c",
+    "alt": {
+     "et": "Katusekivide paigaldus",
+     "en": "Laying roof tiles",
+     "ru": "Укладка черепицы"
+    }
+   },
+   {
+    "id": "photo-1779941373840-a93f6e0d5db0",
+    "alt": {
+     "et": "Valtsplekk-katus",
+     "en": "A standing seam metal roof",
+     "ru": "Фальцевая крыша"
+    }
+   },
+   {
+    "id": "photo-1534073804884-d80017c6a5ba",
+    "alt": {
+     "et": "Kivikatus",
+     "en": "A tiled roof",
+     "ru": "Черепичная крыша"
+    }
+   },
+   {
+    "id": "photo-1635424824849-1b09bdcc55b1",
+    "alt": {
+     "et": "Töö katusel turvaköiega",
+     "en": "Roof work with a safety rope",
+     "ru": "Работа на крыше со страховкой"
+    }
+   },
+   {
+    "id": "photo-1672269012288-3a4b18eb949e",
+    "alt": {
+     "et": "Roheline plekk-katus",
+     "en": "A green metal roof",
+     "ru": "Зелёная металлическая крыша"
+    }
+   },
+   {
+    "id": "photo-1678694180534-974017792a3e",
+    "alt": {
+     "et": "Tume katus päikese käes",
+     "en": "A dark roof in the sun",
+     "ru": "Тёмная крыша на солнце"
+    }
+   }
+  ]
+ },
+ "demos/fassole/index.html": {
+  "name": "Fassole",
+  "short": "Fassole",
+  "city": {
+   "et": "Tartus ja Tartumaal",
+   "en": "in Tartu and Tartu County",
+   "ru": "в Тарту и Тартумаа"
+  },
+  "phone": "+372 514 3553",
+  "email": "",
+  "address": "Riia tn 130, Tartu",
+  "hours": {
+   "et": "E–R 8–18",
+   "en": "Mon–Fri 8–18",
+   "ru": "Пн–Пт 8–18"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "real",
+  "niche": "build",
+  "skipHolidays": true,
+  "open": {
+   "1": [
+    8,
+    18
+   ],
+   "2": [
+    8,
+    18
+   ],
+   "3": [
+    8,
+    18
+   ],
+   "4": [
+    8,
+    18
+   ],
+   "5": [
+    8,
+    18
+   ]
+  },
+  "paint": [
+   "#1d4ed8",
+   "#60a5fa",
+   "#111827"
+  ],
+  "theme": "light",
+  "lead": {
+   "et": "Maalri- ja viimistlustööd Tartus ja Tartumaal. Vali töö, vaata hinda ja broneeri ülevaatus.",
+   "en": "Painting and finishing in Tartu and Tartu County. Pick a job, see the price and book a visit.",
+   "ru": "Малярные и отделочные работы в Тарту и Тартумаа. Выберите работу и запишитесь на осмотр."
+  },
+  "t": {
+   "et": {
+    "hTitle": "Puhas värv, sirged seinad"
+   },
+   "en": {
+    "hTitle": "Clean paint, straight walls"
+   },
+   "ru": {
+    "hTitle": "Чистый цвет, ровные стены"
+   }
+  },
+  "svc": {
+   "et": [
+    [
+     "Seinte ja lagede värvimine",
+     "Krunt ja kaks kihti värvi, põrandad kaetud.",
+     "290",
+     "1–3 päeva"
+    ],
+    [
+     "Pahteldus ja lihvimine",
+     "Sirged ja siledad seinad enne värvi.",
+     "390",
+     "2–4 päeva"
+    ],
+    [
+     "Fassaadi värvimine",
+     "Pesu, krunt ja värv, puit või krohv.",
+     "1900",
+     "1–2 nädalat"
+    ],
+    [
+     "Tapeedi paigaldus",
+     "Vana tapeedi eemaldus ja uue paigaldus.",
+     "290",
+     "1–3 päeva"
+    ],
+    [
+     "Uste ja akende värvimine",
+     "Lihvimine, krunt ja vastupidav värv.",
+     "190",
+     "1–3 päeva"
+    ],
+    [
+     "Korteri siseviimistlus",
+     "Kõik seinad ja laed korraga valmis.",
+     "1900",
+     "1–2 nädalat"
+    ]
+   ],
+   "en": [
+    [
+     "Walls and ceilings",
+     "Primer and two coats, floors covered.",
+     "290",
+     "1–3 days"
+    ],
+    [
+     "Filling and sanding",
+     "Straight, smooth walls before painting.",
+     "390",
+     "2–4 days"
+    ],
+    [
+     "Facade painting",
+     "Wash, primer and paint for timber or render.",
+     "1900",
+     "1–2 weeks"
+    ],
+    [
+     "Wallpapering",
+     "Old wallpaper removed and new hung.",
+     "290",
+     "1–3 days"
+    ],
+    [
+     "Doors and windows",
+     "Sanding, primer and hard-wearing paint.",
+     "190",
+     "1–3 days"
+    ],
+    [
+     "Whole flat finishing",
+     "Every wall and ceiling done in one go.",
+     "1900",
+     "1–2 weeks"
+    ]
+   ],
+   "ru": [
+    [
+     "Покраска стен и потолков",
+     "Грунт и два слоя краски, полы укрыты.",
+     "290",
+     "1–3 дн."
+    ],
+    [
+     "Шпаклёвка и шлифовка",
+     "Ровные и гладкие стены перед покраской.",
+     "390",
+     "2–4 дн."
+    ],
+    [
+     "Покраска фасада",
+     "Мойка, грунт и краска, дерево или штукатурка.",
+     "1900",
+     "1–2 нед."
+    ],
+    [
+     "Поклейка обоев",
+     "Снятие старых и поклейка новых обоев.",
+     "290",
+     "1–3 дн."
+    ],
+    [
+     "Покраска дверей и окон",
+     "Шлифовка, грунт и стойкая краска.",
+     "190",
+     "1–3 дн."
+    ],
+    [
+     "Отделка квартиры",
+     "Все стены и потолки за один раз.",
+     "1900",
+     "1–2 нед."
+    ]
+   ]
+  },
+  "stock": [
+   {
+    "id": "photo-1562259949-e8e7689d7828",
+    "alt": {
+     "et": "Seina värvimine rulliga",
+     "en": "Painting a wall with a roller",
+     "ru": "Покраска стены валиком"
+    }
+   },
+   {
+    "id": "photo-1554995207-c18c203602cb",
+    "alt": {
+     "et": "Värvitud elutuba",
+     "en": "A painted living room",
+     "ru": "Покрашенная гостиная"
+    }
+   },
+   {
+    "id": "photo-1768839725085-829e6ac7ac26",
+    "alt": {
+     "et": "Seina pahteldamine",
+     "en": "Filling a wall",
+     "ru": "Шпаклёвка стены"
+    }
+   },
+   {
+    "id": "photo-1693985120993-e9b203ce7631",
+    "alt": {
+     "et": "Valge värvi pealekandmine",
+     "en": "Applying white paint",
+     "ru": "Нанесение белой краски"
+    }
+   },
+   {
+    "id": "photo-1613844044163-1ad2f2d0b152",
+    "alt": {
+     "et": "Fassaadi värvimine",
+     "en": "Painting a facade",
+     "ru": "Покраска фасада"
+    }
+   },
+   {
+    "id": "photo-1599619585752-c3edb42a414c",
+    "alt": {
+     "et": "Värvirull ja värv",
+     "en": "A paint roller and paint",
+     "ru": "Валик и краска"
+    }
+   }
+  ]
+ },
+ "demos/tamex/index.html": {
+  "name": "Tamex OÜ",
+  "short": "Tamex",
+  "city": {
+   "et": "Põlvas ja Lõuna-Eestis",
+   "en": "in Põlva and South Estonia",
+   "ru": "в Пылва и Южной Эстонии"
+  },
+  "phone": "+372 5554 4248",
+  "email": "",
+  "address": "Põlva",
+  "hours": {
+   "et": "Helista ja lepi aeg kokku",
+   "en": "Call to agree a time",
+   "ru": "Позвоните и договоритесь о времени"
+  },
+  "rating": 5.0,
+  "lang": "et",
+  "demo": "real",
+  "niche": "build",
+  "skipHolidays": true,
+  "open": {
+   "1": [
+    9,
+    17
+   ],
+   "2": [
+    9,
+    17
+   ],
+   "3": [
+    9,
+    17
+   ],
+   "4": [
+    9,
+    17
+   ],
+   "5": [
+    9,
+    17
+   ]
+  },
+  "paint": [
+   "#334155",
+   "#64748b",
+   "#0f172a"
+  ],
+  "theme": "light",
+  "lead": {
+   "et": "Üldehitus Põlvas ja Lõuna-Eestis: vundamendid, hooned, katused, fassaadid ja renoveerimine.",
+   "en": "General building in Põlva and South Estonia: foundations, buildings, roofs, facades and renovation.",
+   "ru": "Общестроительные работы в Пылва и Южной Эстонии: фундаменты, здания, крыши, фасады и реновация."
+  },
+  "t": {
+   "et": {
+    "hTitle": "Üldehitus algusest lõpuni",
+    "sizes": [
+     "Kuni 100 m²",
+     "100–200 m²",
+     "Üle 200 m²"
+    ]
+   },
+   "en": {
+    "hTitle": "Building work, start to finish",
+    "sizes": [
+     "Up to 100 m²",
+     "100–200 m²",
+     "Over 200 m²"
+    ]
+   },
+   "ru": {
+    "hTitle": "Стройка от начала до конца",
+    "sizes": [
+     "До 100 м²",
+     "100–200 м²",
+     "Более 200 м²"
+    ]
+   }
+  },
+  "svc": {
+   "et": [
+    [
+     "Vundamendid ja betoonitööd",
+     "Lint- ja plaatvundamendid ning põrandad.",
+     "3900",
+     "1–3 nädalat"
+    ],
+    [
+     "Hoone ehitus",
+     "Eramu või ärihoone vundamendist katuseni.",
+     "49000",
+     "4–9 kuud"
+    ],
+    [
+     "Katusetööd",
+     "Uus katus või vana vahetus.",
+     "5900",
+     "1–3 nädalat"
+    ],
+    [
+     "Fassaaditööd",
+     "Soojustus, laudis ja viimistlus.",
+     "4900",
+     "1–4 nädalat"
+    ],
+    [
+     "Siseviimistlus",
+     "Seinad, laed ja põrandad.",
+     "1900",
+     "1–4 nädalat"
+    ],
+    [
+     "Renoveerimine",
+     "Vana maja või korteri täisremont.",
+     "9900",
+     "1–3 kuud"
+    ]
+   ],
+   "en": [
+    [
+     "Foundations and concrete",
+     "Strip and slab foundations and floors.",
+     "3900",
+     "1–3 weeks"
+    ],
+    [
+     "New buildings",
+     "A house or commercial building, foundation to roof.",
+     "49000",
+     "4–9 months"
+    ],
+    [
+     "Roofing",
+     "A new roof or a replacement.",
+     "5900",
+     "1–3 weeks"
+    ],
+    [
+     "Facades",
+     "Insulation, cladding and finishing.",
+     "4900",
+     "1–4 weeks"
+    ],
+    [
+     "Interior finishing",
+     "Walls, ceilings and floors.",
+     "1900",
+     "1–4 weeks"
+    ],
+    [
+     "Renovation",
+     "Full renovation of a house or flat.",
+     "9900",
+     "1–3 months"
+    ]
+   ],
+   "ru": [
+    [
+     "Фундаменты и бетон",
+     "Ленточные и плитные фундаменты, полы.",
+     "3900",
+     "1–3 нед."
+    ],
+    [
+     "Строительство зданий",
+     "Дом или коммерческое здание под крышу.",
+     "49000",
+     "4–9 мес."
+    ],
+    [
+     "Кровельные работы",
+     "Новая крыша или замена старой.",
+     "5900",
+     "1–3 нед."
+    ],
+    [
+     "Фасадные работы",
+     "Утепление, обшивка и отделка.",
+     "4900",
+     "1–4 нед."
+    ],
+    [
+     "Внутренняя отделка",
+     "Стены, потолки и полы.",
+     "1900",
+     "1–4 нед."
+    ],
+    [
+     "Реновация",
+     "Полный ремонт дома или квартиры.",
+     "9900",
+     "1–3 мес."
+    ]
+   ]
+  },
+  "ratingCount": 2,
+  "stock": [
+   {
+    "id": "photo-1587582423116-ec07293f0395",
+    "alt": {
+     "et": "Puitkarkassi ehitus",
+     "en": "Building a timber frame",
+     "ru": "Строительство каркаса"
+    }
+   },
+   {
+    "id": "photo-1785585508606-36e0b82f4887",
+    "alt": {
+     "et": "Puitkarkass",
+     "en": "A timber frame",
+     "ru": "Деревянный каркас"
+    }
+   },
+   {
+    "id": "photo-1763665814538-8ba04597286c",
+    "alt": {
+     "et": "Katuse ehitus",
+     "en": "Building a roof",
+     "ru": "Строительство крыши"
+    }
+   },
+   {
+    "id": "photo-1508450859948-4e04fabaa4ea",
+    "alt": {
+     "et": "Ärihoone ehitus",
+     "en": "A commercial building under construction",
+     "ru": "Строительство коммерческого здания"
+    }
+   },
+   {
+    "id": "photo-1768839725085-829e6ac7ac26",
+    "alt": {
+     "et": "Seina krohvimine",
+     "en": "Plastering a wall",
+     "ru": "Штукатурка стены"
+    }
+   },
+   {
+    "id": "photo-1532348260545-b021ade9c70d",
+    "alt": {
+     "et": "Puidu mõõtmine ja kinnitamine",
+     "en": "Measuring and fixing timber",
+     "ru": "Разметка и крепление дерева"
+    }
+   }
+  ]
+ },
+ "demos/ehitustoode-grupp/index.html": {
+  "name": "Ehitustööde Grupp OÜ",
+  "short": "Ehitustööde Grupp",
+  "city": {
+   "et": "Võrus ja Võrumaal",
+   "en": "in Võru and Võru County",
+   "ru": "в Выру и Вырумаа"
+  },
+  "phone": "+372 522 2181",
+  "email": "",
+  "address": "Tallinna mnt 52, 65605 Võru",
+  "hours": {
+   "et": "E–R ööpäev läbi",
+   "en": "Mon–Fri, 24 hours",
+   "ru": "Пн–Пт круглосуточно"
+  },
+  "rating": null,
+  "lang": "et",
+  "demo": "real",
+  "niche": "build",
+  "skipHolidays": true,
+  "open": {
+   "1": [
+    8,
+    18
+   ],
+   "2": [
+    8,
+    18
+   ],
+   "3": [
+    8,
+    18
+   ],
+   "4": [
+    8,
+    18
+   ],
+   "5": [
+    8,
+    18
+   ]
+  },
+  "paint": [
+   "#166534",
+   "#4ade80",
+   "#0b1f14"
+  ],
+  "theme": "light",
+  "lead": {
+   "et": "Ehitustööd Võrus ja Võrumaal: vundamendist katuse ja siseviimistluseni.",
+   "en": "Building work in Võru and Võru County, from foundation to roof and interior finishing.",
+   "ru": "Строительные работы в Выру и Вырумаа: от фундамента до крыши и отделки."
+  },
+  "t": {
+   "et": {
+    "hTitle": "Kõik ehitustööd ühest kohast",
+    "sizes": [
+     "Kuni 100 m²",
+     "100–200 m²",
+     "Üle 200 m²"
+    ]
+   },
+   "en": {
+    "hTitle": "All building work in one place",
+    "sizes": [
+     "Up to 100 m²",
+     "100–200 m²",
+     "Over 200 m²"
+    ]
+   },
+   "ru": {
+    "hTitle": "Все работы в одном месте",
+    "sizes": [
+     "До 100 м²",
+     "100–200 м²",
+     "Более 200 м²"
+    ]
+   }
+  },
+  "svc": {
+   "et": [
+    [
+     "Vundamendid ja betoonitööd",
+     "Lint- ja plaatvundamendid ning põrandad.",
+     "3900",
+     "1–3 nädalat"
+    ],
+    [
+     "Hoone ehitus",
+     "Eramu või ärihoone vundamendist katuseni.",
+     "49000",
+     "4–9 kuud"
+    ],
+    [
+     "Katusetööd",
+     "Uus katus või vana vahetus.",
+     "5900",
+     "1–3 nädalat"
+    ],
+    [
+     "Fassaaditööd",
+     "Soojustus, laudis ja viimistlus.",
+     "4900",
+     "1–4 nädalat"
+    ],
+    [
+     "Siseviimistlus",
+     "Seinad, laed ja põrandad.",
+     "1900",
+     "1–4 nädalat"
+    ],
+    [
+     "Renoveerimine",
+     "Vana maja või korteri täisremont.",
+     "9900",
+     "1–3 kuud"
+    ]
+   ],
+   "en": [
+    [
+     "Foundations and concrete",
+     "Strip and slab foundations and floors.",
+     "3900",
+     "1–3 weeks"
+    ],
+    [
+     "New buildings",
+     "A house or commercial building, foundation to roof.",
+     "49000",
+     "4–9 months"
+    ],
+    [
+     "Roofing",
+     "A new roof or a replacement.",
+     "5900",
+     "1–3 weeks"
+    ],
+    [
+     "Facades",
+     "Insulation, cladding and finishing.",
+     "4900",
+     "1–4 weeks"
+    ],
+    [
+     "Interior finishing",
+     "Walls, ceilings and floors.",
+     "1900",
+     "1–4 weeks"
+    ],
+    [
+     "Renovation",
+     "Full renovation of a house or flat.",
+     "9900",
+     "1–3 months"
+    ]
+   ],
+   "ru": [
+    [
+     "Фундаменты и бетон",
+     "Ленточные и плитные фундаменты, полы.",
+     "3900",
+     "1–3 нед."
+    ],
+    [
+     "Строительство зданий",
+     "Дом или коммерческое здание под крышу.",
+     "49000",
+     "4–9 мес."
+    ],
+    [
+     "Кровельные работы",
+     "Новая крыша или замена старой.",
+     "5900",
+     "1–3 нед."
+    ],
+    [
+     "Фасадные работы",
+     "Утепление, обшивка и отделка.",
+     "4900",
+     "1–4 нед."
+    ],
+    [
+     "Внутренняя отделка",
+     "Стены, потолки и полы.",
+     "1900",
+     "1–4 нед."
+    ],
+    [
+     "Реновация",
+     "Полный ремонт дома или квартиры.",
+     "9900",
+     "1–3 мес."
+    ]
+   ]
+  },
+  "stock": [
+   {
+    "id": "photo-1785585508606-36e0b82f4887",
+    "alt": {
+     "et": "Puitkarkass",
+     "en": "A timber frame",
+     "ru": "Деревянный каркас"
+    }
+   },
+   {
+    "id": "photo-1587582423116-ec07293f0395",
+    "alt": {
+     "et": "Puitkarkassi ehitus",
+     "en": "Building a timber frame",
+     "ru": "Строительство каркаса"
+    }
+   },
+   {
+    "id": "photo-1763665814538-8ba04597286c",
+    "alt": {
+     "et": "Katuse ehitus",
+     "en": "Building a roof",
+     "ru": "Строительство крыши"
+    }
+   },
+   {
+    "id": "photo-1508450859948-4e04fabaa4ea",
+    "alt": {
+     "et": "Ärihoone ehitus",
+     "en": "A commercial building under construction",
+     "ru": "Строительство коммерческого здания"
+    }
+   },
+   {
+    "id": "photo-1768839725085-829e6ac7ac26",
+    "alt": {
+     "et": "Seina krohvimine",
+     "en": "Plastering a wall",
+     "ru": "Штукатурка стены"
+    }
+   },
+   {
+    "id": "photo-1532348260545-b021ade9c70d",
+    "alt": {
+     "et": "Puidu mõõtmine ja kinnitamine",
+     "en": "Measuring and fixing timber",
+     "ru": "Разметка и крепление дерева"
+    }
+   }
+  ]
+ },
+ "demos/ruuderi/index.html": {
+  "name": "Ruuderi Ehitus OÜ",
+  "short": "Ruuderi Ehitus",
+  "city": {
+   "et": "Võrumaal",
+   "en": "in Võru County",
+   "ru": "в Вырумаа"
+  },
+  "phone": "+372 521 8615",
+  "email": "",
+  "address": "Vagula, Võrumaa",
+  "hours": {
+   "et": "Helista ja lepi aeg kokku",
+   "en": "Call to agree a time",
+   "ru": "Позвоните и договоритесь о времени"
+  },
+  "rating": 5.0,
+  "lang": "et",
+  "demo": "real",
+  "niche": "build",
+  "skipHolidays": true,
+  "open": {
+   "1": [
+    9,
+    17
+   ],
+   "2": [
+    9,
+    17
+   ],
+   "3": [
+    9,
+    17
+   ],
+   "4": [
+    9,
+    17
+   ],
+   "5": [
+    9,
+    17
+   ]
+  },
+  "paint": [
+   "#a21c3a",
+   "#e11d48",
+   "#200b11"
+  ],
+  "theme": "light",
+  "lead": {
+   "et": "Ehitus ja remont Võrumaal: värvimine, põrandad, vannitoad, köögid, fassaadid ja katused.",
+   "en": "Building and renovation in Võru County: painting, floors, bathrooms, kitchens, facades and roofs.",
+   "ru": "Строительство и ремонт в Вырумаа: покраска, полы, ванные, кухни, фасады и крыши."
+  },
+  "t": {
+   "et": {
+    "hTitle": "Remont ja ehitus Võrumaal"
+   },
+   "en": {
+    "hTitle": "Renovation and building in Võru County"
+   },
+   "ru": {
+    "hTitle": "Ремонт и строительство в Вырумаа"
+   }
+  },
+  "ratingCount": 5
  }
 }

@@ -49,6 +49,8 @@ def page(biz):
     n = NICHE.get(biz.get("niche"), {})
     if n:
         biz = {**biz, "takes": n["takes"]}
+        if biz.get("stock"):  # sample photos that fit this client's trade
+            n = {**n, "photos": biz.pop("stock")}
     for_client = biz.get("demo") == "for"
     no_form = bool(biz.get("demo"))
     lang = biz["lang"]
@@ -67,6 +69,11 @@ def page(biz):
         "OG": html.escape(biz["photos"][0]["src"] if biz.get("photos") and biz["photos"][0].get("raw") else n.get("og", "https://images.unsplash.com/photo-1714008384412-97137b26ab42?fm=jpg&q=70&w=1200&h=630&fit=crop")), "BIZ": json.dumps(biz, ensure_ascii=False).replace("</", "<\\/"),
     }.items():
         out = out.replace("{{" + key + "}}", val)
+    if n:  # builder pages: no car photo if the hero fails, and no car-wash package rule in the job list
+        for old, new in (("photo-1746079074371-e28f14c76e37?w=1800", n["photos"][0]["id"] + "?w=1800"),
+                         ("if(i===2){pick.delete(0);pick.delete(1)}if(i<2){pick.delete(2)}", "")):
+            assert old in out
+            out = out.replace(old, new)
     # per-client extras: other pages stay exactly as they were
     if biz.get("css"):
         out = out.replace("</style>", read(biz["css"]) + "\n</style>", 1)

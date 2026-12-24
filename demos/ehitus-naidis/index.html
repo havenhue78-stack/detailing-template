@@ -305,7 +305,7 @@ html[data-style=gold]{--paint:#e0a91b!important;--on:#17183a!important;--deep:#2
 
 <section class="hero" id="top">
   <div class="grain" aria-hidden="true"></div><div class="dw" id="dw" aria-hidden="true"></div><img class="dp" id="dp" alt="" hidden>
-  <img id="heroImg" src="https://images.unsplash.com/photo-1731168273756-e02cae42265b?w=1800&amp;q=72&amp;auto=format&amp;fit=crop" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1746079074371-e28f14c76e37?w=1800&q=72&auto=format&fit=crop'" alt="" width="1800" height="1200" fetchpriority="high">
+  <img id="heroImg" src="https://images.unsplash.com/photo-1731168273756-e02cae42265b?w=1800&amp;q=72&amp;auto=format&amp;fit=crop" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1731168273756-e02cae42265b?w=1800&q=72&auto=format&fit=crop'" alt="" width="1800" height="1200" fetchpriority="high">
   <div class="wrap">
     <p class="rate" id="rate" hidden><span class="stars" id="rStars"></span><span><b id="rateN"></b> <span id="rateT"></span></span></p>
     <h1 id="hTitle"></h1>
@@ -474,7 +474,7 @@ $("prices").classList.toggle("nodur",!t.svc[0][3]);$("prices").innerHTML=`<thead
 document.querySelectorAll(".langs button").forEach(b=>b.addEventListener("click",()=>{L=b.dataset.l;try{localStorage.setItem("siteLang:"+BIZ.name,L)}catch(e){}render()}));
 $("sizes").addEventListener("change",e=>{size=+e.target.value;render()});
 $("svcList").addEventListener("change",e=>{const i=+e.target.value;
-  if(e.target.checked){pick.add(i);if(i===2){pick.delete(0);pick.delete(1)}if(i<2){pick.delete(2)}}else pick.delete(i);sum()});
+  if(e.target.checked){pick.add(i);}else pick.delete(i);sum()});
 
 $("qf").addEventListener("submit",e=>{
   e.preventDefault();const t=T[L],f=$("qf"),n=$("fName").value.trim(),p=$("fPhone").value.trim();
