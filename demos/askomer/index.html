@@ -468,7 +468,7 @@ function render(){
   $("stockNote").hidden=!!BIZ.photos;$("stockNote").textContent=t.stockNote;$("credit").hidden=!!BIZ.photos;
   {const B=typeof KWX!=="undefined",C={et:B?"Valmis oma projekti alustama?":"Valmis, et auto jälle särama lööks?",en:B?"Ready to start your project?":"Ready to make your car shine again?",ru:B?"Готовы начать ваш проект?":"Готовы, чтобы машина снова сияла?"},K={et:B?"Küsi pakkumist":"Broneeri aeg",en:B?"Get a quote":"Book a time",ru:B?"Получить предложение":"Записаться"};$("ctaT").textContent=C[L]||C.en;$("ctaB").textContent=K[L]||K.en;}
 $("prices").classList.toggle("nodur",!t.svc[0][3]);$("prices").innerHTML=`<thead><tr><th scope="col">${t.svcCol}</th><th scope="col" class="dur">${t.durCol}</th>${t.sizes.map(z=>`<th scope="col" class="num">${z}</th>`).join("")}</tr></thead><tbody>`+t.svc.map((s,i)=>`<tr><th scope="row"><b>${s[0]}</b><span>${s[1]}</span></th><td class="dur">${s[3]}</td>${SIZE.map((f,k)=>`<td class="num" data-l="${t.sizes[k]}">€${PR(s,k)}</td>`).join("")}</tr>`).join("")+"</tbody>";
-  if(BIZ.rating)$("rStars").innerHTML=STAR.repeat(5);
+  if(BIZ.rating){$("rStars").innerHTML=STAR.repeat(5);const m=`linear-gradient(90deg,#000 ${BIZ.rating*20}%,#0004 0)`;$("rStars").style.maskImage=m;$("rStars").style.webkitMaskImage=m}
   sum();helpLang();
 }
 document.querySelectorAll(".langs button").forEach(b=>b.addEventListener("click",()=>{L=b.dataset.l;try{localStorage.setItem("siteLang:"+BIZ.name,L)}catch(e){}render()}));

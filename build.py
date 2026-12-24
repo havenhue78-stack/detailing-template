@@ -71,7 +71,9 @@ def page(biz):
         out = out.replace("{{" + key + "}}", val)
     if n:  # builder pages: no car photo if the hero fails, and no car-wash package rule in the job list
         for old, new in (("photo-1746079074371-e28f14c76e37?w=1800", n["photos"][0]["id"] + "?w=1800"),
-                         ("if(i===2){pick.delete(0);pick.delete(1)}if(i<2){pick.delete(2)}", "")):
+                         ("if(i===2){pick.delete(0);pick.delete(1)}if(i<2){pick.delete(2)}", ""),
+                         # stars filled to the real rating (4.5 shows four and a half)
+                         ('$("rStars").innerHTML=STAR.repeat(5);', '{$("rStars").innerHTML=STAR.repeat(5);const m=`linear-gradient(90deg,#000 ${BIZ.rating*20}%,#0004 0)`;$("rStars").style.maskImage=m;$("rStars").style.webkitMaskImage=m}')):
             assert old in out
             out = out.replace(old, new)
     # per-client extras: other pages stay exactly as they were
